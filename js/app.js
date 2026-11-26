@@ -44,9 +44,11 @@ function typesetDebounced(el, delay) {
 ================================================================ */
 function applyTheme(dark) {
   document.documentElement.classList.toggle('dark', dark);
-  const btn = document.getElementById('theme-toggle');
-  if (btn) btn.textContent = dark ? '☀️' : '🌙';
+  document.querySelectorAll('#theme-toggle, #ref-theme-toggle').forEach(b => {
+    b.textContent = dark ? '☀️' : '🌙';
+  });
   localStorage.setItem('vb2_theme', dark ? 'dark' : 'light');
+  if (typeof refOnThemeChange === 'function') refOnThemeChange();
 }
 
 function toggleTheme() {
@@ -66,7 +68,8 @@ function switchMode(mode) {
   [
     'btn-mode-practice',
     'btn-mode-exam',
-    'btn-mode-wrong'
+    'btn-mode-wrong',
+    'btn-mode-ref'
   ].forEach(id => {
     document.getElementById(id)?.classList.remove('active');
   });
@@ -74,6 +77,13 @@ function switchMode(mode) {
   if (mode === 'exam') {
     document.getElementById('btn-mode-exam')?.classList.add('active');
     initExamMode();
+    return;
+  }
+
+  if (mode === 'ref') {
+    document.getElementById('btn-mode-ref')?.classList.add('active');
+    _removeMobBar?.();
+    initRefMode();
     return;
   }
 

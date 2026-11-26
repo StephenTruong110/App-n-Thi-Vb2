@@ -26,13 +26,13 @@
     <div class="wrap">
       <div class="header">
         <div class="header-top">
-          <div class="header-badge">VB2CA · 2026</div>
+          <div class="header-badge">VB2CA</div>
           <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()"
             title="Chuyển giao diện tối/sáng">🌙</button>
         </div>
         <h1>🎯 Luyện thi Toán Cao Cấp</h1>
       </div>
-      <div id="countdown">⏳ Đang tính...</div>
+      <!-- <div id="countdown">⏳ Đang tính...</div> -->
       <div class="mode-switch">
         <button class="mode-btn active" id="btn-mode-practice" onclick="switchMode('practice')">📚 Luyện theo chủ
           đề</button>
@@ -41,6 +41,7 @@
           ❌ Luyện câu sai
           <span class="wrong-bank-badge" id="wrong-bank-badge" style="display:none">0</span>
         </button>
+        <button class="mode-btn" id="btn-mode-ref" onclick="switchMode('ref')">📐 Tra cứu</button>
       </div>
       <div class="toolbar">
         <select id="type" aria-label="Chọn chuyên đề">
@@ -118,56 +119,85 @@
     </div>
   </div>
 
-  <!-- ═══ SCREEN: EXAM ═══ -->
+  <!-- ═══ SCREEN: EXAM (bố cục theo giao diện thi trên máy tính của Học viện CSND) ═══ -->
   <div id="screen-exam" class="screen">
     <div class="exam-topbar">
       <div class="etb-left">
-        <button class="btn-icon" onclick="askExitExam()" title="Thoát bài thi">
+        <button class="btn-icon" onclick="askExitExam()" title="Lưu &amp; thoát bài thi">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
             <path d="M11 4L6 9l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" />
           </svg>
         </button>
+        <div class="etb-brand"><b>CA1</b><small>Toán cao cấp</small></div>
         <div class="etb-info">
-          <span class="etb-title">Đề thi thử VB2CA 2026</span>
+          <span class="etb-title">Đề thi thử VB2CA</span>
           <span class="etb-sub" id="ex-prog-text">0 / 50 câu đã làm</span>
         </div>
       </div>
       <div class="etb-center">
-        <div class="ex-prog-bar-wrap">
-          <div class="ex-prog-bar" id="ex-prog-bar" style="width:0%"></div>
+        <div class="timer-label" id="ex-timer-label">THỜI GIAN CÒN LẠI — PHẦN 2 (TN/TLN)</div>
+        <div class="timer-box" id="ex-timer">
+          <span class="timer-icon">⏱</span>
+          <span id="timer-val">90:00</span>
         </div>
       </div>
       <div class="etb-right">
-        <div class="timer-box" id="ex-timer">
-          <span class="timer-icon">⏱</span>
-          <span id="timer-val">180:00</span>
+        <div class="etb-tools">
+          <button class="etb-tool" type="button" onclick="exFontStep(-1)" title="Giảm cỡ chữ">A−</button>
+          <button class="etb-tool" type="button" onclick="exFontStep(1)" title="Tăng cỡ chữ">A+</button>
+          <button class="etb-tool" type="button" id="ex-theme-btn" onclick="exToggleTheme()"
+            title="Chế độ tối / sáng">🌙</button>
         </div>
-        <button class="btn-submit-exam" onclick="askSubmitExam()">Nộp bài</button>
+        <button class="btn-submit-exam" id="btn-submit-top" onclick="askSubmitExam()">Nộp bài</button>
       </div>
     </div>
+    <div class="exam-infobar" id="exam-infobar">
+      <b>Phần 2 — Trắc nghiệm / trả lời ngắn:</b> tối đa 90 phút. Tất cả câu hỏi trên một trang, cuộn để làm;
+      đáp án được lưu ngay khi chọn.
+    </div>
     <div class="exam-body">
-      <div class="exam-nav-panel">
-        <div class="nav-panel-hdr">
-          <span class="nav-panel-title">Câu hỏi</span>
-          <div class="nav-panel-actions">
-            <span class="nav-panel-count" id="nav-panel-count">0/50</span>
-            <button class="nav-panel-toggle" id="nav-panel-toggle" type="button" onclick="toggleExamNavPanel()"
-              aria-expanded="false">▼ Xem câu</button>
-          </div>
-        </div>
-        <div class="nav-legend">
-          <span class="nleg"><i class="ndot nd-done"></i>Đã làm</span>
-          <span class="nleg"><i class="ndot nd-flag"></i>Đánh dấu</span>
-          <span class="nleg"><i class="ndot nd-cur"></i>Hiện tại</span>
-        </div>
-        <div class="nav-grid" id="ex-nav-grid"></div>
-      </div>
       <div class="exam-q-area" id="exam-q-area">
         <div class="center-box">
           <div class="spinner"></div>
           <p>Đang tạo đề thi...</p>
         </div>
+      </div>
+      <aside class="exam-nav-panel">
+        <div class="nav-panel-hdr">
+          <span class="nav-panel-title" id="nav-panel-title">Phiếu Trả Lời</span>
+          <div class="nav-panel-actions">
+            <span class="nav-panel-count" id="nav-panel-count">0/50</span>
+            <button class="nav-panel-toggle" id="nav-panel-toggle" type="button" onclick="toggleExamNavPanel()"
+              aria-expanded="false">▼ Xem phiếu</button>
+          </div>
+        </div>
+        <div class="nav-grid" id="ex-nav-grid"></div>
+        <div class="nav-legend">
+          <span class="nleg"><i class="ndot nd-done"></i>Đã trả lời</span>
+          <span class="nleg"><i class="ndot nd-flag"></i>Đánh dấu xem lại</span>
+          <span class="nleg"><i class="ndot nd-none"></i>Chưa làm</span>
+        </div>
+        <div class="ex-status">
+          <div class="ex-status-title">Tình trạng lưu bài</div>
+          <div class="ex-status-ok">● Lưu trên máy (offline)</div>
+          <div class="ex-status-time" id="ex-save-time">Lưu lúc: chưa có</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- ═══ SCREEN: TRA CỨU ═══ -->
+  <div id="screen-ref" class="screen">
+    <div class="ref-wrap">
+      <div class="ref-top">
+        <button class="btn" onclick="switchMode('practice')">← Trang chủ</button>
+        <h1>📐 Tra cứu công thức &amp; hình học</h1>
+        <button class="theme-toggle" id="ref-theme-toggle" onclick="toggleTheme()" title="Chuyển giao diện tối/sáng">🌙</button>
+      </div>
+      <div class="ref-layout">
+        <aside class="ref-menu" id="ref-menu"></aside>
+        <section class="ref-body" id="ref-body"></section>
       </div>
     </div>
   </div>
@@ -183,18 +213,21 @@
 
   <!-- Submit -->
   <div class="overlay hidden" id="modal-submit">
-    <div class="modal">
-      <div class="modal-emoji">📋</div>
-      <h3>Xác nhận nộp bài</h3>
-      <p>Bài thi sẽ được chấm ngay. Hành động này không thể hoàn tác.</p>
-      <div class="modal-stats">
-        <div class="mstat ok"><b id="ms-done">0</b><small>Đã trả lời</small></div>
-        <div class="mstat warn"><b id="ms-skip">50</b><small>Chưa làm</small></div>
-        <div class="mstat flag"><b id="ms-flag">0</b><small>Đánh dấu</small></div>
+    <div class="modal modal-exam">
+      <div class="modal-exam-hdr">
+        <h3>Xác nhận nộp bài</h3>
+        <button class="modal-x" type="button" onclick="closeOverlay('modal-submit')" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-exam-body">
+        <p class="ms-line">Bạn đã làm <b id="ms-done">0</b>/<b id="ms-total">50</b> câu trắc nghiệm.</p>
+        <p class="ms-line ms-skip" id="ms-skip-line">Còn <b id="ms-skip">50</b> câu chưa làm!</p>
+        <p class="ms-line ms-flag" id="ms-flag-line">Có <b id="ms-flag">0</b> câu đang được đánh dấu cần xem lại.</p>
+        <p class="ms-line" id="ms-essay-line" style="display:none;color:var(--muted)">Bài tự luận (NLXH) đã viết <b id="ms-essay">0</b> chữ — không chấm, chỉ lưu lại để tự xem.</p>
+        <p class="ms-warn">Bạn có chắc chắn muốn nộp bài? Chỉ chấm phần trắc nghiệm; sau khi nộp sẽ không thể thay đổi.</p>
       </div>
       <div class="modal-btns">
-        <button class="btn" onclick="closeOverlay('modal-submit')">Làm tiếp</button>
-        <button class="btn danger" onclick="doSubmitExam()">Nộp bài</button>
+        <button class="btn btn-gray" onclick="closeOverlay('modal-submit')">Quay lại làm tiếp</button>
+        <button class="btn danger" onclick="doSubmitExam()">Xác nhận nộp bài</button>
       </div>
     </div>
   </div>
@@ -217,9 +250,37 @@
     <div class="modal">
       <div class="modal-emoji">⏰</div>
       <h3>Hết giờ!</h3>
-      <p>180 phút đã hết. Bài thi sẽ được chấm tự động.</p>
+      <p>90 phút đã hết. Bài thi sẽ được chấm tự động.</p>
       <div class="modal-btns">
         <button class="btn primary" onclick="doSubmitExam()">Xem kết quả</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chọn hình thức thi thử -->
+  <div class="overlay hidden" id="modal-exam-start">
+    <div class="modal">
+      <div class="modal-emoji">📝</div>
+      <h3>Bắt đầu thi thử</h3>
+      <p>Chọn hình thức làm bài.</p>
+      <div class="retake-options">
+        <button class="retake-opt" onclick="startFreshExam(true)">
+          <div class="ro-icon">🖊</div>
+          <div class="ro-text">
+            <b>Đủ 2 phần (NLXH + Toán)</b>
+            <span>Phần 1 tự luận NLXH ở đầu trang (chỉ luyện viết, không chấm) + Phần 2: 50 câu Toán. Một trang, một đồng hồ 150 phút.</span>
+          </div>
+        </button>
+        <button class="retake-opt" onclick="startFreshExam(false)">
+          <div class="ro-icon">🎯</div>
+          <div class="ro-text">
+            <b>Chỉ phần Toán</b>
+            <span>Vào thẳng 50 câu trắc nghiệm / trả lời ngắn, 90 phút</span>
+          </div>
+        </button>
+      </div>
+      <div class="modal-btns" style="margin-top:8px">
+        <button class="btn" onclick="closeOverlay('modal-exam-start');switchMode('practice')">Hủy</button>
       </div>
     </div>
   </div>
@@ -231,7 +292,7 @@
       <h3>Tiếp tục bài thi cũ?</h3>
       <p id="modal-resume-info">Bạn có bài thi đang dở dang.</p>
       <div class="modal-btns">
-        <button class="btn" onclick="startFreshExam()">Thi lại từ đầu</button>
+        <button class="btn" onclick="chooseNewExam()">Thi lại từ đầu</button>
         <button class="btn primary" onclick="resumeSavedExam()">Tiếp tục</button>
       </div>
     </div>
@@ -255,7 +316,7 @@
           <div class="ro-icon">🎲</div>
           <div class="ro-text">
             <b>Tạo đề mới từ ngân hàng</b>
-            <span>50 câu mới được chọn ngẫu nhiên từ kho 800+ câu</span>
+            <span>50 câu mới được chọn ngẫu nhiên từ toàn bộ ngân hàng câu hỏi</span>
           </div>
         </button>
       </div>
@@ -282,6 +343,7 @@
 
   <script src="js/app.js"></script>
   <script src="js/exam.js"></script>
+  <script src="js/tracuu.js"></script>
   <script>
     // Hiển thị badge câu sai khi tải trang
     document.addEventListener('DOMContentLoaded', () => {

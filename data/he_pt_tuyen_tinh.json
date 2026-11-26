@@ -1564,5 +1564,167 @@
     "casio": "Sau khi lập hệ, có thể dùng Equation/Simultaneous để giải nếu cần.",
     "difficulty": 2,
     "topic": "Ứng dụng hệ phương trình tuyến tính"
+  },
+  {
+    "id": 88,
+    "type": "cramer_single_variable",
+    "question": "Dùng quy tắc Cramer, tìm \\(z\\) của hệ \\(\\begin{cases}2x+y-z=1\\\\x+3y+2z=13\\\\3x-y+z=4\\end{cases}\\).",
+    "matrix": null,
+    "options": [
+      "\\(z=3\\)",
+      "\\(z=-3\\)",
+      "\\(z=2\\)",
+      "\\(z=1\\)"
+    ],
+    "correct": "\\(z=3\\)",
+    "solution": "Bước 1: \\(D=\\begin{vmatrix}2&1&-1\\\\1&3&2\\\\3&-1&1\\end{vmatrix}=25\\ne0\\), hệ có nghiệm duy nhất. Bước 2: Thay cột 3 (hệ số của \\(z\\)) bằng cột vế phải: \\(D_z=\\begin{vmatrix}2&1&1\\\\1&3&13\\\\3&-1&4\\end{vmatrix}\\). Bước 3: Tính được \\(D_z=75\\). Bước 4: \\(z=\\dfrac{D_z}{D}=\\dfrac{75}{25}=3\\). (Kiểm tra: nghiệm đầy đủ là \\((1;2;3)\\).)",
+    "quick": "Chỉ cần một ẩn ⇒ Cramer: thay đúng cột của ẩn đó.",
+    "casio": "CASIO fx-580VNX: MENU A (Equation) → hệ 3 ẩn để kiểm tra nghiệm.",
+    "difficulty": 3,
+    "topic": "Quy tắc Cramer"
+  },
+  {
+    "id": 89,
+    "type": "general_solution_condition",
+    "question": "Cho hệ \\(\\begin{cases}x_1+x_2+2x_3+x_4=5\\\\2x_1+3x_2+5x_3+x_4=11\\\\x_1+2x_2+3x_3+x_4=7\\end{cases}\\). Nghiệm của hệ có \\(x_1=0\\) thỏa mãn \\(x_3+x_4\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(3\\)",
+      "\\(4\\)",
+      "\\(1\\)"
+    ],
+    "correct": "\\(3\\)",
+    "solution": "Bước 1: Khử: lấy PT2 \\(-\\) 2·PT1 được \\(x_2+x_3-x_4=1\\); lấy PT3 \\(-\\) PT1 được \\(x_2+x_3=2\\). Bước 2: Trừ hai kết quả được \\(x_4=1\\); đặt \\(x_3=t\\) thì \\(x_2=2-t\\), thay vào PT1: \\(x_1=5-x_2-2x_3-x_4=2-t\\). Bước 3: Nghiệm tổng quát \\((2-t;\\,2-t;\\,t;\\,1)\\); \\(x_1=0\\Rightarrow t=2\\). Bước 4: \\(x_3+x_4=2+1=3\\).",
+    "quick": "Đưa về bậc thang rút gọn, biểu diễn theo ẩn tự do rồi thay điều kiện.",
+    "casio": "Không cần CASIO; có thể kiểm tra nghiệm (0;0;2;1) bằng cách thay vào.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 90,
+    "type": "linear_system_sum_trick",
+    "question": "Cho hệ \\(\\begin{cases}x+y+z=6\\\\y+z+t=9\\\\z+t+x=8\\\\t+x+y=7\\end{cases}\\). Giá trị của \\(x+2t\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(12\\)",
+      "\\(9\\)",
+      "\\(10\\)",
+      "\\(7\\)"
+    ],
+    "correct": "\\(9\\)",
+    "solution": "Bước 1: Cộng bốn phương trình: mỗi ẩn xuất hiện 3 lần nên \\(3(x+y+z+t)=30\\Rightarrow x+y+z+t=10\\). Bước 2: \\(x=10-(y+z+t)=10-9=1\\). Bước 3: \\(t=10-(x+y+z)=10-6=4\\). Bước 4: \\(x+2t=1+8=9\\).",
+    "quick": "Hệ vòng tròn: cộng tất cả các phương trình trước.",
+    "casio": "CASIO không giải hệ 4 ẩn trực tiếp; dùng mẹo cộng các phương trình.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 91,
+    "type": "rank_solution_count_statement",
+    "question": "Hệ phương trình tuyến tính \\(AX=b\\) gồm 4 phương trình, 5 ẩn. Khẳng định nào sau đây luôn đúng?",
+    "matrix": null,
+    "options": [
+      "Hệ có nghiệm duy nhất khi \\(r(A)=4\\)",
+      "Hệ luôn có vô số nghiệm",
+      "Hệ không thể có nghiệm duy nhất",
+      "Hệ luôn vô nghiệm"
+    ],
+    "correct": "Hệ không thể có nghiệm duy nhất",
+    "solution": "Bước 1: \\(A\\) có cỡ \\(4\\times5\\) nên \\(r(A)\\le4<5\\) (số ẩn). Bước 2: Theo Kronecker–Capelli, nghiệm duy nhất cần \\(r(A)=r(\\bar A)=5\\): không thể xảy ra. Bước 3: Hệ có thể vô nghiệm (khi \\(r(A)<r(\\bar A)\\)) nên 'luôn có vô số nghiệm' sai. Bước 4: Vậy chỉ khẳng định 'không thể có nghiệm duy nhất' luôn đúng.",
+    "quick": "Số ẩn > số phương trình ⇒ không bao giờ nghiệm duy nhất (nhưng vẫn có thể vô nghiệm).",
+    "casio": "Không cần CASIO.",
+    "difficulty": 3,
+    "topic": "Hạng & số nghiệm"
+  },
+  {
+    "id": 92,
+    "type": "homogeneous_structured_4x4",
+    "question": "Hệ thuần nhất \\(\\begin{cases}mx+y+z+t=0\\\\x+my+z+t=0\\\\x+y+mz+t=0\\\\x+y+z+mt=0\\end{cases}\\) có nghiệm không tầm thường khi và chỉ khi",
+    "matrix": null,
+    "options": [
+      "\\(m\\in\\{-3;\\,1\\}\\)",
+      "\\(m=1\\)",
+      "\\(m\\in\\{-1;\\,3\\}\\)",
+      "\\(m\\in\\{-4;\\,1\\}\\)"
+    ],
+    "correct": "\\(m\\in\\{-3;\\,1\\}\\)",
+    "solution": "Bước 1: Hệ thuần nhất vuông có nghiệm khác 0 \\(\\Leftrightarrow\\det A=0\\). Bước 2: \\(A\\) có đường chéo \\(m\\), ngoài chéo 1, cấp 4: cộng các cột vào cột 1 rút được \\(m+3\\). Bước 3: \\(\\det A=(m+3)(m-1)^3\\). Bước 4: \\(\\det A=0\\Leftrightarrow m=-3\\) hoặc \\(m=1\\).",
+    "quick": "Ma trận hệ số dạng aI + bJ: \\(\\det=(m+3)(m-1)^3\\).",
+    "casio": "CASIO: thay từng giá trị m trong đáp án vào ma trận 4×4, tính Det.",
+    "difficulty": 3,
+    "topic": "Hệ thuần nhất"
+  },
+  {
+    "id": 93,
+    "type": "homogeneous_dimension_parameter",
+    "question": "Cho hệ thuần nhất \\(\\begin{cases}x_1+2x_2-x_3+x_4=0\\\\2x_1+4x_2+x_3+mx_4=0\\\\x_1+2x_2+2x_3+2x_4=0\\end{cases}\\). Không gian nghiệm có số chiều bằng 2 khi",
+    "matrix": null,
+    "options": [
+      "Không có \\(m\\) nào",
+      "\\(m\\ne3\\)",
+      "\\(m=3\\)",
+      "\\(m=1\\)"
+    ],
+    "correct": "\\(m=3\\)",
+    "solution": "Bước 1: Số chiều không gian nghiệm \\(=4-r(A)\\); cần \\(r(A)=2\\). Bước 2: \\(R_2-2R_1=(0,0,3,m-2)\\), \\(R_3-R_1=(0,0,3,1)\\). Bước 3: Lấy hàng 3 trừ hàng 2: \\((0,0,0,3-m)\\). Hạng bằng 2 \\(\\Leftrightarrow 3-m=0\\). Bước 4: \\(m=3\\) (khi đó số chiều \\(=4-2=2\\); với \\(m\\ne3\\) số chiều bằng 1).",
+    "quick": "\\(\\dim\\) không gian nghiệm \\(=n-r(A)\\).",
+    "casio": "Không cần CASIO.",
+    "difficulty": 3,
+    "topic": "Hệ thuần nhất"
+  },
+  {
+    "id": 94,
+    "type": "homogeneous_basis_choice",
+    "question": "Một cơ sở của không gian nghiệm của hệ \\(\\begin{cases}x_1+x_2-x_3=0\\\\x_2+x_3-x_4=0\\end{cases}\\) là",
+    "matrix": null,
+    "options": [
+      "\\(\\{(2;-1;1;0),\\,(4;-2;2;0)\\}\\)",
+      "\\(\\{(2;-1;1;0),\\,(-1;1;0;1)\\}\\)",
+      "\\(\\{(1;-1;0;0),\\,(0;1;1;2)\\}\\)",
+      "\\(\\{(2;-1;1;0)\\}\\)"
+    ],
+    "correct": "\\(\\{(2;-1;1;0),\\,(-1;1;0;1)\\}\\)",
+    "solution": "Bước 1: Ma trận hệ số có hạng 2, nên không gian nghiệm có số chiều \\(4-2=2\\): cơ sở gồm đúng 2 véc tơ độc lập. Bước 2: Chọn \\(x_3,x_4\\) tự do: \\(x_2=x_4-x_3\\), \\(x_1=x_3-x_2=2x_3-x_4\\). Bước 3: \\(x_3=1,x_4=0\\) cho \\((2;-1;1;0)\\); \\(x_3=0,x_4=1\\) cho \\((-1;1;0;1)\\). Bước 4: Hai véc tơ này độc lập nên là một cơ sở. (Phương án có 2 véc tơ tỉ lệ không độc lập; \\((1;-1;0;0)\\) không là nghiệm.)",
+    "quick": "Số véc tơ cơ sở = số ẩn tự do; kiểm tra từng véc tơ có thỏa hệ không.",
+    "casio": "Không cần CASIO.",
+    "difficulty": 3,
+    "topic": "Hệ thuần nhất"
+  },
+  {
+    "id": 95,
+    "type": "economic_two_market_tax",
+    "question": "Hai mặt hàng liên quan có hàm cầu, cung: \\(Q_{d1}=100-2P_1+P_2\\), \\(Q_{s1}=-20+3P_1\\); \\(Q_{d2}=150+P_1-2P_2\\), \\(Q_{s2}=-10+2P_2\\). Nhà nước đánh thuế \\(t=10\\) trên mỗi đơn vị hàng 1 (người bán chỉ nhận \\(P_1-t\\)). Lượng cân bằng của hàng 1 sau thuế là",
+    "matrix": null,
+    "options": [
+      "\\(80\\)",
+      "\\(90\\)",
+      "\\(70\\)",
+      "\\(40\\)"
+    ],
+    "correct": "\\(70\\)",
+    "solution": "Bước 1: Có thuế, hàm cung hàng 1 thành \\(Q_{s1}=-20+3(P_1-10)=-50+3P_1\\). Bước 2: Cân bằng: \\(100-2P_1+P_2=-50+3P_1\\Leftrightarrow5P_1-P_2=150\\); \\(150+P_1-2P_2=-10+2P_2\\Leftrightarrow -P_1+4P_2=160\\). Bước 3: Giải hệ: \\(P_1=40\\), \\(P_2=50\\). Bước 4: \\(Q_1=100-2\\cdot40+50=70\\). (90 là lượng cân bằng hàng 2, 40 là giá hàng 1.)",
+    "quick": "Thuế người bán chịu: thay \\(P\\) bằng \\(P-t\\) trong hàm cung.",
+    "casio": "CASIO: MENU A, hệ 2 ẩn 5x − y = 150, −x + 4y = 160.",
+    "difficulty": 3,
+    "topic": "Ứng dụng hệ tuyến tính trong kinh tế"
+  },
+  {
+    "id": 96,
+    "type": "economic_three_investments_ratio",
+    "question": "Một người chia 100 triệu đồng vào ba khoản đầu tư có lãi suất năm 6%, 8%, 10%. Tổng tiền lãi sau một năm là 8,2 triệu đồng, và số tiền ở khoản lãi 10% gấp đôi số tiền ở khoản lãi 6%. Số tiền đầu tư vào khoản lãi 8% là",
+    "matrix": null,
+    "options": [
+      "20 triệu đồng",
+      "10 triệu đồng",
+      "60 triệu đồng",
+      "70 triệu đồng"
+    ],
+    "correct": "70 triệu đồng",
+    "solution": "Bước 1: Gọi số tiền ở ba khoản là \\(a,b,c\\) (triệu đồng): \\(a+b+c=100\\). Bước 2: Tiền lãi: \\(0.06a+0.08b+0.1c=8.2\\Leftrightarrow 6a+8b+10c=820\\); và \\(c=2a\\). Bước 3: Thay \\(c=2a\\): \\(3a+b=100\\), \\(26a+8b=820\\). Từ đó \\(26a+8(100-3a)=820\\Rightarrow 2a=20\\Rightarrow a=10\\). Bước 4: \\(c=20\\), \\(b=70\\).",
+    "quick": "Thay ràng buộc tỉ lệ vào trước để giảm số ẩn.",
+    "casio": "CASIO fx-580VNX: MENU A (Equation) → hệ 3 ẩn để kiểm tra nghiệm.",
+    "difficulty": 3,
+    "topic": "Ứng dụng hệ tuyến tính trong tài chính"
   }
 ]

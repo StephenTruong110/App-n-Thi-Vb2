@@ -1276,5 +1276,311 @@
     "casio": "CASIO: có thể dùng Matrix để nhập \\(I_2-A\\).",
     "difficulty": 2,
     "topic": "Ứng dụng ma trận"
+  },
+  {
+    "id": 72,
+    "type": "multiply_element_three",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2&0\\\\0&1&3\\end{pmatrix}\\), \\(B=\\begin{pmatrix}2&1&0\\\\1&0&2\\\\0&1&1\\end{pmatrix}\\), \\(C=\\begin{pmatrix}1&0\\\\2&1\\\\0&3\\end{pmatrix}\\). Phần tử ở hàng 2, cột 2 của \\(ABC\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(7\\)",
+      "\\(13\\)",
+      "\\(20\\)",
+      "\\(18\\)"
+    ],
+    "correct": "\\(18\\)",
+    "solution": "Bước 1: \\(ABC\\) có cỡ \\(2\\times2\\); chỉ cần hàng 2 của \\(AB\\) và cột 2 của \\(C\\). Bước 2: Hàng 2 của \\(AB\\) \\(=0\\cdot(2,1,0)+1\\cdot(1,0,2)+3\\cdot(0,1,1)=(1,3,5)\\). Bước 3: Cột 2 của \\(C\\) là \\((0,1,3)^T\\). Bước 4: \\((ABC)_{22}=1\\cdot0+3\\cdot1+5\\cdot3=18\\).",
+    "quick": "Chỉ tính hàng i của (AB) rồi nhân với cột j của C, không tính cả tích.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 73,
+    "type": "noncommutative_expansion",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\), \\(B=\\begin{pmatrix}1&0\\\\3&1\\end{pmatrix}\\). Phần tử ở hàng 1, cột 1 của ma trận \\((A+B)^2-A^2-2AB-B^2\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(0\\)",
+      "\\(-6\\)",
+      "\\(6\\)",
+      "\\(-12\\)"
+    ],
+    "correct": "\\(-6\\)",
+    "solution": "Bước 1: \\((A+B)^2=A^2+AB+BA+B^2\\) (không gộp được \\(AB+BA=2AB\\) vì phép nhân ma trận không giao hoán). Bước 2: Biểu thức cần tính bằng \\(BA-AB\\). Bước 3: \\(AB=\\begin{pmatrix}7&2\\\\3&1\\end{pmatrix}\\), \\(BA=\\begin{pmatrix}1&2\\\\3&7\\end{pmatrix}\\). Bước 4: \\(BA-AB=\\begin{pmatrix}-6&0\\\\0&6\\end{pmatrix}\\), phần tử \\((1,1)\\) bằng \\(-6\\).",
+    "quick": "Hằng đẳng thức chỉ đúng khi \\(AB=BA\\).",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 74,
+    "type": "commuting_matrix_parameter",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\) và \\(B=\\begin{pmatrix}x&2\\\\3&y\\end{pmatrix}\\). Biết \\(AB=BA\\). Giá trị \\(y-x\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(3\\)",
+      "\\(6\\)",
+      "\\(0\\)",
+      "\\(-3\\)"
+    ],
+    "correct": "\\(3\\)",
+    "solution": "Bước 1: \\(AB=\\begin{pmatrix}x+6&2+2y\\\\3x+12&6+4y\\end{pmatrix}\\). Bước 2: \\(BA=\\begin{pmatrix}x+6&2x+8\\\\3+3y&6+4y\\end{pmatrix}\\). Bước 3: So sánh: \\(2+2y=2x+8\\) và \\(3x+12=3+3y\\), cả hai đều tương đương \\(y=x+3\\). Bước 4: Vậy \\(y-x=3\\) (có vô số cặp \\(x,y\\)).",
+    "quick": "So sánh các phần tử ngoài đường chéo của AB và BA.",
+    "casio": "Không cần CASIO.",
+    "difficulty": 3,
+    "topic": "Ma trận giao hoán"
+  },
+  {
+    "id": 75,
+    "type": "trace_product_rectangular",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2\\\\0&1\\\\3&1\\end{pmatrix}\\), \\(B=\\begin{pmatrix}2&1&0\\\\1&3&1\\end{pmatrix}\\). Tính \\(\\operatorname{tr}(AB)\\).",
+    "matrix": null,
+    "options": [
+      "\\(8\\)",
+      "\\(10\\)",
+      "\\(14\\)",
+      "\\(6\\)"
+    ],
+    "correct": "\\(8\\)",
+    "solution": "Bước 1: \\(AB\\) có cỡ \\(3\\times3\\), còn \\(BA\\) chỉ có cỡ \\(2\\times2\\). Bước 2: Dùng \\(\\operatorname{tr}(AB)=\\operatorname{tr}(BA)\\). Bước 3: \\(BA=\\begin{pmatrix}2&5\\\\4&6\\end{pmatrix}\\). Bước 4: \\(\\operatorname{tr}(AB)=2+6=8\\).",
+    "quick": "\\(\\operatorname{tr}(AB)=\\operatorname{tr}(BA)\\): nhân theo thứ tự cho ma trận nhỏ hơn.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 76,
+    "type": "trace_transpose_product",
+    "question": "Cho \\(A=\\begin{pmatrix}1&-2&0\\\\3&1&2\\\\0&1&-1\\end{pmatrix}\\). Tính \\(\\operatorname{tr}(A^TA)\\).",
+    "matrix": null,
+    "options": [
+      "\\(9\\)",
+      "\\(21\\)",
+      "\\(-5\\)",
+      "\\(1\\)"
+    ],
+    "correct": "\\(21\\)",
+    "solution": "Bước 1: Phần tử chéo thứ \\(j\\) của \\(A^TA\\) là tích vô hướng cột \\(j\\) của \\(A\\) với chính nó. Bước 2: Do đó \\(\\operatorname{tr}(A^TA)=\\sum_{i,j}a_{ij}^2\\). Bước 3: Tổng bình phương: \\((1+4+0)+(9+1+4)+(0+1+1)=21\\). Bước 4: Vậy \\(\\operatorname{tr}(A^TA)=21\\) (khác \\((\\operatorname{tr}A)^2=1\\) và \\(\\operatorname{tr}(A^2)=-5\\)).",
+    "quick": "\\(\\operatorname{tr}(A^TA)\\) = tổng bình phương mọi phần tử.",
+    "casio": "Không cần CASIO.",
+    "difficulty": 3,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 77,
+    "type": "trace_cube_triangular_parameter",
+    "question": "Cho \\(A=\\begin{pmatrix}m&1&2\\\\0&2&1\\\\0&0&-1\\end{pmatrix}\\) với \\(m\\in\\mathbb R\\). Biết \\(\\operatorname{tr}(A^3)=15\\). Giá trị của \\(m\\) là",
+    "matrix": null,
+    "options": [
+      "\\(-2\\)",
+      "\\(2\\)",
+      "\\(8\\)",
+      "\\(3\\)"
+    ],
+    "correct": "\\(2\\)",
+    "solution": "Bước 1: Lũy thừa của ma trận tam giác trên vẫn là tam giác trên. Bước 2: Đường chéo của \\(A^3\\) là lập phương các phần tử chéo: \\(m^3, 8, -1\\). Bước 3: \\(\\operatorname{tr}(A^3)=m^3+8-1=m^3+7=15\\Rightarrow m^3=8\\). Bước 4: \\(m=2\\).",
+    "quick": "Tam giác: đường chéo của \\(A^k\\) là \\(a_{ii}^k\\).",
+    "casio": "Không cần CASIO.",
+    "difficulty": 3,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 78,
+    "type": "matrix_power_jordan_entry",
+    "question": "Cho \\(A=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\). Phần tử ở hàng 1, cột 2 của \\(A^{10}\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(1024\\)",
+      "\\(2560\\)",
+      "\\(5120\\)",
+      "\\(10240\\)"
+    ],
+    "correct": "\\(5120\\)",
+    "solution": "Bước 1: Viết \\(A=2I+N\\) với \\(N=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\), \\(N^2=0\\). Bước 2: \\(2I\\) giao hoán với \\(N\\) nên khai triển nhị thức: \\(A^{n}=(2I)^n+n(2I)^{n-1}N\\). Bước 3: \\(A^{n}=\\begin{pmatrix}2^n&n\\,2^{n-1}\\\\0&2^n\\end{pmatrix}\\). Bước 4: Với \\(n=10\\): phần tử \\((1,2)\\) bằng \\(10\\cdot2^9=5120\\).",
+    "quick": "\\((\\lambda I+N)^n=\\lambda^nI+n\\lambda^{n-1}N\\) khi \\(N^2=0\\).",
+    "casio": "CASIO: tính MatA² , MatA³ để thấy quy luật n·2^(n−1).",
+    "difficulty": 3,
+    "topic": "Lũy thừa ma trận"
+  },
+  {
+    "id": 79,
+    "type": "matrix_power_nilpotent",
+    "question": "Cho \\(N=\\begin{pmatrix}0&1&2\\\\0&0&3\\\\0&0&0\\end{pmatrix}\\). Phần tử ở hàng 1, cột 3 của \\((I+N)^5\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(40\\)",
+      "\\(10\\)",
+      "\\(50\\)",
+      "\\(13\\)"
+    ],
+    "correct": "\\(40\\)",
+    "solution": "Bước 1: \\(N^2=\\begin{pmatrix}0&0&3\\\\0&0&0\\\\0&0&0\\end{pmatrix}\\), \\(N^3=0\\) (ma trận lũy linh). Bước 2: \\(I\\) giao hoán với \\(N\\): \\((I+N)^5=I+5N+10N^2\\) (các số hạng từ \\(N^3\\) trở đi bằng 0). Bước 3: Phần tử \\((1,3)\\): \\(0+5\\cdot2+10\\cdot3\\). Bước 4: Bằng \\(40\\).",
+    "quick": "Lũy linh: khai triển nhị thức chỉ giữ vài số hạng đầu.",
+    "casio": "CASIO: MENU 4, nhập I + N rồi lũy thừa bậc 5 (nhân liên tiếp).",
+    "difficulty": 3,
+    "topic": "Lũy thừa ma trận"
+  },
+  {
+    "id": 80,
+    "type": "matrix_polynomial_cayley",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2\\\\-1&4\\end{pmatrix}\\). Biết \\(A^3=aA+bI\\) với \\(a,b\\in\\mathbb R\\). Tính \\(a+b\\).",
+    "matrix": null,
+    "options": [
+      "\\(11\\)",
+      "\\(-30\\)",
+      "\\(49\\)",
+      "\\(-11\\)"
+    ],
+    "correct": "\\(-11\\)",
+    "solution": "Bước 1: \\(\\operatorname{tr}A=5\\), \\(\\det A=6\\); theo Cayley–Hamilton \\(A^2-5A+6I=0\\Rightarrow A^2=5A-6I\\). Bước 2: \\(A^3=A\\cdot A^2=5A^2-6A\\). Bước 3: Thay \\(A^2\\): \\(A^3=5(5A-6I)-6A=19A-30I\\). Bước 4: \\(a=19\\), \\(b=-30\\), \\(a+b=-11\\).",
+    "quick": "Ma trận 2×2 thỏa \\(A^2-(\\operatorname{tr}A)A+(\\det A)I=0\\).",
+    "casio": "CASIO: tính MatA³ và so với 19A − 30I.",
+    "difficulty": 3,
+    "topic": "Đa thức ma trận"
+  },
+  {
+    "id": 81,
+    "type": "inverse_trig_diagonal_product",
+    "question": "Cho \\(A(x)=\\begin{pmatrix}\\sin x&\\cos x\\\\-\\cos x&\\sin x\\end{pmatrix}\\). Tích các phần tử trên đường chéo chính của \\(A(x)^{-1}\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(\\sin x\\cos x\\)",
+      "\\(-\\sin^2x\\)",
+      "\\(\\cos^2x\\)",
+      "\\(\\sin^2x\\)"
+    ],
+    "correct": "\\(\\sin^2x\\)",
+    "solution": "Bước 1: \\(\\det A(x)=\\sin^2x-(-\\cos^2x)=\\sin^2x+\\cos^2x=1\\ne0\\) nên \\(A(x)\\) khả nghịch với mọi \\(x\\). Bước 2: Nghịch đảo ma trận \\(2\\times2\\): đổi chỗ hai phần tử chéo chính, đổi dấu hai phần tử còn lại, chia det: \\(A(x)^{-1}=\\begin{pmatrix}\\sin x&-\\cos x\\\\\\cos x&\\sin x\\end{pmatrix}\\). Bước 3: Hai phần tử trên đường chéo chính của \\(A(x)^{-1}\\) là \\(\\sin x\\) và \\(\\sin x\\). Bước 4: Tích bằng \\(\\sin^2x\\). (Phương án \\(-\\cos^2x\\) không có vì đó là tích hai phần tử NGOÀI đường chéo; chọn \\(\\cos^2x\\) là nhầm vị trí khi đổi chỗ.)",
+    "quick": "Với \\(A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\): tích hai phần tử chéo chính của \\(A^{-1}\\) là \\(\\dfrac{ad}{(\\det A)^2}\\) — ở đây \\(=\\sin^2 x\\).",
+    "casio": "CASIO (chế độ Rad): thay x = 0,5 → MENU 4, nhập A, tính A⁻¹, nhân hai phần tử chéo chính, so với sin²(0,5) ≈ 0,23.",
+    "difficulty": 3,
+    "topic": "Ma trận nghịch đảo"
+  },
+  {
+    "id": 82,
+    "type": "inverse_entry_parameter_3x3",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2&m\\\\0&1&3\\\\0&0&1\\end{pmatrix}\\). Tìm \\(m\\) để phần tử ở hàng 1, cột 3 của \\(A^{-1}\\) bằng 4.",
+    "matrix": null,
+    "options": [
+      "\\(m=4\\)",
+      "\\(m=10\\)",
+      "\\(m=2\\)",
+      "\\(m=-2\\)"
+    ],
+    "correct": "\\(m=2\\)",
+    "solution": "Bước 1: \\(\\det A=1\\) (tam giác). Phần tử \\((A^{-1})_{13}=\\dfrac{A_{31}}{\\det A}\\), với \\(A_{31}\\) là phần bù đại số của phần tử hàng 3, cột 1 (chú ý chỉ số đảo). Bước 2: \\(A_{31}=(-1)^{3+1}\\begin{vmatrix}2&m\\\\1&3\\end{vmatrix}=6-m\\). Bước 3: \\((A^{-1})_{13}=6-m=4\\). Bước 4: \\(m=2\\).",
+    "quick": "\\((A^{-1})_{ij}=A_{ji}/\\det A\\) — nhớ đảo chỉ số.",
+    "casio": "CASIO: thay m = 2, MENU 4 tính MatA⁻¹ và đọc phần tử (1,3).",
+    "difficulty": 3,
+    "topic": "Ma trận nghịch đảo"
+  },
+  {
+    "id": 83,
+    "type": "inverse_transpose_scaled",
+    "question": "Cho \\(A=\\begin{pmatrix}3&1\\\\5&2\\end{pmatrix}\\). Ma trận \\((2A^T)^{-1}\\) là",
+    "matrix": null,
+    "options": [
+      "\\(\\begin{pmatrix}4&-10\\\\-2&6\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}1&- \\dfrac{5}{2}\\\\- \\dfrac{1}{2}&\\dfrac{3}{2}\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}1&- \\dfrac{1}{2}\\\\- \\dfrac{5}{2}&\\dfrac{3}{2}\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}\\)"
+    ],
+    "correct": "\\(\\begin{pmatrix}1&- \\dfrac{5}{2}\\\\- \\dfrac{1}{2}&\\dfrac{3}{2}\\end{pmatrix}\\)",
+    "solution": "Bước 1: \\((kB)^{-1}=\\dfrac1k B^{-1}\\) và \\((A^T)^{-1}=(A^{-1})^T\\), nên \\((2A^T)^{-1}=\\dfrac12(A^{-1})^T\\). Bước 2: \\(\\det A=6-5=1\\), \\(A^{-1}=\\begin{pmatrix}2&-1\\\\-5&3\\end{pmatrix}\\). Bước 3: \\((A^{-1})^T=\\begin{pmatrix}2&-5\\\\-1&3\\end{pmatrix}\\). Bước 4: Nhân \\(\\dfrac12\\): \\((2A^T)^{-1}=\\begin{pmatrix}1&- \\dfrac{5}{2}\\\\- \\dfrac{1}{2}&\\dfrac{3}{2}\\end{pmatrix}\\).",
+    "quick": "Hệ số k đi ra ngoài thành 1/k; nghịch đảo và chuyển vị đổi chỗ được.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Ma trận nghịch đảo"
+  },
+  {
+    "id": 84,
+    "type": "matrix_equation_linear_form",
+    "question": "Cho \\(A=\\begin{pmatrix}3&1\\\\2&3\\end{pmatrix}\\), \\(B=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\). Ma trận \\(X\\) thỏa mãn \\(AX+B=2X\\) là",
+    "matrix": null,
+    "options": [
+      "\\(\\begin{pmatrix}-1&-3\\\\-2&-5\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}1&1\\\\-2&-3\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}-3&1\\\\-2&1\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}-1&-1\\\\2&3\\end{pmatrix}\\)"
+    ],
+    "correct": "\\(\\begin{pmatrix}1&1\\\\-2&-3\\end{pmatrix}\\)",
+    "solution": "Bước 1: Chuyển vế: \\(2X-AX=B\\Leftrightarrow(2I-A)X=B\\) (phải viết \\(2I\\), không viết \\(2-A\\)). Bước 2: \\(2I-A=\\begin{pmatrix}-1&-1\\\\-2&-1\\end{pmatrix}\\), định thức bằng \\(-1\\ne0\\). Bước 3: \\((2I-A)^{-1}=\\begin{pmatrix}1&-1\\\\-2&1\\end{pmatrix}\\). Bước 4: \\(X=(2I-A)^{-1}B=\\begin{pmatrix}1&1\\\\-2&-3\\end{pmatrix}\\) (nhân nghịch đảo bên trái vì X đứng bên phải).",
+    "quick": "Gom X một phía, nhân nghịch đảo đúng phía.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Phương trình ma trận"
+  },
+  {
+    "id": 85,
+    "type": "matrix_equation_AXB_entry",
+    "question": "Cho \\(A=\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}\\), \\(B=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}\\), \\(C=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\). Gọi \\(X\\) là ma trận thỏa \\(AXB=C\\). Phần tử ở hàng 2, cột 2 của \\(X\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(-1\\)",
+      "\\(0\\)",
+      "\\(2\\)",
+      "\\(1\\)"
+    ],
+    "correct": "\\(2\\)",
+    "solution": "Bước 1: Nhân \\(A^{-1}\\) bên trái và \\(B^{-1}\\) bên phải: \\(X=A^{-1}CB^{-1}\\). Bước 2: \\(\\det A=1\\), \\(A^{-1}=\\begin{pmatrix}2&-1\\\\-1&1\\end{pmatrix}\\); \\(\\det B=1\\), \\(B^{-1}=\\begin{pmatrix}1&-1\\\\-1&2\\end{pmatrix}\\). Bước 3: \\(A^{-1}C=\\begin{pmatrix}-1&0\\\\2&2\\end{pmatrix}\\). Bước 4: \\(X=A^{-1}CB^{-1}=\\begin{pmatrix}-1&1\\\\0&2\\end{pmatrix}\\), phần tử \\((2,2)\\) bằng \\(2\\).",
+    "quick": "AXB = C ⇒ X = A⁻¹CB⁻¹ (không đổi thứ tự thành B⁻¹CA⁻¹).",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Phương trình ma trận"
+  },
+  {
+    "id": 86,
+    "type": "matrix_equation_right_factor",
+    "question": "Cho \\(A=\\begin{pmatrix}3&1\\\\1&4\\end{pmatrix}\\), \\(B=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\). Ma trận \\(X\\) thỏa mãn \\(XA-2X=B\\) là",
+    "matrix": null,
+    "options": [
+      "\\(\\begin{pmatrix}0&-1\\\\1&-1\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}0&1\\\\-1&1\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}2&3\\\\-1&-1\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}3&5\\\\1&2\\end{pmatrix}\\)"
+    ],
+    "correct": "\\(\\begin{pmatrix}0&1\\\\-1&1\\end{pmatrix}\\)",
+    "solution": "Bước 1: \\(XA-2X=X(A-2I)=B\\) (X nằm bên trái). Bước 2: \\(A-2I=\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}\\), \\(\\det=1\\), \\((A-2I)^{-1}=\\begin{pmatrix}2&-1\\\\-1&1\\end{pmatrix}\\). Bước 3: Nhân \\((A-2I)^{-1}\\) bên phải hai vế: \\(X=B(A-2I)^{-1}\\). Bước 4: \\(X=\\begin{pmatrix}0&1\\\\-1&1\\end{pmatrix}\\). (Phương án \\((A-2I)^{-1}B\\) sai phía.)",
+    "quick": "X đứng trái ⇒ nhân nghịch đảo bên phải.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Phương trình ma trận"
+  },
+  {
+    "id": 87,
+    "type": "application_three_stage_cost",
+    "question": "Một nhà máy dùng 2 loại nguyên liệu \\(N_1,N_2\\) để làm 3 loại bán thành phẩm, rồi dùng bán thành phẩm làm 2 loại sản phẩm. Ma trận định mức nguyên liệu cho mỗi bán thành phẩm (hàng: nguyên liệu, cột: bán thành phẩm) là \\(A=\\begin{pmatrix}2&1&3\\\\1&2&1\\end{pmatrix}\\); ma trận định mức bán thành phẩm cho mỗi sản phẩm (hàng: bán thành phẩm, cột: sản phẩm) là \\(B=\\begin{pmatrix}1&2\\\\2&1\\\\1&1\\end{pmatrix}\\). Kế hoạch sản xuất là 10 sản phẩm loại 1 và 20 sản phẩm loại 2; giá nguyên liệu \\(N_1, N_2\\) lần lượt là 5 và 3 (nghìn đồng/đơn vị). Tổng chi phí nguyên liệu (nghìn đồng) là",
+    "matrix": null,
+    "options": [
+      "\\(1630\\)",
+      "\\(390\\)",
+      "\\(1490\\)",
+      "\\(1450\\)"
+    ],
+    "correct": "\\(1630\\)",
+    "solution": "Bước 1: Định mức nguyên liệu cho mỗi sản phẩm: \\(AB=\\begin{pmatrix}7&8\\\\6&5\\end{pmatrix}\\). Bước 2: Nhu cầu nguyên liệu: \\(AB\\,X=\\begin{pmatrix}7&8\\\\6&5\\end{pmatrix}\\begin{pmatrix}10\\\\20\\end{pmatrix}=\\begin{pmatrix}230\\\\160\\end{pmatrix}\\). Bước 3: Chi phí: \\(5\\cdot230+3\\cdot160\\). Bước 4: \\(=1150+480=1630\\) nghìn đồng.",
+    "quick": "Chuỗi giá × nguyên liệu × bán thành phẩm × kế hoạch: \\(p^T A B X\\).",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Ứng dụng ma trận trong sản xuất"
+  },
+  {
+    "id": 88,
+    "type": "application_planning_from_demand",
+    "question": "Để sản xuất mỗi đơn vị sản phẩm \\(S_1, S_2\\) cần lượng nguyên liệu cho bởi ma trận \\(A=\\begin{pmatrix}2&3\\\\1&4\\end{pmatrix}\\) (hàng: nguyên liệu \\(N_1,N_2\\); cột: sản phẩm \\(S_1,S_2\\)). Kho có đúng 130 đơn vị \\(N_1\\) và 140 đơn vị \\(N_2\\). Để dùng hết nguyên liệu, số sản phẩm \\(S_1, S_2\\) cần sản xuất là",
+    "matrix": null,
+    "options": [
+      "\\((35;\\,20)\\)",
+      "\\((10;\\,40)\\)",
+      "\\((20;\\,30)\\)",
+      "\\((30;\\,20)\\)"
+    ],
+    "correct": "\\((20;\\,30)\\)",
+    "solution": "Bước 1: Gọi kế hoạch \\(X=(x_1;x_2)^T\\); nguyên liệu dùng là \\(AX=Y\\) với \\(Y=(130;140)^T\\). Bước 2: \\(\\det A=8-3=5\\), \\(A^{-1}=\\dfrac15\\begin{pmatrix}4&-3\\\\-1&2\\end{pmatrix}\\). Bước 3: \\(X=A^{-1}Y=\\dfrac15(4\\cdot130-3\\cdot140;\\,-130+2\\cdot140)=\\dfrac15(100;150)\\). Bước 4: \\(X=(20;30)\\).",
+    "quick": "Biết nhu cầu nguyên liệu, tìm kế hoạch: \\(X=A^{-1}Y\\).",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra. Hoặc giải hệ 2 ẩn bằng MENU A.",
+    "difficulty": 3,
+    "topic": "Ứng dụng ma trận trong sản xuất"
   }
 ]

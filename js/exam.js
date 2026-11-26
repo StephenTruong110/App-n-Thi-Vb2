@@ -1,5 +1,9 @@
 /* ================================================================
-   exam.js  — CHẾ ĐỘ THI THỬ 50 CÂU  v2
+   exam.js  — CHẾ ĐỘ THI THỬ 50 CÂU  v3
+   ✅ Bố cục theo giao diện thi trên máy tính (HV CSND):
+      50 câu cuộn dọc 1 trang, Phiếu Trả Lời 5×10 bên phải,
+      "Đánh dấu xem lại" từng câu, A−/A+, chế độ tối, 90 phút,
+      hộp thoại nộp bài và điểm Phần 2 thang 70
    ✅ Phân bố 10 Nhận biết – 15 Thông hiểu – 25 Vận dụng (20/30/50%)
    ✅ Phân bố sát đề minh họa: 16 Đại số – 26 Giải tích – 8 PTVP
    ✅ Timer theo timestamp (không bị lệch khi tab ẩn)
@@ -51,13 +55,22 @@ const EXAM_DIST = [
 
 const EXAM_DIFF_COUNTS = { 1: 10, 2: 15, 3: 25 };
 const EXAM_TOTAL = EXAM_DIST.reduce((sum, spec) => sum + spec.n, 0);
-const EXAM_SECS = 100 * 60;
+const EXAM_SECS = 90 * 60;            // Phần 2 (TN/TLN): tối đa 90 phút
+const FULL_SECS = 150 * 60;           // Cả 2 phần trên một trang: 60 + 90 phút
 const LS_KEY = 'vb2_exam50_mcq_v3';
 const WRONG_PAGE = 20;
 const EXAM_NAV_KEY = 'vb2_exam_nav_collapsed_v3';
+const EXAM_FONT_KEY = 'vb2_exam_font_v1';
+const EXAM_FONT_STEPS = [15, 16, 18, 20, 22, 24, 26]; // px
+const EXAM_MAX_SCORE = 70;            // điểm tối đa Phần 2
 
 /* ── STATE ── */
 let examQs = [];  // [{...q, _shuffledOptions:[...], _optMap:{newIdx->origIdx}}]
+let examWithEssay = false; // true = đề kèm Phần 1 tự luận ở đầu trang
+let essayBank = [];     // data/nlxh_de.json
+let essayDe = null;     // đề tự luận của lượt thi này
+let essayText = '';     // bài làm (chỉ luyện, không chấm)
+let _essaySaveT = null;
 let examAnswers = {};  // { qIdx: shuffledOptIdx }
 let examFlagged = new Set();
 let examCurrent = 0;
@@ -68,6 +81,7 @@ let examNavCollapsed = false;
 let wrongPage = 0;   // trang hiện tại trong wrong review
 let allPage = 0;      // trang hiện tại trong review toàn bộ (đúng + sai)
 let allFilter = 'all'; // 'all' | 'ok' | 'wrong' — bộ lọc trong review toàn bộ
+let examFontIdx = 2;   // mặc định 18px
 
 const EX_LETTERS = ['A', 'B', 'C', 'D'];
 const EX_DIFF_LBL = { 1: 'Nhận biết', 2: 'Thông hiểu', 3: 'Vận dụng' };
@@ -84,23 +98,49 @@ async function initExamMode() {
   showScreen('screen-exam');
   loadExamNavState();
   syncExamNavPanelUI();
+  loadExamFont();
+  applyExamFont();
+  syncExamThemeBtn();
   const area = document.getElementById('exam-q-area');
   if (area) area.innerHTML = '<div class="center-box"><div class="spinner"></div><p>Đang tải dữ liệu...</p></div>';
 
   await loadExamDB();
+  await loadEssayBank();
 
   const saved = loadExamProgress();
   if (saved) {
-    const doneCount = Object.keys(saved.examAnswers || {}).length;
     const remaining = Math.max(0, saved.examDeadline - Date.now());
     const rmSecs = Math.round(remaining / 1000);
     const el = document.getElementById('modal-resume-info');
-    if (el) el.textContent =
-      `Bài thi đang dở: đã làm ${doneCount}/${(saved.examQs || []).length} câu, còn ${fmtTime(rmSecs)}.`;
+    if (el) {
+      const doneCount = Object.keys(saved.examAnswers || {}).length;
+      const essayPart = (saved.examWithEssay || saved.essayDeId != null)
+        ? `, tự luận ${essayWords(saved.essayText || '')} chữ` : '';
+      el.textContent = `Bài thi đang dở: đã làm ${doneCount}/${(saved.examQs || []).length} câu${essayPart}, còn ${fmtTime(rmSecs)}.`;
+    }
     openOverlay('modal-resume');
   } else {
-    startFreshExam();
+    if (area) area.innerHTML = '<div class="center-box"><p>Chọn hình thức làm bài để bắt đầu...</p></div>';
+    openOverlay('modal-exam-start');
   }
+}
+
+async function loadEssayBank() {
+  if (essayBank.length) return;
+  try {
+    const r = await fetch('data/nlxh_de.json');
+    if (!r.ok) throw new Error(r.status);
+    essayBank = await r.json();
+  } catch (e) {
+    console.warn('Cannot load nlxh_de.json', e);
+    essayBank = [];
+  }
+}
+
+// "Thi lại từ đầu" trong modal resume → cho chọn lại hình thức
+function chooseNewExam() {
+  closeOverlay('modal-resume');
+  openOverlay('modal-exam-start');
 }
 
 /* ================================================================
@@ -155,14 +195,19 @@ function pickRandom(arr, n) {
 /* ================================================================
    START / RESUME / RETAKE
 ================================================================ */
-function startFreshExam() {
+function startFreshExam(withEssay) {
   closeOverlay('modal-resume');
+  closeOverlay('modal-exam-start');
+  showScreen('screen-exam');
   examQs = buildExamQuestions();
   examAnswers = {};
   examFlagged = new Set();
   examCurrent = 0;
   examDone = false;
-  examDeadline = Date.now() + EXAM_SECS * 1000;
+  essayText = '';
+  examWithEssay = !!(withEssay && essayBank.length);
+  essayDe = examWithEssay ? essayBank[Math.floor(Math.random() * essayBank.length)] : null;
+  examDeadline = Date.now() + (examWithEssay ? FULL_SECS : EXAM_SECS) * 1000;
   saveExamProgress();
   renderExamFull();
   startExamTimer();
@@ -171,11 +216,12 @@ function startFreshExam() {
 // Làm lại đề: giữ nguyên câu hỏi + thứ tự đáp án, reset tất cả câu trả lời
 function retakeExam() {
   closeOverlay('modal-retake');
+  essayText = '';
   examAnswers = {};
   examFlagged = new Set();
   examCurrent = 0;
   examDone = false;
-  examDeadline = Date.now() + EXAM_SECS * 1000;
+  examDeadline = Date.now() + (examWithEssay ? FULL_SECS : EXAM_SECS) * 1000;
   // Re-shuffle options để chống học thuộc vị trí
   examQs = examQs.map(q => shuffleOptions(q));
   saveExamProgress();
@@ -187,19 +233,23 @@ function retakeExam() {
 // Đề mới: build lại hoàn toàn từ ngân hàng
 function newExamFromBank() {
   closeOverlay('modal-retake');
-  startFreshExam();
+  showScreen('screen-exam');
+  openOverlay('modal-exam-start');
 }
 
 function resumeSavedExam() {
   closeOverlay('modal-resume');
   const p = loadExamProgress();
-  if (!p) { startFreshExam(); return; }
+  if (!p) { openOverlay('modal-exam-start'); return; }
   examQs = p.examQs;
   examAnswers = p.examAnswers || {};
   examFlagged = new Set(p.examFlagged || []);
   examCurrent = p.examCurrent || 0;
   examDeadline = p.examDeadline || (Date.now() + EXAM_SECS * 1000);
   examDone = false;
+  examWithEssay = !!(p.examWithEssay || p.examPhase === 'p1' || p.essayDeId != null);
+  essayText = p.essayText || '';
+  essayDe = (p.essayDeId != null && essayBank.find(d => d.id === p.essayDeId)) || p.essayDe || null;
   renderExamFull();
   startExamTimer();
 }
@@ -208,75 +258,148 @@ function resumeSavedExam() {
    RENDER (LAZY — chỉ câu hiện tại)
 ================================================================ */
 function renderExamFull() {
+  _removeMobBar();
+  updateExamModeUI();
   buildNavGrid();
-  renderExamQ();
-  _injectMobBar();
+  renderAllQuestions();
 }
 
-function renderExamQ() {
-  const q = examQs[examCurrent];
-  if (!q) return;
+/* ================================================================
+   PHẦN 1 — TỰ LUẬN NLXH (cùng trang với trắc nghiệm, không chấm)
+================================================================ */
+function escapeHtml(t) {
+  return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
 
-  const done = Object.keys(examAnswers).length;
+function essayWords(t) {
+  t = (t || '').trim();
+  return t ? t.split(/\s+/).length : 0;
+}
+
+// Thanh đầu + dải thông báo theo chế độ đề (có / không có tự luận)
+function updateExamModeUI() {
+  const lbl = document.getElementById('ex-timer-label');
+  if (lbl) lbl.textContent = examWithEssay
+    ? 'THỜI GIAN CÒN LẠI — NLXH + TOÁN (150 PHÚT)'
+    : 'THỜI GIAN CÒN LẠI — PHẦN 2 (TN/TLN)';
+  const info = document.getElementById('exam-infobar');
+  if (info) info.innerHTML = examWithEssay
+    ? '<b>Bài thi 2 phần trên cùng một trang:</b> Phần 1 — NLXH ở đầu trang (chỉ luyện viết, <b>không chấm</b>, bài làm tự lưu), Phần 2 — 50 câu trắc nghiệm bên dưới. Khi nộp chỉ chấm phần trắc nghiệm.'
+    : '<b>Phần 2 — Trắc nghiệm / trả lời ngắn:</b> tối đa 90 phút. Tất cả câu hỏi trên một trang, cuộn để làm; đáp án được lưu ngay khi chọn.';
+}
+
+// Khối tự luận đặt ở đầu trang thi (trước 50 câu trắc nghiệm)
+function essayInputHtml() {
+  if (!examWithEssay) return '';
+  const de = essayDe || { trich_dan: null, nguon: null, yeu_cau: '(Không tải được đề — vẫn có thể luyện viết tự do.)' };
+  return `
+    <div class="ex-part-hdr">
+      <div class="ex-part-title">PHẦN 1: Tự luận — Nghị luận xã hội</div>
+      <div class="ex-part-sub">Tối thiểu 500 chữ · chỉ luyện viết, không chấm · bài làm tự lưu và hiện lại ở màn kết quả</div>
+    </div>
+    <div class="ex-essay-card">
+      <div class="essay-de-tags">
+        ${de.nhom ? '<span class="ref-badge de-tag-nhom">' + escapeHtml(de.nhom) + '</span>' : ''}
+        ${de.dang ? '<span class="ref-badge de-tag-dang">' + escapeHtml(de.dang) + '</span>' : ''}
+        ${de.goc ? '<span class="ref-badge de-tag-goc">' + escapeHtml(de.goc) + '</span>' : ''}
+      </div>
+      <div class="essay-label">Đề thi Viết:</div>
+      <div class="essay-de">${de.trich_dan ? '<div class="de-trich">' + escapeHtml(de.trich_dan) + '</div>' : ''}${de.nguon ? '<div class="de-nguon">' + escapeHtml(de.nguon) + '</div>' : ''}<div class="de-yeucau">${escapeHtml(de.yeu_cau)}</div></div>
+    </div>
+    <div class="ex-essay-card">
+      <div class="essay-count-bar"><span id="essay-count">0 chữ</span> · <span id="essay-saved">chưa lưu</span></div>
+      <div class="essay-label">Bài làm Nghị luận xã hội</div>
+      <textarea id="essay-input" spellcheck="false" placeholder="Viết bài làm của bạn tại đây... (tối thiểu 500 chữ)"></textarea>
+    </div>
+    <div class="essay-p2-divider">▼ Phần 2 — Toán cao cấp </div>`;
+}
+
+function _attachEssayInput() {
+  const ta = document.getElementById('essay-input');
+  if (!ta) return;
+  ta.value = essayText;
+  _updateEssayCount();
+  ta.addEventListener('input', () => {
+    essayText = ta.value;
+    _updateEssayCount();
+    clearTimeout(_essaySaveT);
+    _essaySaveT = setTimeout(() => {
+      saveExamProgress();
+      const sv = document.getElementById('essay-saved');
+      if (sv) sv.textContent = 'Đã lưu lúc ' + new Date().toLocaleTimeString('vi-VN');
+    }, 700);
+  });
+}
+
+function _updateEssayCount() {
+  const el = document.getElementById('essay-count');
+  if (!el) return;
+  const n = essayWords(essayText);
+  el.textContent = n + ' chữ';
+  el.style.color = n >= 500 ? '' : 'var(--amber)';
+}
+
+function renderAllQuestions() {
+  const area = document.getElementById('exam-q-area');
+  if (!area) return;
   const total = examQs.length;
-  const selIdx = examAnswers[examCurrent]; // shuffled index
-  const isFlagged = examFlagged.has(examCurrent);
+
+  area.innerHTML = `
+    ${essayInputHtml()}
+    <div class="ex-part-hdr">
+      <div class="ex-part-title">PHẦN 2: Toán cao cấp</div>
+      <div class="ex-part-sub">${total} câu trắc nghiệm / trả lời ngắn · tối đa 90 phút</div>
+    </div>
+    ${examQs.map((q, i) => examQuestionHtml(q, i)).join('')}
+    <div class="ex-end-row">
+      <span>Đã đến câu cuối. Kiểm tra Phiếu Trả Lời trước khi nộp.</span>
+      <button class="btn-submit-exam" onclick="askSubmitExam()">Nộp bài</button>
+    </div>`;
+
+  _attachEssayInput();
+  updateExamProgressUI();
+  updateNavGrid();
+  area.scrollTop = 0;
+  typesetDebounced(area, 60);
+}
+
+function examQuestionHtml(q, i) {
   const opts = q._shuffledOptions || q.options;
+  const sel = examAnswers[i];
+  const flagged = examFlagged.has(i);
 
-  // Cập nhật topbar
-  const progEl = document.getElementById('ex-prog-text');
-  const barEl = document.getElementById('ex-prog-bar');
-  if (progEl) progEl.textContent = done + ' / ' + total + ' câu đã làm';
-  if (barEl) barEl.style.width = (done / total * 100).toFixed(1) + '%';
-
-  // Matrix HTML
   const matHtml = q.matrix
     ? '<div style="margin:10px 0">\\[\\begin{pmatrix}'
     + q.matrix.map(r => r.join(' & ')).join(' \\\\ ')
     + '\\end{pmatrix}\\]</div>'
     : '';
 
-  // Options HTML
-  const optsHtml = opts.map((opt, i) => `
-    <button class="opt-btn${selIdx === i ? ' selected' : ''}" id="exopt-${i}" onclick="exPickAnswer(${i})">
-      <div class="opt-letter">${EX_LETTERS[i]}</div>
-      <div class="opt-text">${opt}</div>
-    </button>`).join('');
+  const optsHtml = opts.map((opt, k) => `
+      <button type="button" class="opt-btn ex-opt${sel === k ? ' selected' : ''}" onclick="exPickAnswer(${i}, ${k})">
+        <div class="opt-letter">${EX_LETTERS[k]}</div>
+        <div class="opt-text">${opt}</div>
+      </button>`).join('');
 
-  const diffBadge = q.difficulty
-    ? `<span class="diff-badge ${EX_DIFF_CLS[q.difficulty]}">${EX_DIFF_LBL[q.difficulty]}</span>` : '';
-
-  const area = document.getElementById('exam-q-area');
-  if (!area) return;
-
-  area.innerHTML = `
-    <div class="ex-q-card">
-      <div class="ex-q-meta">
-        <div class="ex-q-meta-left">
-          <span class="badge">Câu ${examCurrent + 1}</span>
-          <span class="type-badge">${q.topic || q.type || ''}</span>
-          ${diffBadge}
-        </div>
-        <button class="btn-flag${isFlagged ? ' flagged' : ''}" onclick="exToggleFlag(${examCurrent})">
-          ${isFlagged ? '🚩 Bỏ đánh dấu' : '⚑ Đánh dấu'}
-        </button>
+  return `
+    <section class="ex-q-card${sel !== undefined ? ' answered' : ''}" id="exq-${i}">
+      <div class="ex-q-head">
+        <span class="ex-q-num">Câu ${i + 1}:</span>
+        <span class="ex-q-done-tag">Đã trả lời</span>
       </div>
-      <div class="ex-q-body">
-        <div class="q-text">${q.question}${matHtml}</div>
-        <div class="options" id="ex-opts">${optsHtml}</div>
-      </div>
-      <div class="ex-q-nav">
-        <button class="btn" onclick="exGoTo(${examCurrent - 1})" ${examCurrent === 0 ? 'disabled' : ''}>← Trước</button>
-        <span class="ex-q-nav-info">Câu ${examCurrent + 1} / ${total}</span>
-        ${examCurrent < total - 1
-      ? `<button class="btn primary" onclick="exGoTo(${examCurrent + 1})">Câu sau →</button>`
-      : `<button class="btn primary" onclick="askSubmitExam()">Xem lại &amp; Nộp →</button>`}
-      </div>
-    </div>`;
+      <div class="q-text">${q.question}${matHtml}</div>
+      <div class="options">${optsHtml}</div>
+      <label class="ex-flag${flagged ? ' on' : ''}">
+        <input type="checkbox" ${flagged ? 'checked' : ''} onchange="exToggleFlag(${i})">
+        Đánh dấu xem lại
+      </label>
+    </section>`;
+}
 
-  updateNavGrid();
-  _updateMobBar();
-  typesetDebounced(area);
+function updateExamProgressUI() {
+  const done = Object.keys(examAnswers).length;
+  const total = examQs.length;
+  const progEl = document.getElementById('ex-prog-text');
+  if (progEl) progEl.textContent = done + ' / ' + total + ' câu đã làm';
 }
 
 /* ================================================================
@@ -308,7 +431,6 @@ function updateNavGrid() {
     const cell = document.getElementById('nc-' + i);
     if (!cell) return;
     cell.className = 'nav-cell'
-      + (i === examCurrent ? ' nc-cur' : '')
       + (examAnswers[i] !== undefined ? ' nc-done' : '')
       + (examFlagged.has(i) ? ' nc-flag' : '');
   });
@@ -332,19 +454,18 @@ function syncExamNavPanelUI() {
   const panel = document.querySelector('.exam-nav-panel');
   const btn = document.getElementById('nav-panel-toggle');
   if (!panel) return;
+  const bar = document.querySelector('.exam-topbar');
+  const scr = document.getElementById('screen-exam');
+  if (bar && scr) scr.style.setProperty('--etb-h', bar.offsetHeight + 'px');
   if (window.innerWidth <= 640) {
     const isOpen = panel.classList.contains('mob-open');
     if (btn) {
-      btn.textContent = isOpen ? '▲ Thu gọn' : '▼ Xem câu';
+      btn.textContent = isOpen ? '▲ Thu gọn' : '▼ Xem phiếu';
       btn.setAttribute('aria-expanded', String(isOpen));
     }
   } else {
-    panel.classList.toggle('collapsed', examNavCollapsed);
-    panel.classList.remove('mob-open');
-    if (btn) {
-      btn.textContent = examNavCollapsed ? 'Mở panel' : 'Thu gọn';
-      btn.setAttribute('aria-expanded', examNavCollapsed ? 'false' : 'true');
-    }
+    // Desktop: Phiếu Trả Lời luôn hiển thị bên phải như đề thật
+    panel.classList.remove('collapsed', 'mob-open');
   }
 }
 function toggleExamNavPanel() {
@@ -358,44 +479,87 @@ function toggleExamNavPanel() {
     syncExamNavPanelUI();
   }
 }
+// Bấm số câu trên Phiếu Trả Lời → cuộn tới câu đó
 function exGoTo(idx) {
   if (idx < 0 || idx >= examQs.length) return;
   examCurrent = idx;
-  renderExamQ(); // lazy: chỉ render câu mới
+  const card = document.getElementById('exq-' + idx);
+  if (!card) return;
+  card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  card.classList.remove('jump');
+  void card.offsetWidth;
+  card.classList.add('jump');
+  if (window.innerWidth <= 640) {
+    document.querySelector('.exam-nav-panel')?.classList.remove('mob-open');
+    syncExamNavPanelUI();
+  }
 }
 
 /* ================================================================
    PICK ANSWER — lưu ngay lập tức
 ================================================================ */
-function exPickAnswer(optIdx) {
+function exPickAnswer(qIdx, optIdx) {
   if (examDone) return;
-  examAnswers[examCurrent] = optIdx; // lưu index trong shuffled options
-  saveExamProgress();                // ← lưu NGAY, không debounce
-  // Chỉ update UI options, không rebuild toàn bộ card
-  document.querySelectorAll('#ex-opts .opt-btn').forEach((btn, i) => {
-    btn.classList.toggle('selected', i === optIdx);
-  });
+  examAnswers[qIdx] = optIdx;  // lưu index trong shuffled options
+  examCurrent = qIdx;
+  saveExamProgress();          // lưu NGAY
+  const card = document.getElementById('exq-' + qIdx);
+  if (card) {
+    card.classList.add('answered');
+    card.querySelectorAll('.ex-opt').forEach((btn, k) => {
+      btn.classList.toggle('selected', k === optIdx);
+    });
+  }
   updateNavGrid();
-  // Cập nhật progress bar
-  const done = Object.keys(examAnswers).length;
-  const total = examQs.length;
-  const progEl = document.getElementById('ex-prog-text');
-  const barEl = document.getElementById('ex-prog-bar');
-  if (progEl) progEl.textContent = done + ' / ' + total + ' câu đã làm';
-  if (barEl) barEl.style.width = (done / total * 100).toFixed(1) + '%';
+  updateExamProgressUI();
 }
 
 function exToggleFlag(idx) {
+  if (examDone) return;
   if (examFlagged.has(idx)) examFlagged.delete(idx);
   else examFlagged.add(idx);
-  // Chỉ update nút flag, không rebuild toàn bộ
-  const btn = document.querySelector('.btn-flag');
-  if (btn) {
-    btn.className = 'btn-flag' + (examFlagged.has(idx) ? ' flagged' : '');
-    btn.textContent = examFlagged.has(idx) ? '🚩 Bỏ đánh dấu' : '⚑ Đánh dấu';
+  const on = examFlagged.has(idx);
+  const label = document.querySelector('#exq-' + idx + ' .ex-flag');
+  if (label) {
+    label.classList.toggle('on', on);
+    const cb = label.querySelector('input');
+    if (cb) cb.checked = on;
   }
   updateNavGrid();
   saveExamProgress();
+}
+
+/* ================================================================
+   CỠ CHỮ (A− / A+) & CHẾ ĐỘ TỐI trên thanh đầu
+================================================================ */
+function loadExamFont() {
+  try {
+    const raw = localStorage.getItem(EXAM_FONT_KEY);
+    if (raw === null) return;          // chưa lưu → giữ mặc định 16px
+    const v = Number(raw);
+    if (Number.isInteger(v) && v >= 0 && v < EXAM_FONT_STEPS.length) examFontIdx = v;
+  } catch (e) { }
+}
+
+function applyExamFont() {
+  const scr = document.getElementById('screen-exam');
+  if (scr) scr.style.setProperty('--ex-fs', EXAM_FONT_STEPS[examFontIdx] + 'px');
+}
+
+function exFontStep(delta) {
+  examFontIdx = Math.min(Math.max(examFontIdx + delta, 0), EXAM_FONT_STEPS.length - 1);
+  try { localStorage.setItem(EXAM_FONT_KEY, String(examFontIdx)); } catch (e) { }
+  applyExamFont();
+}
+
+function exToggleTheme() {
+  toggleTheme();
+  syncExamThemeBtn();
+}
+
+function syncExamThemeBtn() {
+  const b = document.getElementById('ex-theme-btn');
+  if (b) b.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
 }
 
 /* ================================================================
@@ -442,7 +606,7 @@ function updateTimerDisplay(secs) {
 function fmtTime(secs) {
   const m = Math.floor(secs / 60);
   const s = secs % 60;
-  return String(m).padStart(3, '0') + ':' + String(s).padStart(2, '0');
+  return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
 }
 
 /* ================================================================
@@ -450,9 +614,26 @@ function fmtTime(secs) {
 ================================================================ */
 function askSubmitExam() {
   const done = Object.keys(examAnswers).length;
-  document.getElementById('ms-done').textContent = done;
-  document.getElementById('ms-skip').textContent = examQs.length - done;
-  document.getElementById('ms-flag').textContent = examFlagged.size;
+  const total = examQs.length;
+  const skip = total - done;
+  const flag = examFlagged.size;
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  set('ms-done', done);
+  set('ms-total', total);
+  set('ms-skip', skip);
+  set('ms-flag', flag);
+  const skipLine = document.getElementById('ms-skip-line');
+  const flagLine = document.getElementById('ms-flag-line');
+  if (skipLine) skipLine.style.display = skip > 0 ? '' : 'none';
+  if (flagLine) flagLine.style.display = flag > 0 ? '' : 'none';
+  const essayLine = document.getElementById('ms-essay-line');
+  if (essayLine) {
+    essayLine.style.display = examWithEssay ? '' : 'none';
+    const n = essayWords(essayText);
+    const el = document.getElementById('ms-essay');
+    if (el) el.textContent = n;
+    essayLine.style.color = (examWithEssay && n < 500) ? 'var(--amber)' : 'var(--muted)';
+  }
   openOverlay('modal-submit');
 }
 
@@ -473,7 +654,7 @@ function doSubmitExam() {
   closeOverlay('modal-submit');
   closeOverlay('modal-timeout');
   examDone = true;
-  const used = EXAM_SECS - Math.round((examDeadline - Date.now()) / 1000);
+  const used = (examWithEssay ? FULL_SECS : EXAM_SECS) - Math.round((examDeadline - Date.now()) / 1000);
   gradeAndShowResults(Math.max(0, used));
   localStorage.removeItem(LS_KEY);
   _removeMobBar();
@@ -482,6 +663,18 @@ function doSubmitExam() {
 /* ================================================================
    RESULTS + WRONG REVIEW (phân trang, xem tất cả)
 ================================================================ */
+function essaySectionHtml() {
+  if (!essayDe && !essayText.trim()) return '';
+  const n = essayWords(essayText);
+  const de = essayDe;
+  return `
+    <div class="essay-review-card">
+      <div class="wr-title">📝 Bài làm tự luận (NLXH) — ${n} chữ${n < 500 ? ' <span style="color:var(--amber)">(chưa đủ tối thiểu 500 chữ)</span>' : ''} · không chấm trong app</div>
+      ${de ? `<div class="de-text">${de.nhom ? '[' + escapeHtml(de.nhom) + (de.dang ? ' · ' + escapeHtml(de.dang) : '') + '] ' : ''}${de.trich_dan ? escapeHtml(de.trich_dan) + ' ' : ''}${escapeHtml(de.yeu_cau)}</div>` : ''}
+      <div class="essay-review">${essayText.trim() ? escapeHtml(essayText) : '(bỏ trống)'}</div>
+    </div>`;
+}
+
 function gradeAndShowResults(timeUsed) {
   let correct = 0;
   const details = examQs.map((q, i) => {
@@ -495,6 +688,8 @@ function gradeAndShowResults(timeUsed) {
 
   const total = examQs.length;
   const pct = Math.round(correct / total * 100);
+  const score70 = total ? correct * EXAM_MAX_SCORE / total : 0;
+  const scoreStr = score70.toFixed(2).replace('.', ',');
   const mm = Math.floor(timeUsed / 60);
   const ss = timeUsed % 60;
   const grade =
@@ -535,7 +730,10 @@ function gradeAndShowResults(timeUsed) {
 
   // Save last result
   localStorage.setItem('vb2_last_result', JSON.stringify({
-    correct, total, pct, timeUsed, grade,
+    correct, total, pct, score70, timeUsed, grade,
+    essayWords: essayWords(essayText),
+    essayText: essayText || null,
+    essayDeId: essayDe ? essayDe.id : null,
     date: new Date().toLocaleDateString('vi-VN'),
     time: new Date().toLocaleTimeString('vi-VN'),
   }));
@@ -552,19 +750,23 @@ function gradeAndShowResults(timeUsed) {
     </div>
 
     <div class="score-hero">
-      <div class="score-circle">
-        <span class="score-num">${correct}</span>
-        <span class="score-den">/ ${total}</span>
-      </div>
-      <div class="score-pct">${pct}%</div>
+      <div class="score-hero-lbl">Điểm Phần 2 — Trắc nghiệm / Trả lời ngắn (tối đa ${EXAM_MAX_SCORE} điểm)</div>
+      <div class="score-big">${scoreStr}<span> / ${EXAM_MAX_SCORE}</span></div>
       <div class="score-grade">${grade}</div>
-      <div class="score-time">⏱ Thời gian: ${mm} phút ${ss} giây · ${new Date().toLocaleDateString('vi-VN')}</div>
+      <div class="score-time">⏱ Thời gian làm bài: ${mm} phút ${ss} giây · ${new Date().toLocaleDateString('vi-VN')}</div>
     </div>
+
+    <div class="score-note">
+      ⏳ <b>Phần 1 — Tự luận (NLXH, tối đa 30 điểm):</b> không chấm trong app.
+      Tổng điểm thi thật = Phần 1 + Phần 2 (tối đa 100 điểm).
+    </div>
+
+    ${essaySectionHtml()}
 
     <div class="res-cards">
       <div class="res-card"><span class="rc-val g">${correct}</span><span class="rc-lbl">Câu đúng</span></div>
-      <div class="res-card"><span class="rc-val r">${total - correct}</span><span class="rc-lbl">Câu sai</span></div>
-      <div class="res-card"><span class="rc-val b">${pct}%</span><span class="rc-lbl">Điểm số</span></div>
+      <div class="res-card"><span class="rc-val r">${total - correct}</span><span class="rc-lbl">Câu sai / bỏ trống</span></div>
+      <div class="res-card"><span class="rc-val b">${pct}%</span><span class="rc-lbl">Tỉ lệ đúng</span></div>
     </div>
 
     <div class="breakdown-card">
@@ -739,7 +941,11 @@ function saveExamProgress() {
       examQs, examAnswers,
       examFlagged: [...examFlagged],
       examCurrent, examDeadline,
+      examWithEssay, essayText,
+      essayDeId: essayDe ? essayDe.id : null,
     }));
+    const t = document.getElementById('ex-save-time');
+    if (t) t.textContent = 'Lưu lúc: ' + new Date().toLocaleTimeString('vi-VN');
   } catch (e) {
     console.warn('localStorage save failed', e);
   }
@@ -772,20 +978,6 @@ function backFromResults() {
   // Trở về đúng phiên luyện chuyên đề đã lưu
   switchMode('practice');
 }
-/* ================================================================
-   KEYBOARD — exam screen
-================================================================ */
-document.addEventListener('keydown', e => {
-  if (!document.getElementById('screen-exam')?.classList.contains('active')) return;
-  if (examDone) return;
-  if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
-  if (e.key === 'ArrowRight' || e.key === 'n') { e.preventDefault(); exGoTo(examCurrent + 1); }
-  if (e.key === 'ArrowLeft' || e.key === 'p') { e.preventDefault(); exGoTo(examCurrent - 1); }
-  if (e.key === 'f' || e.key === 'F') { e.preventDefault(); exToggleFlag(examCurrent); }
-  const idx = 'abcd'.indexOf(e.key.toLowerCase());
-  if (idx >= 0) { e.preventDefault(); exPickAnswer(idx); }
-});
-
 // Khi tab được focus lại, đồng bộ timer ngay
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden && !examDone && examDeadline > 0) {
@@ -995,53 +1187,16 @@ function hideWrongBankControls() {
 }
 
 /* ================================================================
-   MOBILE BOTTOM NAV BAR
+   MOBILE — bố cục mới cuộn dọc nên không cần thanh Trước/Sau.
+   Giữ _removeMobBar vì app.js vẫn gọi (dọn thanh cũ nếu còn).
 ================================================================ */
 function _removeMobBar() {
   const el = document.getElementById('_mob-bar');
   if (el) el.remove();
 }
-function _injectMobBar() {
-  if (window.innerWidth > 640) { _removeMobBar(); return; }
-  _removeMobBar();
-  const bar = document.createElement('div');
-  bar.id = '_mob-bar'; bar.className = 'mob-exam-bar';
-  bar.innerHTML =
-    '<button class="meb-btn" id="meb-prev" onclick="_mobPrev()">&#8592; Trước</button>' +
-    '<span class="meb-info" id="meb-info">- / -</span>' +
-    '<button class="meb-btn primary" id="meb-next" onclick="_mobNext()">Tiếp &#8594;</button>';
-  document.body.appendChild(bar);
-  _updateMobBar();
-}
-
-function _updateMobBar() {
-  const prev = document.getElementById('meb-prev');
-  const next = document.getElementById('meb-next');
-  const info = document.getElementById('meb-info');
-
-  if (!prev || !next) return;
-
-  // Sửa 70 thành EXAM_TOTAL
-  const total = examQs.length || EXAM_TOTAL;
-  const cur = examCurrent;
-
-  prev.disabled = cur <= 0;
-
-  const isLast = cur >= total - 1;
-
-  next.textContent = isLast ? 'Nộp bài ✓' : 'Tiếp →';
-  next.onclick = isLast ? askSubmitExam : _mobNext;
-
-  if (info) {
-    info.textContent = `${cur + 1} / ${total}`;
-  }
-}
-function _mobPrev() { if (examCurrent > 0) { examCurrent--; renderExamQ(); } }
-function _mobNext() { if (examCurrent < examQs.length - 1) { examCurrent++; renderExamQ(); } }
 window.addEventListener('resize', function () {
   clearTimeout(window._resT);
   window._resT = setTimeout(function () {
-    const isExam = document.getElementById('screen-exam')?.classList.contains('active');
-    if (isExam) _injectMobBar(); else _removeMobBar();
+    if (document.getElementById('screen-exam')?.classList.contains('active')) syncExamNavPanelUI();
   }, 250);
 });

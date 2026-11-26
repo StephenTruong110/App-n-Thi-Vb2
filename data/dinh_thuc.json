@@ -1397,5 +1397,401 @@
     "casio": "Không cần CASIO.",
     "difficulty": 2,
     "topic": "Định thức – Ứng dụng"
+  },
+  {
+    "id": 69,
+    "type": "det4",
+    "question": "Tính định thức của ma trận \\(A=\\begin{pmatrix}1&2&0&1\\\\2&5&1&3\\\\0&1&3&2\\\\1&3&2&4\\end{pmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "\\(9\\)",
+      "\\(5\\)",
+      "\\(-3\\)",
+      "\\(3\\)"
+    ],
+    "correct": "\\(3\\)",
+    "solution": "Bước 1: Lấy \\(R_2-2R_1\\), \\(R_4-R_1\\) (không đổi định thức), cột 1 chỉ còn phần tử 1 ở hàng 1: \\(R_2=(0,1,1,1)\\), \\(R_4=(0,1,2,3)\\). Bước 2: Khai triển theo cột 1: \\(\\det A=\\begin{vmatrix}1&1&1\\\\1&3&2\\\\1&2&3\\end{vmatrix}\\). Bước 3: Lấy \\(R_2-R_1\\), \\(R_3-R_1\\): định thức bằng \\(\\begin{vmatrix}1&1&1\\\\0&2&1\\\\0&1&2\\end{vmatrix}\\). Bước 4: Khai triển theo cột 1: \\(2\\cdot2-1\\cdot1=3\\).",
+    "quick": "Cấp 4: tạo số 0 ở cột 1 bằng phép cộng hàng, hạ về cấp 3 rồi lại hạ về cấp 2.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix) → nhập ma trận → OPTN → Determinant để kiểm tra kết quả.",
+    "difficulty": 3,
+    "topic": "Định thức"
+  },
+  {
+    "id": 70,
+    "type": "det4_tridiagonal",
+    "question": "Tính định thức \\(D=\\begin{vmatrix}2&1&0&0\\\\1&2&1&0\\\\0&1&2&1\\\\0&0&1&2\\end{vmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "\\(5\\)",
+      "\\(3\\)",
+      "\\(16\\)",
+      "\\(4\\)"
+    ],
+    "correct": "\\(5\\)",
+    "solution": "Bước 1: Gọi \\(D_n\\) là định thức cấp \\(n\\) có đường chéo chính bằng 2, hai đường chéo kề bằng 1, còn lại bằng 0. Bước 2: Khai triển theo hàng 1 được công thức truy hồi \\(D_n=2D_{n-1}-D_{n-2}\\). Bước 3: \\(D_1=2\\), \\(D_2=4-1=3\\), suy ra \\(D_3=2\\cdot3-2=4\\). Bước 4: \\(D_4=2\\cdot4-3=5\\).",
+    "quick": "Ma trận ba đường chéo (2, 1): \\(D_n=n+1\\).",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix) → nhập ma trận → OPTN → Determinant để kiểm tra kết quả.",
+    "difficulty": 3,
+    "topic": "Định thức"
+  },
+  {
+    "id": 71,
+    "type": "det4",
+    "question": "Tính định thức của ma trận \\(B=\\begin{pmatrix}2&1&3&1\\\\1&0&2&1\\\\3&2&1&0\\\\1&1&1&2\\end{pmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "\\(12\\)",
+      "\\(6\\)",
+      "\\(-6\\)",
+      "\\(4\\)"
+    ],
+    "correct": "\\(6\\)",
+    "solution": "Bước 1: Đổi chỗ \\(R_1\\leftrightarrow R_2\\) để phần tử góc bằng 1, định thức đổi dấu: \\(\\det B=-\\det B'\\) với \\(B'\\) có hàng đầu \\((1,0,2,1)\\). Bước 2: Lấy \\(R_2-2R_1\\), \\(R_3-3R_1\\), \\(R_4-R_1\\) được các hàng \\((0,1,-1,-1)\\), \\((0,2,-5,-3)\\), \\((0,1,-1,1)\\). Bước 3: Khai triển theo cột 1: \\(\\det B'=\\begin{vmatrix}1&-1&-1\\\\2&-5&-3\\\\1&-1&1\\end{vmatrix}\\). Lấy \\(R_2-2R_1\\), \\(R_3-R_1\\) được \\(\\begin{vmatrix}1&-1&-1\\\\0&-3&-1\\\\0&0&2\\end{vmatrix}=-6\\). Bước 4: \\(\\det B=-(-6)=6\\).",
+    "quick": "Đổi chỗ hai hàng nhớ đổi dấu; đưa về tam giác rồi nhân đường chéo.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix) → nhập ma trận → OPTN → Determinant để kiểm tra kết quả.",
+    "difficulty": 3,
+    "topic": "Định thức"
+  },
+  {
+    "id": 72,
+    "type": "det_property_chain",
+    "question": "Cho \\(A\\) là ma trận vuông cấp 3 với \\(\\det A=2\\). Tính \\(\\det\\big(2A^{-1}\\,A^{T}\\operatorname{adj}(A)\\big)\\).",
+    "matrix": null,
+    "options": [
+      "\\(8\\)",
+      "\\(16\\)",
+      "\\(32\\)",
+      "\\(64\\)"
+    ],
+    "correct": "\\(32\\)",
+    "solution": "Bước 1: \\(\\det(2A^{-1})=2^3\\cdot\\dfrac{1}{\\det A}=\\dfrac{8}{2}=4\\). Bước 2: \\(\\det(A^T)=\\det A=2\\). Bước 3: Với ma trận cấp \\(n\\): \\(\\det(\\operatorname{adj}A)=(\\det A)^{n-1}=2^2=4\\). Bước 4: Định thức của tích bằng tích các định thức: \\(4\\cdot2\\cdot4=32\\).",
+    "quick": "\\(\\det(kA)=k^n\\det A\\), \\(\\det(\\operatorname{adj}A)=(\\det A)^{n-1}\\).",
+    "casio": "Không cần CASIO; dùng tính chất định thức. Có thể kiểm tra bằng một ma trận cụ thể có det = 2, ví dụ diag(2,1,1).",
+    "difficulty": 3,
+    "topic": "Tính chất định thức"
+  },
+  {
+    "id": 73,
+    "type": "row_operation_chain_4x4",
+    "question": "Cho ma trận \\(A\\) cấp 4 có các hàng \\(R_1,R_2,R_3,R_4\\) và \\(\\det A=3\\). Ma trận \\(B\\) có các hàng lần lượt là \\(2R_1,\\; R_2-5R_1,\\; R_4,\\; R_3\\). Tính \\(\\det B\\).",
+    "matrix": null,
+    "options": [
+      "\\(-12\\)",
+      "\\(30\\)",
+      "\\(-6\\)",
+      "\\(6\\)"
+    ],
+    "correct": "\\(-6\\)",
+    "solution": "Bước 1: Hàng 1 nhân 2 nên định thức nhân 2. Bước 2: Hàng 2 là \\(R_2\\) cộng bội của \\(R_1\\) nên không làm thay đổi định thức. Bước 3: Đổi chỗ hàng 3 và hàng 4 làm định thức đổi dấu. Bước 4: \\(\\det B=2\\cdot1\\cdot(-1)\\cdot3=-6\\).",
+    "quick": "Nhân hàng với k: nhân k; cộng bội hàng: giữ nguyên; đổi chỗ: đổi dấu.",
+    "casio": "Kiểm tra bằng CASIO với một ma trận cụ thể có det = 3 rồi thực hiện các phép biến đổi.",
+    "difficulty": 3,
+    "topic": "Tính chất định thức"
+  },
+  {
+    "id": 74,
+    "type": "structured_invertible_parameter_4x4",
+    "question": "Cho ma trận \\(M(a)=\\begin{pmatrix}a&-1&-1&-1\\\\-1&a&-1&-1\\\\-1&-1&a&-1\\\\-1&-1&-1&a\\end{pmatrix}\\). Tập hợp tất cả các giá trị thực của \\(a\\) để \\(M(a)\\) không khả nghịch là",
+    "matrix": null,
+    "options": [
+      "\\(\\{-3;\\,1\\}\\)",
+      "\\(\\{1;\\,3\\}\\)",
+      "\\(\\{-1;\\,-3\\}\\)",
+      "\\(\\{-1;\\,3\\}\\)"
+    ],
+    "correct": "\\(\\{-1;\\,3\\}\\)",
+    "solution": "Bước 1: Cộng tất cả các cột vào cột 1, mọi phần tử cột 1 bằng \\(a+3\\cdot(-1)=a-3\\); rút \\(a-3\\) ra ngoài, cột 1 toàn số 1. Bước 2: Lấy các hàng 2, 3, 4 trừ hàng 1, được ma trận tam giác với đường chéo \\(1, a+1, a+1, a+1\\). Bước 3: \\(\\det M(a)=(a-3)(a+1)^3\\). Bước 4: \\(M(a)\\) không khả nghịch \\(\\Leftrightarrow a\\in\\{-1;3\\}\\). (Đáp án \\(\\{-3;1\\}\\) là của ma trận có ngoài chéo bằng \\(+1\\) — chú ý dấu.)",
+    "quick": "Chéo \\(a\\), ngoài chéo \\(b\\), cấp 4: \\(\\det=(a+3b)(a-b)^{3}\\); ở đây \\(b=-1\\).",
+    "casio": "CASIO: thay từng giá trị a trong đáp án vào ma trận 4×4, tính Det; giá trị cho Det = 0 là đáp án.",
+    "difficulty": 3,
+    "topic": "Định thức ma trận đặc biệt"
+  },
+  {
+    "id": 75,
+    "type": "structured_system_unique_4x4",
+    "question": "Hệ phương trình tuyến tính bốn ẩn có ma trận hệ số \\(A_m=\\begin{pmatrix}m&2&2&2\\\\2&m&2&2\\\\2&2&m&2\\\\2&2&2&m\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-6;\\,2\\}\\)",
+      "\\(m\\notin\\{6;\\,2\\}\\)",
+      "\\(m\\notin\\{-6;\\,-2\\}\\)",
+      "\\(m\\notin\\{-8;\\,2\\}\\)"
+    ],
+    "correct": "\\(m\\notin\\{-6;\\,2\\}\\)",
+    "solution": "Bước 1: Hệ vuông có nghiệm duy nhất với mọi vế phải \\(\\Leftrightarrow \\det A_m\\ne0\\). Bước 2: Cộng các cột vào cột 1: mọi phần tử cột 1 bằng \\(m+6\\), rút ra ngoài. Bước 3: Trừ hàng 1 cho các hàng còn lại được đường chéo \\(1, m-2, m-2, m-2\\), nên \\(\\det A_m=(m+6)(m-2)^3\\). Bước 4: \\(\\det A_m\\ne0\\Leftrightarrow m\\ne-6\\) và \\(m\\ne2\\).",
+    "quick": "\\(\\det=(m+3\\cdot2)(m-2)^3\\).",
+    "casio": "CASIO: thay từng giá trị trong đáp án vào ma trận 4×4, tính Det; giá trị nào cho Det = 0 là giá trị bị loại.",
+    "difficulty": 3,
+    "topic": "Định thức ma trận đặc biệt"
+  },
+  {
+    "id": 76,
+    "type": "structured_determinant_4x4",
+    "question": "Tính định thức \\(D=\\begin{vmatrix}3&-1&-1&-1\\\\-1&3&-1&-1\\\\-1&-1&3&-1\\\\-1&-1&-1&3\\end{vmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "\\(-64\\)",
+      "\\(64\\)",
+      "\\(384\\)",
+      "\\(0\\)"
+    ],
+    "correct": "\\(0\\)",
+    "solution": "Bước 1: Ma trận có đường chéo bằng 3, ngoài đường chéo bằng \\(-1\\). Bước 2: Cộng tất cả các cột vào cột 1: mỗi phần tử cột 1 bằng \\(3+3\\cdot(-1)=0\\). Bước 3: Định thức có một cột toàn số 0 nên bằng 0. Bước 4: Cách khác: \\(D=(3-3)(3+1)^3=0\\).",
+    "quick": "Tổng mỗi hàng bằng 0 ⇒ định thức bằng 0.",
+    "casio": "CASIO fx-580VNX: MENU 4 (Matrix) → nhập ma trận → OPTN → Determinant để kiểm tra kết quả.",
+    "difficulty": 3,
+    "topic": "Định thức ma trận đặc biệt"
+  },
+  {
+    "id": 77,
+    "type": "structured_rank_values_4x4",
+    "question": "Cho \\(M(a)=\\begin{pmatrix}a&1&1&1\\\\1&a&1&1\\\\1&1&a&1\\\\1&1&1&a\\end{pmatrix}\\). Gọi \\(r_1\\) là hạng của \\(M(1)\\), \\(r_2\\) là hạng của \\(M(-3)\\). Tính \\(r_1+2r_2\\).",
+    "matrix": null,
+    "options": [
+      "\\(5\\)",
+      "\\(9\\)",
+      "\\(7\\)",
+      "\\(10\\)"
+    ],
+    "correct": "\\(7\\)",
+    "solution": "Bước 1: \\(\\det M(a)=(a+3)(a-1)^3\\), nên tại \\(a=1\\) và \\(a=-3\\) hạng nhỏ hơn 4. Bước 2: \\(M(1)\\) có mọi phần tử bằng 1, các hàng giống nhau nên \\(r_1=1\\). Bước 3: \\(M(-3)\\) có tổng mỗi hàng bằng 0 nên \\(r_2\\le3\\); định thức con cấp 3 góc trên trái là \\(\\begin{vmatrix}-3&1&1\\\\1&-3&1\\\\1&1&-3\\end{vmatrix}=(-3+2)(-4)^2=-16\\ne0\\), nên \\(r_2=3\\). Bước 4: \\(r_1+2r_2=1+6=7\\).",
+    "quick": "Nghiệm bội của det không có nghĩa hạng giảm cùng mức: phải xét riêng từng giá trị.",
+    "casio": "CASIO không tính hạng trực tiếp; dùng định thức con để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Định thức & hạng"
+  },
+  {
+    "id": 78,
+    "type": "determinant_equation_structured",
+    "question": "Tập nghiệm của phương trình \\(\\begin{vmatrix}x-1&2&2\\\\2&x-1&2\\\\2&2&x-1\\end{vmatrix}=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(\\{3\\}\\)",
+      "\\(\\{-3;\\,3\\}\\)",
+      "\\(\\{-3;\\,-1\\}\\)",
+      "\\(\\{-5;\\,3\\}\\)"
+    ],
+    "correct": "\\(\\{-3;\\,3\\}\\)",
+    "solution": "Bước 1: Cộng các cột vào cột 1, mỗi phần tử cột 1 bằng \\(x+3\\); rút \\(x+3\\) ra ngoài. Bước 2: Trừ hàng 1 cho hàng 2 và hàng 3, đường chéo còn lại là \\(x-3, x-3\\). Bước 3: Định thức bằng \\((x+3)(x-3)^2\\). Bước 4: Phương trình có nghiệm \\(x=-3\\) và \\(x=3\\) (nghiệm kép), tập nghiệm \\(\\{-3;3\\}\\).",
+    "quick": "Chéo \\(x-1\\), ngoài chéo 2, cấp 3: \\(\\det=(x-1+4)(x-1-2)^2\\).",
+    "casio": "CASIO: thay từng giá trị x vào ma trận, Det = 0 thì nhận.",
+    "difficulty": 3,
+    "topic": "Phương trình định thức"
+  },
+  {
+    "id": 79,
+    "type": "determinant_equation_sum_roots",
+    "question": "Tổng các nghiệm thực phân biệt của phương trình \\(\\begin{vmatrix}1&x&x\\\\x&1&x\\\\x&x&1\\end{vmatrix}=0\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{1}{2}\\)",
+      "\\(1\\)",
+      "\\(-\\dfrac{1}{2}\\)",
+      "\\(\\dfrac{3}{2}\\)"
+    ],
+    "correct": "\\(\\dfrac{1}{2}\\)",
+    "solution": "Bước 1: Đây là ma trận chéo 1, ngoài chéo \\(x\\), cấp 3. Bước 2: Cộng các cột vào cột 1 được nhân tử \\(1+2x\\); trừ hàng 1 cho các hàng khác được đường chéo \\(1-x, 1-x\\). Bước 3: Định thức bằng \\((1+2x)(1-x)^2\\), nghiệm \\(x=-\\dfrac12\\) và \\(x=1\\) (kép). Bước 4: Tổng các nghiệm phân biệt: \\(-\\dfrac12+1=\\dfrac12\\).",
+    "quick": "Nghiệm kép chỉ tính một lần khi đề hỏi nghiệm phân biệt.",
+    "casio": "CASIO: giải phương trình bậc 3 (MENU A) sau khi khai triển \\(2x^3-3x^2+1=0\\).",
+    "difficulty": 3,
+    "topic": "Phương trình định thức"
+  },
+  {
+    "id": 80,
+    "type": "determinant_equation_sum_squares",
+    "question": "Gọi \\(S\\) là tập các giá trị thực của \\(m\\) để \\(\\det\\begin{pmatrix}m&1&0\\\\1&m&1\\\\0&1&m\\end{pmatrix}=0\\). Tổng bình phương các phần tử của \\(S\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(0\\)",
+      "\\(4\\)",
+      "\\(8\\)"
+    ],
+    "correct": "\\(4\\)",
+    "solution": "Bước 1: Khai triển theo hàng 1: \\(\\det=m(m^2-1)-1\\cdot(m-0)=m^3-2m\\). Bước 2: \\(m^3-2m=0\\Leftrightarrow m(m^2-2)=0\\). Bước 3: \\(S=\\{0;\\sqrt2;-\\sqrt2\\}\\). Bước 4: Tổng bình phương: \\(0+2+2=4\\).",
+    "quick": "Ba đường chéo \\((m,1)\\) cấp 3: \\(\\det=m^3-2m\\).",
+    "casio": "CASIO: giải \\(m^3-2m=0\\) bằng MENU A rồi cộng bình phương các nghiệm.",
+    "difficulty": 3,
+    "topic": "Định thức & tham số"
+  },
+  {
+    "id": 81,
+    "type": "determinant_parameter_4x4",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2&0&1\\\\0&1&1&2\\\\2&m&1&0\\\\1&0&2&1\\end{pmatrix}\\). Tìm \\(m\\) để \\(\\det A=8\\).",
+    "matrix": null,
+    "options": [
+      "\\(m=2\\)",
+      "\\(m=-1\\)",
+      "\\(m=3\\)",
+      "\\(m=1\\)"
+    ],
+    "correct": "\\(m=3\\)",
+    "solution": "Bước 1: Lấy \\(R_3-2R_1=(0,m-4,1,-2)\\), \\(R_4-R_1=(0,-2,2,0)\\); cột 1 chỉ còn phần tử 1. Bước 2: Khai triển theo cột 1: \\(\\det A=\\begin{vmatrix}1&1&2\\\\m-4&1&-2\\\\-2&2&0\\end{vmatrix}\\). Bước 3: Khai triển theo hàng 1: \\(1\\cdot(0+4)-1\\cdot(0-4)+2\\cdot\\big(2(m-4)+2\\big)=4m-4\\). Bước 4: \\(4m-4=8\\Leftrightarrow m=3\\). (\\(m=1\\) là giá trị làm \\(\\det A=0\\).)",
+    "quick": "Tham số chỉ ở một hàng ⇒ định thức bậc nhất theo m; đưa tham số vào định thức cấp 3 rồi khai triển.",
+    "casio": "CASIO: thay từng m trong đáp án vào ma trận 4×4, tính Det.",
+    "difficulty": 3,
+    "topic": "Định thức & tham số"
+  },
+  {
+    "id": 82,
+    "type": "invertible_integer_count_3x3",
+    "question": "Có bao nhiêu số nguyên \\(m\\in[-5;5]\\) để ma trận \\(A=\\begin{pmatrix}1&m&1\\\\m&1&1\\\\1&1&m\\end{pmatrix}\\) khả nghịch?",
+    "matrix": null,
+    "options": [
+      "\\(8\\)",
+      "\\(11\\)",
+      "\\(9\\)",
+      "\\(10\\)"
+    ],
+    "correct": "\\(9\\)",
+    "solution": "Bước 1: Cộng các cột vào cột 1, mỗi phần tử cột 1 bằng \\(m+2\\); rút \\(m+2\\) ra ngoài. Bước 2: Khai triển phần còn lại được \\(\\det A=-(m+2)(m-1)^2\\). Bước 3: \\(A\\) khả nghịch \\(\\Leftrightarrow m\\ne-2\\) và \\(m\\ne1\\). Bước 4: Đoạn \\([-5;5]\\) có 11 số nguyên, bỏ \\(-2\\) và \\(1\\) còn 9 số.",
+    "quick": "Hoán vị hai cột đầu cho ma trận dạng chéo m, ngoài chéo 1 (đổi dấu): \\(\\det=-(m+2)(m-1)^2\\).",
+    "casio": "CASIO: TABLE với f(m) = det khai triển, đếm giá trị m nguyên làm f = 0.",
+    "difficulty": 3,
+    "topic": "Định thức & khả nghịch"
+  },
+  {
+    "id": 83,
+    "type": "invertible_trig_count",
+    "question": "Cho ma trận \\(A(x)=\\begin{pmatrix}\\sin x&\\cos x\\\\\\cos x&\\sin x\\end{pmatrix}\\). Số giá trị \\(x\\in[0;2\\pi]\\) để \\(A(x)\\) không khả nghịch là",
+    "matrix": null,
+    "options": [
+      "\\(8\\)",
+      "\\(4\\)",
+      "\\(3\\)",
+      "\\(2\\)"
+    ],
+    "correct": "\\(4\\)",
+    "solution": "Bước 1: \\(\\det A(x)=\\sin^2x-\\cos^2x=-\\cos2x\\). Bước 2: \\(A(x)\\) không khả nghịch \\(\\Leftrightarrow\\cos2x=0\\Leftrightarrow 2x=\\dfrac{\\pi}{2}+k\\pi\\Leftrightarrow x=\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2}\\). Bước 3: Trong \\([0;2\\pi]\\) có \\(x=\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\). Bước 4: Có 4 giá trị.",
+    "quick": "\\(\\sin^2x-\\cos^2x=-\\cos2x\\); chu kỳ của nghiệm là \\(\\pi/2\\).",
+    "casio": "CASIO: không cần; nếu muốn kiểm tra, thay x = π/4 (chế độ Rad) vào sin²x − cos²x.",
+    "difficulty": 3,
+    "topic": "Định thức & khả nghịch"
+  },
+  {
+    "id": 84,
+    "type": "invertible_vandermonde_parameter",
+    "question": "Ma trận \\(A=\\begin{pmatrix}1&1&1\\\\1&m&m^2\\\\1&2&4\\end{pmatrix}\\) khả nghịch khi và chỉ khi",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{1;\\,4\\}\\)",
+      "\\(m\\ne2\\)",
+      "\\(m\\notin\\{-1;\\,-2\\}\\)",
+      "\\(m\\notin\\{1;\\,2\\}\\)"
+    ],
+    "correct": "\\(m\\notin\\{1;\\,2\\}\\)",
+    "solution": "Bước 1: Nhận dạng ma trận Vandermonde với các nút \\(1, m, 2\\) (mỗi hàng có dạng \\(1, t, t^2\\)). Bước 2: \\(\\det A=(m-1)(2-1)(2-m)\\). Bước 3: \\(\\det A=0\\Leftrightarrow m=1\\) hoặc \\(m=2\\) (hai nút trùng nhau). Bước 4: Vậy \\(A\\) khả nghịch \\(\\Leftrightarrow m\\notin\\{1;2\\}\\).",
+    "quick": "Vandermonde bằng 0 khi và chỉ khi có hai nút trùng nhau.",
+    "casio": "CASIO: thay từng giá trị m trong đáp án, tính Det.",
+    "difficulty": 2,
+    "topic": "Định thức & khả nghịch"
+  },
+  {
+    "id": 85,
+    "type": "rank_matrix_4x4",
+    "question": "Hạng của ma trận \\(A=\\begin{pmatrix}1&2&0&1\\\\2&4&1&3\\\\1&2&1&2\\\\3&6&1&4\\end{pmatrix}\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(4\\)",
+      "\\(1\\)",
+      "\\(3\\)"
+    ],
+    "correct": "\\(2\\)",
+    "solution": "Bước 1: Lấy \\(R_2-2R_1\\), \\(R_3-R_1\\), \\(R_4-3R_1\\). Bước 2: Ba hàng mới đều bằng \\((0,0,1,1)\\). Bước 3: Lấy hàng 3 và hàng 4 trừ hàng 2 được hai hàng 0; ma trận bậc thang còn 2 hàng khác 0. Bước 4: Vậy \\(r(A)=2\\). (Dấu hiệu nhanh: cột 2 = 2 × cột 1 và \\(\\det A=0\\).)",
+    "quick": "Cột 2 tỉ lệ cột 1 là dấu hiệu hạng giảm; đưa về bậc thang rồi đếm hàng khác 0.",
+    "casio": "CASIO: MENU 4, Det = 0 loại ngay hạng 4; kiểm tra một định thức con cấp 3 (cũng bằng 0) rồi cấp 2 khác 0.",
+    "difficulty": 3,
+    "topic": "Định thức & hạng"
+  },
+  {
+    "id": 86,
+    "type": "rank_adjugate_sum",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2&1&0\\\\0&1&1&1\\\\1&3&2&1\\\\2&1&-1&3\\end{pmatrix}\\). Tính \\(r(A)+r(\\operatorname{adj}A)\\), với \\(\\operatorname{adj}A\\) là ma trận phụ hợp của \\(A\\).",
+    "matrix": null,
+    "options": [
+      "\\(7\\)",
+      "\\(4\\)",
+      "\\(6\\)",
+      "\\(3\\)"
+    ],
+    "correct": "\\(4\\)",
+    "solution": "Bước 1: Nhận thấy \\(R_3=R_1+R_2\\) nên \\(\\det A=0\\) và \\(r(A)\\le3\\). Bước 2: Ba hàng \\(R_1,R_2,R_4\\) độc lập (đưa về bậc thang còn 3 hàng khác 0), nên \\(r(A)=3=n-1\\). Bước 3: Với ma trận cấp \\(n\\): nếu \\(r(A)=n-1\\) thì \\(r(\\operatorname{adj}A)=1\\). Bước 4: \\(r(A)+r(\\operatorname{adj}A)=3+1=4\\).",
+    "quick": "\\(r(\\operatorname{adj}A)=n\\) nếu \\(r(A)=n\\); \\(=1\\) nếu \\(r(A)=n-1\\); \\(=0\\) nếu \\(r(A)<n-1\\).",
+    "casio": "Không cần CASIO; dùng quy tắc hạng của ma trận phụ hợp.",
+    "difficulty": 3,
+    "topic": "Định thức & hạng"
+  },
+  {
+    "id": 87,
+    "type": "rank_matrix_index_formula",
+    "question": "Cho ma trận vuông \\(A=(a_{ij})\\) cấp 4 với \\(a_{ij}=i+j-1\\). Hạng của \\(A\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(3\\)",
+      "\\(1\\)",
+      "\\(4\\)"
+    ],
+    "correct": "\\(2\\)",
+    "solution": "Bước 1: Viết ma trận: các hàng là \\((1,2,3,4),(2,3,4,5),(3,4,5,6),(4,5,6,7)\\). Bước 2: Lấy \\(R_2-R_1\\), \\(R_3-R_1\\), \\(R_4-R_1\\) được \\((1,1,1,1)\\), \\((2,2,2,2)\\), \\((3,3,3,3)\\). Bước 3: Ba hàng này tỉ lệ nhau, chỉ còn một hàng độc lập; cùng với \\(R_1\\) không tỉ lệ \\((1,1,1,1)\\). Bước 4: Vậy \\(r(A)=2\\).",
+    "quick": "Mỗi hàng là cấp số cộng ⇒ mọi hàng là tổ hợp của \\((1,1,1,1)\\) và \\((0,1,2,3)\\) ⇒ hạng 2.",
+    "casio": "Không cần CASIO.",
+    "difficulty": 2,
+    "topic": "Định thức & hạng"
+  },
+  {
+    "id": 88,
+    "type": "rank_parameter_4x4_sum",
+    "question": "Cho \\(A=\\begin{pmatrix}1&2&-1&3\\\\2&5&-1&7\\\\3&7&m-2&10\\\\1&3&0&m+1\\end{pmatrix}\\). Tổng các giá trị của \\(m\\) để \\(r(A)=3\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(-3\\)",
+      "\\(0\\)",
+      "\\(3\\)",
+      "\\(6\\)"
+    ],
+    "correct": "\\(3\\)",
+    "solution": "Bước 1: \\(R_2-2R_1=(0,1,1,1)\\), \\(R_3-3R_1=(0,1,m+1,1)\\), \\(R_4-R_1=(0,1,1,m-2)\\). Bước 2: Lấy hàng 3 và hàng 4 trừ hàng 2: \\((0,0,m,0)\\) và \\((0,0,0,m-3)\\). Bước 3: Ma trận bậc thang có đường chéo \\(1,1,m,m-3\\). Nếu \\(m\\ne0, m\\ne3\\) thì \\(r(A)=4\\); nếu \\(m=0\\) hoặc \\(m=3\\) thì đúng một hàng bằng 0 nên \\(r(A)=3\\). Bước 4: Tổng các giá trị: \\(0+3=3\\).",
+    "quick": "Đưa về bậc thang, đọc đường chéo: mỗi phần tử chéo bằng 0 làm mất một hàng.",
+    "casio": "CASIO: Det = m(m − 3); thay m = 0, 3 rồi kiểm tra một định thức con cấp 3 khác 0.",
+    "difficulty": 3,
+    "topic": "Định thức & hạng"
+  },
+  {
+    "id": 89,
+    "type": "rank_parameter_4x4_product",
+    "question": "Cho ma trận \\(B=\\begin{pmatrix}1&1&2&1\\\\2&m+1&4&2\\\\1&1&m+2&1\\\\2&2&4&m\\end{pmatrix}\\). Tích tất cả các giá trị thực của \\(m\\) để \\(r(B)=3\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(6\\)",
+      "\\(2\\)",
+      "\\(3\\)",
+      "\\(0\\)"
+    ],
+    "correct": "\\(0\\)",
+    "solution": "Bước 1: \\(R_2-2R_1=(0,m-1,0,0)\\), \\(R_3-R_1=(0,0,m,0)\\), \\(R_4-2R_1=(0,0,0,m-2)\\). Bước 2: Ma trận bậc thang có đường chéo \\(1,\\;m-1,\\;m,\\;m-2\\), nên \\(\\det B=m(m-1)(m-2)\\). Bước 3: Ba nghiệm \\(m\\in\\{0;1;2\\}\\) là ba nghiệm đơn, mỗi giá trị chỉ làm đúng một phần tử chéo bằng 0, nên \\(r(B)=3\\) tại cả ba giá trị. Bước 4: Tích cần tìm: \\(0\\cdot1\\cdot2=0\\). (Chọn 3 là lấy tổng; chọn 2 là bỏ sót \\(m=0\\).)",
+    "quick": "Đưa về bậc thang: mỗi phần tử trụ chứa m triệt tiêu tại một giá trị khác nhau ⇒ hạng 3 tại cả ba nghiệm của det.",
+    "casio": "CASIO: Det theo m là \\(m(m-1)(m-2)\\); thay m = 0, 1, 2 kiểm tra một định thức con cấp 3 khác 0.",
+    "difficulty": 3,
+    "topic": "Định thức & hạng"
+  },
+  {
+    "id": 90,
+    "type": "rank_parameter_4x4_trap",
+    "question": "Cho \\(C=\\begin{pmatrix}1&1&2&1\\\\2&m&4&2\\\\1&1&m+1&1\\\\3&3&6&m+1\\end{pmatrix}\\). Giá trị của \\(m\\) để \\(r(C)=2\\) là",
+    "matrix": null,
+    "options": [
+      "\\(m=2\\)",
+      "\\(m=1\\)",
+      "Không tồn tại \\(m\\)",
+      "\\(m\\in\\{1;\\,2\\}\\)"
+    ],
+    "correct": "\\(m=2\\)",
+    "solution": "Bước 1: \\(R_2-2R_1=(0,m-2,0,0)\\), \\(R_3-R_1=(0,0,m-1,0)\\), \\(R_4-3R_1=(0,0,0,m-2)\\). Bước 2: Ma trận bậc thang có đường chéo \\(1, m-2, m-1, m-2\\), nên \\(\\det C=(m-1)(m-2)^2\\). Bước 3: Khi \\(m=1\\): chỉ một phần tử chéo bằng 0, \\(r(C)=3\\). Khi \\(m=2\\): hai phần tử chéo bằng 0, \\(r(C)=2\\). Bước 4: Vậy \\(r(C)=2\\Leftrightarrow m=2\\).",
+    "quick": "Nghiệm kép của det thường (không phải luôn) ứng với hạng giảm 2 — phải kiểm tra bậc thang.",
+    "casio": "CASIO: Det = (m − 1)(m − 2)²; thay m = 1, 2 rồi đếm hàng khác 0 sau khi đưa bậc thang.",
+    "difficulty": 3,
+    "topic": "Định thức & hạng"
   }
 ]
