@@ -281,7 +281,7 @@
       "\\(m\\ne7\\)"
     ],
     "correct": "\\(m=7\\)",
-    "solution": "Hệ thuần nhất có nghiệm khác 0 khi định thức hệ số bằng 0. Tính được \\(\\det=7-m\\).",
+    "solution": "Trong ma trận hệ số, trừ hàng đầu khỏi hàng hai và hàng ba. Khai triển theo cột đầu được \\(\\det A=1\\cdot(m-1)-2\\cdot3=m-7\\). Hệ thuần nhất vuông có nghiệm khác 0 khi và chỉ khi \\(\\det A=0\\), tức \\(m=7\\).",
     "quick": "Thuần nhất vuông: nghiệm khác 0 ⇔ det=0.",
     "casio": "CASIO không xử lý tham số ký hiệu trực tiếp; cần xét định thức hoặc hạng bằng tay, rồi có thể thế giá trị cụ thể để kiểm tra.",
     "difficulty": 3,
@@ -421,11 +421,11 @@
     "options": [
       "\\(a+b=0\\)",
       "\\(a=b\\)",
-      "\\(a-b=0\\)",
+      "\\(a+b=1\\)",
       "Mọi \\(a,b\\)"
     ],
     "correct": "\\(a+b=0\\)",
-    "solution": "Cộng hai phương trình được \\(0=a+b\\), nên đây là điều kiện cần và đủ.",
+    "solution": "Cộng hai phương trình suy ra điều kiện cần \\(a+b=0\\). Ngược lại, nếu \\(b=-a\\) thì phương trình hai là phương trình đầu nhân với \\(-1\\). Chẳng hạn, \\((x,y)=(a,0)\\) thỏa cả hai. Vậy \\(a+b=0\\) là điều kiện cần và đủ.",
     "quick": "Cộng hai phương trình để lộ điều kiện.",
     "casio": "CASIO không xử lý tham số ký hiệu trực tiếp; cần xét định thức hoặc hạng bằng tay, rồi có thể thế giá trị cụ thể để kiểm tra.",
     "difficulty": 2,
@@ -902,18 +902,18 @@
   {
     "id": 51,
     "type": "linear_system_sum",
-    "question": "Giải hệ \\(\\begin{cases}x+y+z+t=10\\\\x-y+2z-t=2\\\\2x+y-z+t=7\\\\-x+2y+z+2t=13\\end{cases}\\). Tính \\(P=x+y+z+t\\).",
+    "question": "Cho hệ \\(\\begin{cases}x+y+z+t=10\\\\x-y+2z-t=2\\\\2x+y-z+t=7\\\\-x+2y+z+2t=13\\end{cases}\\). Kết luận nào đúng về giá trị của \\(P=x+y+z+t\\) tại nghiệm của hệ?",
     "matrix": null,
     "options": [
       "10",
       "12",
-      "5",
+      "Hệ vô nghiệm nên không có giá trị của \\(P\\).",
       "7"
     ],
-    "correct": "10",
-    "solution": "Phương trình đầu tiên đã cho trực tiếp \\(x+y+z+t=10\\), nên \\(P=10\\).",
-    "quick": "Nhìn đúng biểu thức cần tính trước khi giải hệ.",
-    "casio": "CASIO fx-580VNX: Dùng Equation/Func → Simul để giải hệ số nhỏ. Với hệ tham số, xét det ma trận hệ số trước; det≠0 thì nghiệm duy nhất, det=0 thì xét riêng.",
+    "correct": "Hệ vô nghiệm nên không có giá trị của \\(P\\).",
+    "solution": "Cộng các phương trình thứ hai, thứ ba và thứ tư, ta được \\(2x+2y+2z+2t=2+7+13=22\\), tức \\(P=11\\). Trong khi đó, phương trình đầu buộc \\(P=10\\). Hai điều kiện mâu thuẫn, nên hệ vô nghiệm.",
+    "quick": "So sánh tổng ba phương trình cuối với hai lần phương trình đầu.",
+    "casio": "Tính \\(2+7+13-2\\cdot10=2\\). Cùng phép tổ hợp ấy cho vế trái bằng 0, nên hệ vô nghiệm.",
     "difficulty": 1,
     "topic": "Hệ phương trình tuyến tính"
   },
@@ -1361,7 +1361,7 @@
       "\\(m\\ne-2\\)"
     ],
     "correct": "Không có giá trị \\(m\\)",
-    "solution": "Ma trận hệ số là \\(A=\\begin{pmatrix}1&2&-1&1\\\\2&5&1&-1\\\\1&3&2&m\\\\3&7&0&2\\end{pmatrix}\\). Khử hàng cho thấy hạng của \\(A\\) luôn nhỏ hơn 4; tương đương \\(\\det A=0\\) với mọi \\(m\\). Vì hệ bốn ẩn muốn có nghiệm duy nhất phải có \\(\\operatorname{rank}(A)=4\\), nên không có giá trị \\(m\\) nào làm hệ có nghiệm duy nhất.",
+    "solution": "Gọi \\(C_1,C_2,C_3,C_4\\) là các cột của ma trận hệ số \\(A\\). Từ các hệ số của đề bài, \\(7C_1-3C_2+C_3=0\\) với mọi \\(m\\). Do đó \\(v=(7,-3,1,0)^T\\ne0\\) luôn thỏa \\(Av=0\\). Nếu \\(X\\) là một nghiệm thì mọi \\(X+sv\\), với \\(s\\in\\mathbb R\\), cũng là nghiệm. Vì thế không có giá trị \\(m\\) nào để hệ có nghiệm duy nhất.",
     "quick": "Tính \\(\\det A\\): định thức bằng \\(0\\) với mọi \\(m\\), nên không thể có nghiệm duy nhất.",
     "casio": "CASIO không xử lý định thức chứa tham số trực tiếp; có thể khử Gauss theo \\(m\\) để thấy không xuất hiện đủ 4 pivot.",
     "difficulty": 3,
@@ -1726,5 +1726,617 @@
     "casio": "CASIO fx-580VNX: MENU A (Equation) → hệ 3 ẩn để kiểm tra nghiệm.",
     "difficulty": 3,
     "topic": "Ứng dụng hệ tuyến tính trong tài chính"
+  },
+  {
+    "id": 97,
+    "type": "system_solution",
+    "question": "Nghiệm \\((x_1,x_2,x_3)\\) của hệ \\(\\begin{cases}x_{1}-x_{2}+x_{3}=6\\\\2x_{1}+x_{2}+x_{3}=3\\\\x_{1}-x_{2}+2x_{3}=6\\end{cases}\\) là",
+    "matrix": null,
+    "options": [
+      "\\((3,-3,0)\\)",
+      "\\((1,2,3)\\)",
+      "\\((2,2,1)\\)",
+      "\\((3,-2,1)\\)"
+    ],
+    "correct": "\\((3,-3,0)\\)",
+    "solution": "Lấy phương trình thứ ba trừ phương trình đầu, được \\(x_3=0\\). Khi đó \\(x_1-x_2=6\\) và \\(2x_1+x_2=3\\). Cộng hai phương trình được \\(3x_1=9\\), suy ra \\(x_1=3, x_2=-3\\).",
+    "quick": "Khử ngay \\(x_3\\) bằng hiệu hai dòng có cùng hệ số của hai ẩn đầu.",
+    "casio": "CASIO: Nhập hệ ba ẩn vào chế độ giải hệ phương trình để kiểm tra bộ nghiệm.",
+    "difficulty": 1,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 98,
+    "type": "system_solution",
+    "question": "Nghiệm \\((x_1,x_2,x_3)\\) của hệ \\(\\begin{cases}x_{1}+3x_{2}-4x_{3}=11\\\\2x_{1}-x_{2}+3x_{3}=-3\\\\-2x_{1}+x_{2}+x_{3}=-1\\end{cases}\\) là",
+    "matrix": null,
+    "options": [
+      "\\((1,2,2)\\)",
+      "\\((2,3,1)\\)",
+      "\\((1,2,-1)\\)",
+      "\\((3,1,2)\\)"
+    ],
+    "correct": "\\((1,2,-1)\\)",
+    "solution": "Cộng hai phương trình cuối được \\(4x_3=-4\\). Thay \\(x_3=-1\\) vào hai phương trình đầu được \\(x_1+3x_2=7\\) và \\(2x_1-x_2=0\\). Suy ra \\(x_1=1,x_2=2\\).",
+    "quick": "Hai phương trình cuối có hệ số đối nhau ở hai ẩn đầu.",
+    "casio": "CASIO: Nhập hệ ba ẩn vào chế độ giải hệ phương trình để kiểm tra bộ nghiệm.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 99,
+    "type": "system_consistency_parameter",
+    "question": "Tìm \\(a\\) để hệ \\(\\begin{cases}x_{1}+2x_{2}-x_{3}+4x_{4}=2\\\\2x_{1}-x_{2}+x_{3}+x_{4}=1\\\\x_{1}+7x_{2}-4x_{3}+11x_{4}=a\\end{cases}\\) có nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(a=3\\)",
+      "\\(a=4\\)",
+      "\\(a=5\\)",
+      "\\(a=6\\)"
+    ],
+    "correct": "\\(a=5\\)",
+    "solution": "Vế trái phương trình thứ ba bằng ba lần vế trái phương trình đầu trừ vế trái phương trình thứ hai. Hai phương trình đầu độc lập, nên hệ có nghiệm đúng khi \\(a=3\\cdot2-1=5\\).",
+    "quick": "So sánh dòng 3 với \\(3R_1-R_2\\).",
+    "casio": "CASIO: Tính \\(3\\cdot 2-1\\) sau khi kiểm tra quan hệ giữa các hàng.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 100,
+    "type": "system_unique_parameter",
+    "question": "Cho \\(a,b\\in\\mathbb R\\). Với giá trị nào của \\(m\\) thì hệ \\(\\begin{cases}x_{1}+x_{2}+mx_{3}=1\\\\x_{1}+mx_{2}+x_{3}=a\\\\x_{1}+\\left(m + 1\\right)x_{2}+\\left(m + 1\\right)x_{3}=b\\end{cases}\\) có nghiệm duy nhất?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne\\pm3\\)",
+      "\\(m\\ne\\pm2\\)",
+      "\\(m\\in\\{-1,1\\}\\)",
+      "\\(m\\ne\\pm1\\)"
+    ],
+    "correct": "\\(m\\ne\\pm1\\)",
+    "solution": "Trừ dòng đầu khỏi hai dòng sau trong ma trận hệ số. Khai triển theo cột đầu được \\(\\det A=(m-1)\\cdot1-(1-m)m=(m-1)(m+1)\\). Hệ vuông có nghiệm duy nhất khi định thức khác 0.",
+    "quick": "Điều kiện duy nhất chỉ phụ thuộc ma trận hệ số.",
+    "casio": "CASIO: Thử định thức tại \\(m=1\\) và \\(m=-1\\) để đối chiếu hai nghiệm của đa thức.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 101,
+    "type": "system_general_solution",
+    "question": "Tìm nghiệm tổng quát \\((x_1,x_2,x_3,x_4)\\) của hệ \\(\\begin{cases}x_{1}-x_{2}+5x_{3}-x_{4}=0\\\\x_{1}+x_{2}-2x_{3}+3x_{4}=0\\\\3x_{1}-x_{2}+8x_{3}+x_{4}=0\\end{cases}\\) với \\(u,v\\in\\mathbb R\\).",
+    "matrix": null,
+    "options": [
+      "\\((3u-2v,u-v,u,v)\\)",
+      "\\((-\\frac{3}{2}u-v,\\frac{7}{2}u-2v,u,v)\\)",
+      "\\((\\frac{3}{2}u-2v,\\frac{7}{2}u-v,u,v)\\)",
+      "Hệ vô nghiệm"
+    ],
+    "correct": "\\((-\\frac{3}{2}u-v,\\frac{7}{2}u-2v,u,v)\\)",
+    "solution": "Dòng ba bằng hai lần dòng một cộng dòng hai. Cộng hai phương trình đầu rồi đặt \\(x_3=u,x_4=v\\), được \\(x_1=-\\frac{3}{2}u-v\\). Thay lại vào dòng hai suy ra \\(x_2=\\frac{7}{2}u-2v\\).",
+    "quick": "Chọn hai ẩn tự do rồi cộng hai dòng đầu để khử \\(x_2\\).",
+    "casio": "CASIO: Cho lần lượt \\((u,v)=(1,0),(0,1)\\) và thay vào hệ để kiểm tra.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 102,
+    "type": "homogeneous_solution_basis",
+    "question": "Cho hệ \\(\\begin{cases}x_{1}-x_{2}+5x_{3}-x_{4}=0\\\\x_{1}+x_{2}-2x_{3}+3x_{4}=0\\\\3x_{1}-x_{2}+8x_{3}+x_{4}=0\\end{cases}\\) với \\(x_3,x_4\\) là hai ẩn tự do. Hệ nghiệm cơ bản nào tương ứng với cách chọn này?",
+    "matrix": null,
+    "options": [
+      "\\(\\left\\{(-\\frac{3}{2},\\frac{7}{2},1,0);(-1,-2,0,1)\\right\\}\\)",
+      "\\(\\left\\{(-\\frac{3}{2},\\frac{7}{2},1,0);(-1,2,0,1)\\right\\}\\)",
+      "\\(\\left\\{(-\\frac{3}{2},\\frac{7}{2},1,1);(-1,2,0,1)\\right\\}\\)",
+      "\\(\\left\\{(-\\frac{3}{2},-\\frac{7}{2},1,0);(-1,-2,0,1)\\right\\}\\)"
+    ],
+    "correct": "\\(\\left\\{(-\\frac{3}{2},\\frac{7}{2},1,0);(-1,-2,0,1)\\right\\}\\)",
+    "solution": "Dòng ba bằng hai lần dòng một cộng dòng hai. Cộng hai phương trình đầu rồi đặt \\(x_3=u,x_4=v\\), được \\(x_1=-\\frac{3}{2}u-v\\). Thay lại vào dòng hai suy ra \\(x_2=\\frac{7}{2}u-2v\\). Lần lượt lấy \\((u,v)=(1,0)\\) và \\((0,1)\\) để thu được hai vectơ cơ sở.",
+    "quick": "Mỗi vectơ cơ sở ứng với một ẩn tự do bằng 1, ẩn tự do kia bằng 0.",
+    "casio": "CASIO: Thay từng vectơ vào cả ba vế trái và kiểm tra kết quả bằng 0.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 103,
+    "type": "system_solution",
+    "question": "Nghiệm \\((x_1,x_2,x_3)\\) của hệ \\(\\begin{cases}2x_{1}-2x_{2}-x_{3}=-1\\\\x_{2}+x_{3}=1\\\\-x_{1}+x_{2}+x_{3}=-1\\end{cases}\\) là",
+    "matrix": null,
+    "options": [
+      "\\((2,4,3)\\)",
+      "\\((-2,4,3)\\)",
+      "\\((2,-4,3)\\)",
+      "\\((2,4,-3)\\)"
+    ],
+    "correct": "\\((2,4,-3)\\)",
+    "solution": "Từ \\(x_2+x_3=1\\) và phương trình cuối suy ra \\(-x_1+1=-1\\), tức \\(x_1=2\\). Phương trình đầu trở thành \\(2x_2+x_3=5\\). Trừ đi \\(x_2+x_3=1\\) được \\(x_2=4\\), nên \\(x_3=-3\\).",
+    "quick": "Thế tổng \\(x_2+x_3\\) vào phương trình cuối.",
+    "casio": "CASIO: Nhập hệ ba ẩn vào chế độ giải hệ phương trình để kiểm tra bộ nghiệm.",
+    "difficulty": 1,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 104,
+    "type": "homogeneous_solution_basis",
+    "question": "Với \\(x_1,x_2\\) là ẩn chính, cho \\(x_3=1\\). Vectơ nghiệm cơ bản tương ứng của hệ \\(\\begin{cases}x_{1}+2x_{2}-x_{3}=0\\\\2x_{1}-9x_{2}-3x_{3}=0\\end{cases}\\) là",
+    "matrix": null,
+    "options": [
+      "\\((\\frac{15}{13},-\\frac{1}{13},1)\\)",
+      "\\((\\frac{15}{13},-\\frac{1}{13},2)\\)",
+      "\\((\\frac{15}{13},-\\frac{1}{13},0)\\)",
+      "\\((\\frac{15}{13},\\frac{1}{13},1)\\)"
+    ],
+    "correct": "\\((\\frac{15}{13},-\\frac{1}{13},1)\\)",
+    "solution": "Đặt \\(x_3=1\\) được \\(x_1+2x_2=1\\) và \\(2x_1-9x_2=3\\). Lấy dòng hai trừ hai lần dòng đầu suy ra \\(-13x_2=1\\). Do đó \\(x_1=\\frac{15}{13}\\).",
+    "quick": "Chuẩn hóa ẩn tự do bằng 1 rồi giải hệ hai ẩn.",
+    "casio": "CASIO: Giải hệ hai ẩn với hai hàng hệ số mở rộng \\((1,2,1)\\) và \\((2,-9,3)\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 105,
+    "type": "system_general_solution",
+    "question": "Nghiệm tổng quát \\((x_1,x_2,x_3)\\) của hệ \\(\\begin{cases}x_{1}-2x_{2}-x_{3}=1\\\\-3x_{1}+5x_{2}-2x_{3}=4\\\\-x_{1}+4x_{2}+11x_{3}=-15\\end{cases}\\) với \\(c\\in\\mathbb R\\) là",
+    "matrix": null,
+    "options": [
+      "\\((-9c-13,-5c+7,c)\\)",
+      "\\((-9c-13,-5c-7,c)\\)",
+      "\\((-9c-13,-5c-7,2c)\\)",
+      "\\((-9c+13,-5c-7,c)\\)"
+    ],
+    "correct": "\\((-9c-13,-5c-7,c)\\)",
+    "solution": "Cộng ba lần phương trình đầu vào phương trình hai được \\(-x_2-5x_3=7\\). Đặt \\(x_3=c\\) suy ra \\(x_2=-5c-7\\) và \\(x_1=1+2x_2+c=-9c-13\\). Phương trình ba là tổ hợp \\(-7R_1-2R_2\\) nên không thêm điều kiện.",
+    "quick": "Chọn \\(x_3=c\\) và biểu diễn hai ẩn chính theo \\(c\\).",
+    "casio": "CASIO: Thử cả \\(c=0\\) và \\(c=1\\) để đối chiếu phần hằng và phần chứa tham số.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 106,
+    "type": "system_unique_parameter",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}2x_{1}+x_{2}+3x_{3}=0\\\\4x_{1}-x_{2}+7x_{3}=0\\\\x_{1}+mx_{2}+2x_{3}=0\\end{cases}\\) có nghiệm duy nhất.",
+    "matrix": null,
+    "options": [
+      "\\(m=1\\)",
+      "\\(m=-1\\)",
+      "\\(m\\ne-1\\)",
+      "\\(m\\ne1\\)"
+    ],
+    "correct": "\\(m\\ne-1\\)",
+    "solution": "Khai triển định thức theo dòng đầu được \\(2(-2-7m)-(8-7)+3(4m+1)=-2(m+1)\\). Hệ có nghiệm duy nhất khi \\(m\\ne-1\\).",
+    "quick": "Hệ thuần nhất vuông chỉ có nghiệm không khi định thức khác 0.",
+    "casio": "CASIO: Tính định thức ma trận hệ số tại \\(m=-1\\) để kiểm tra trường hợp suy biến.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 107,
+    "type": "system_consistency_parameter",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}x_{1}-x_{2}=-2\\\\x_{1}+2x_{2}+x_{3}+2x_{4}=5\\\\6x_{1}+\\left(m^{2} + 1\\right)x_{3}+\\left(m + 3\\right)x_{4}=m^{2} - m\\end{cases}\\) có nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=1\\)",
+      "\\(m=-1\\)",
+      "\\(m\\ne1\\)",
+      "\\(m\\ne-1\\)"
+    ],
+    "correct": "\\(m\\ne1\\)",
+    "solution": "Lấy phương trình ba trừ bốn lần phương trình đầu và hai lần phương trình hai, được \\((m^2-1)x_3+(m-1)x_4=(m-2)(m+1)\\). Nếu \\(m=1\\) thì \\(0=-2\\). Nếu \\(m\\ne1\\), có thể chọn \\(x_3\\) bất kỳ rồi tính \\(x_4\\). Hai phương trình đầu xác định được \\(x_1,x_2\\) vì định thức theo hai ẩn này bằng 3.",
+    "quick": "Xét hệ số của \\(x_4\\) sau khi khử hai ẩn đầu.",
+    "casio": "CASIO: Thay \\(m=1\\) vào hàng đã khử để kiểm tra mâu thuẫn.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 108,
+    "type": "system_parameter_rank",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}3x_{1}+x_{2}-2x_{3}=m\\\\2x_{1}+4x_{2}-x_{3}=-2\\\\4x_{1}-2x_{2}-3x_{3}=1\\end{cases}\\) vô nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=\\frac{1}{2}\\)",
+      "\\(m\\ne\\frac{1}{2}\\)",
+      "\\(m\\ne-\\frac{1}{2}\\)",
+      "\\(m\\in\\mathbb R\\)"
+    ],
+    "correct": "\\(m\\ne-\\frac{1}{2}\\)",
+    "solution": "Vế trái dòng ba bằng hai lần vế trái dòng một trừ vế trái dòng hai. Hai dòng đầu độc lập vì \\(3\\cdot4-2\\cdot1=10\\). Điều kiện tương thích là \\(1=2m-(-2)\\), tức \\(m=-\\frac{1}{2}\\). Hệ vô nghiệm khi \\(m\\ne-\\frac{1}{2}\\).",
+    "quick": "So sánh vế phải theo cùng phép biến đổi hàng.",
+    "casio": "CASIO: Kiểm tra quan hệ hàng \\(2R_1-R_2=R_3\\) rồi tính điều kiện ở cột vế phải.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 109,
+    "type": "system_parameter_rank",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}3x_{1}+x_{2}-2x_{3}=m - 1\\\\2x_{1}+4x_{2}-x_{3}=-2\\\\4x_{1}-2x_{2}-3x_{3}=1\\end{cases}\\) có vô số nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=\\frac{1}{2}\\)",
+      "\\(m=-\\frac{19}{18}\\)",
+      "Mọi số thực",
+      "Không tồn tại"
+    ],
+    "correct": "\\(m=\\frac{1}{2}\\)",
+    "solution": "Vế trái dòng ba bằng hai lần vế trái dòng một trừ vế trái dòng hai. Hai dòng đầu độc lập vì \\(3\\cdot4-2\\cdot1=10\\). Điều kiện tương thích là \\(1=2(m-1)-(-2)=2m\\), nên \\(m=\\frac{1}{2}\\). Khi đó hạng bằng 2, nhỏ hơn số ẩn là 3, nên hệ có vô số nghiệm.",
+    "quick": "So sánh vế phải theo cùng phép biến đổi hàng.",
+    "casio": "CASIO: Kiểm tra quan hệ hàng \\(2R_1-R_2=R_3\\) rồi tính điều kiện ở cột vế phải.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 110,
+    "type": "homogeneous_solution_basis",
+    "question": "Cho hệ \\(\\begin{cases}x_{1}+2x_{2}+3x_{3}+4x_{4}=0\\\\2x_{1}+3x_{2}+4x_{3}+5x_{4}=0\\\\3x_{1}+4x_{2}+5x_{3}+6x_{4}=0\\end{cases}\\) với hai ẩn chính \\(x_1,x_2\\). Chọn hệ nghiệm cơ bản tương ứng.",
+    "matrix": null,
+    "options": [
+      "\\(\\left\\{(1,-2,1,0);(2,3,0,1)\\right\\}\\)",
+      "\\(\\left\\{(1,-2,1,0);(2,-3,0,1)\\right\\}\\)",
+      "\\(\\left\\{(1,2,1,0);(2,-3,0,1)\\right\\}\\)",
+      "\\(\\left\\{(1,-2,1,0);(-2,-3,0,1)\\right\\}\\)"
+    ],
+    "correct": "\\(\\left\\{(1,-2,1,0);(2,-3,0,1)\\right\\}\\)",
+    "solution": "Dòng ba bằng \\(2R_2-R_1\\). Lấy hai lần dòng đầu trừ dòng hai được \\(x_2+2x_3+3x_4=0\\). Thế lại được \\(x_1=x_3+2x_4\\). Lần lượt đặt \\((x_3,x_4)=(1,0),(0,1)\\) để thu được \\((1,-2,1,0)\\) và \\((2,-3,0,1)\\).",
+    "quick": "Đọc hai vectơ hệ số của \\(x_3,x_4\\) trong nghiệm tổng quát.",
+    "casio": "CASIO: Thế hai vectơ vào hệ, kiểm tra cả ba vế trái đều bằng 0.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 111,
+    "type": "system_parameter_rank",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}3x_{1}+x_{2}-2x_{3}=m\\\\2x_{1}+4x_{2}-x_{3}=-2\\\\4x_{1}-2x_{2}-3x_{3}=1\\end{cases}\\) có vô số nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=-\\frac{1}{2}\\)",
+      "\\(m\\ne\\frac{1}{2}\\)",
+      "\\(m\\ne-\\frac{1}{2}\\)",
+      "Không tồn tại"
+    ],
+    "correct": "\\(m=-\\frac{1}{2}\\)",
+    "solution": "Vế trái dòng ba bằng hai lần vế trái dòng một trừ vế trái dòng hai. Hai dòng đầu độc lập vì \\(3\\cdot4-2\\cdot1=10\\). Điều kiện tương thích là \\(1=2m+2\\), tức \\(m=-\\frac{1}{2}\\). Khi đó hạng bằng 2 và có một ẩn tự do.",
+    "quick": "So sánh vế phải theo cùng phép biến đổi hàng.",
+    "casio": "CASIO: Kiểm tra quan hệ hàng \\(2R_1-R_2=R_3\\) rồi tính điều kiện ở cột vế phải.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 112,
+    "type": "system_unique_parameter",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}-x_{1}-2x_{2}+4x_{3}=4\\\\-2x_{1}+x_{2}+mx_{3}=8\\\\-x_{1}+8x_{2}+6x_{3}=2\\\\5x_{2}+\\left(10 - m\\right)x_{3}=-2\\end{cases}\\) có nghiệm duy nhất.",
+    "matrix": null,
+    "options": [
+      "\\(m=9\\)",
+      "\\(m=-9\\)",
+      "\\(m\\ne9\\)",
+      "\\(m\\ne-9\\)"
+    ],
+    "correct": "\\(m\\ne9\\)",
+    "solution": "Dòng bốn bằng \\(R_1-R_2+R_3\\), kể cả vế phải. Từ \\(R_2-2R_1\\) và \\(R_3-R_1\\) lần lượt được \\(5x_2+(m-8)x_3=0\\) và \\(10x_2+2x_3=-2\\). Khử \\(x_2\\) cho \\((m-9)x_3=1\\). Với \\(m=9\\) hệ vô nghiệm. Với \\(m\\ne9\\), tính lần lượt được duy nhất \\(x_3,x_2,x_1\\).",
+    "quick": "Khi hệ số trụ bằng 0, kiểm tra cả vế phải.",
+    "casio": "CASIO: Thử \\(m=9\\) trong phương trình cuối đã khử.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 113,
+    "type": "system_parameter_rank",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}-x_{1}-2x_{2}+4x_{3}=4\\\\-2x_{1}+x_{2}+mx_{3}=8\\\\-x_{1}+8x_{2}+6x_{3}=2\\\\5x_{2}+\\left(10 - m\\right)x_{3}=-2\\end{cases}\\) có vô số nghiệm.",
+    "matrix": null,
+    "options": [
+      "Không tồn tại",
+      "\\(m=-9\\)",
+      "\\(m\\ne9\\)",
+      "Mọi số thực"
+    ],
+    "correct": "Không tồn tại",
+    "solution": "Dòng bốn bằng \\(R_1-R_2+R_3\\), kể cả vế phải. Từ \\(R_2-2R_1\\) và \\(R_3-R_1\\) lần lượt được \\(5x_2+(m-8)x_3=0\\) và \\(10x_2+2x_3=-2\\). Khử \\(x_2\\) cho \\((m-9)x_3=1\\). Với \\(m=9\\) hệ vô nghiệm. Với \\(m\\ne9\\), tính lần lượt được duy nhất \\(x_3,x_2,x_1\\). Vì vậy không có giá trị nào cho vô số nghiệm.",
+    "quick": "Dùng phương trình \\((m-9)x_3=1\\) để xét đủ hai trường hợp.",
+    "casio": "CASIO: Thử \\(m=9\\) trong hàng đã khử để phân biệt vô nghiệm với vô số nghiệm.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 114,
+    "type": "system_parameter_rank",
+    "question": "Tìm \\(m\\) để hệ \\(\\begin{cases}x_{1}+2x_{2}-3x_{3}+x_{4}=-2\\\\3x_{1}+x_{2}+x_{3}-2x_{4}=4\\\\2x_{1}-4x_{2}+\\left(m^{2} - 6\\right)x_{3}-4x_{4}=m + 8\\end{cases}\\) có vô số nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=4\\)",
+      "\\(m\\ne4\\)",
+      "\\(m=-4\\)",
+      "Mọi số thực"
+    ],
+    "correct": "Mọi số thực",
+    "solution": "Định thức con lấy ba cột ứng với \\(x_1,x_2,x_4\\) là \\(\\begin{vmatrix}1&2&1\\\\3&1&-2\\\\2&-4&-4\\end{vmatrix}=-10\\). Vì thế với mọi \\(m\\), chọn tùy ý \\(x_3\\) rồi giải được duy nhất ba ẩn còn lại. Hệ luôn có một tham số tự do.",
+    "quick": "Chọn ba cột không chứa \\(m\\) để kiểm tra hạng.",
+    "casio": "CASIO: Tính định thức ma trận gồm các cột 1, 2 và 4. Kết quả bằng \\(-10\\).",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 115,
+    "type": "parameter_inconsistent",
+    "question": "Tìm tất cả \\(m\\in\\mathbb R\\) để hệ \\(\\begin{cases}x_1+x_2-x_3=1\\\\2x_1+mx_2+(5-m)x_3=3\\\\3x_1+(2m-2)x_2+(m-2)x_3=m+1\\end{cases}\\) vô nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=\\frac{11}3\\)",
+      "\\(m\\ne3\\)",
+      "\\(m\\in\\{3,\\frac{11}3\\}\\)",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "\\(m=\\frac{11}3\\)",
+    "solution": "Định thức ma trận hệ số bằng \\((m-3)(3m-11)\\). Khi \\(m=3\\), phương trình ba bằng tổng hai phương trình đầu, hai hàng đầu độc lập nên hệ có nghiệm. Khi \\(m=11/3\\), các hàng hệ số thỏa \\(5R_3=R_1+7R_2\\), nhưng \\(5(m+1)=70/3\\ne1+7\\cdot3=22\\), nên hệ vô nghiệm. Các giá trị khác cho nghiệm duy nhất.",
+    "quick": "Xét vế phải tại từng nghiệm của định thức.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 116,
+    "type": "parameter_infinite",
+    "question": "Tìm tất cả \\(m\\) để hệ \\(\\begin{cases}x_1+x_2+x_3=1\\\\-x_1+mx_2+(2m+1)x_3=2\\\\x_1+2x_2+(m+1)x_3=m\\end{cases}\\) có vô số nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m=-1\\)",
+      "\\(m=2\\)",
+      "\\(m\\in\\{-1,2\\}\\)",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "\\(m=2\\)",
+    "solution": "Cộng phương trình đầu vào phương trình hai và trừ phương trình đầu khỏi phương trình ba, được \\((m+1)(x_2+2x_3)=3\\) và \\(x_2+mx_3=m-1\\). Định thức hệ hai ẩn bằng \\((m+1)(m-2)\\). Với \\(m=-1\\) có \\(0=3\\). Với \\(m=2\\), cả hai cùng cho \\(x_2+2x_3=1\\), nên còn một ẩn tự do. Các giá trị khác cho nghiệm duy nhất.",
+    "quick": "Khử ẩn thứ nhất rồi xét hai phương trình còn lại.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 117,
+    "type": "cramer_parameter",
+    "question": "Tìm tất cả \\(m\\) để hệ \\(\\begin{cases}2x_1-3x_2-x_3=1\\\\x_1-2x_2+x_3=2\\\\3x_1+x_2-mx_3=3\\end{cases}\\) là hệ Cramer.",
+    "matrix": null,
+    "options": [
+      "\\(m=0\\)",
+      "\\(m=18\\)",
+      "\\(m\\ne0\\)",
+      "\\(m\\ne18\\)"
+    ],
+    "correct": "\\(m\\ne18\\)",
+    "solution": "Hệ vuông là hệ Cramer khi định thức hệ số khác 0. Khai triển theo hàng đầu được \\(2(2m-1)+3(-m-3)-7=m-18\\). Điều kiện là \\(m\\ne18\\).",
+    "quick": "Chỉ dùng ma trận hệ số khi xét điều kiện Cramer.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 118,
+    "type": "parameter_consistency",
+    "question": "Tìm tất cả \\(m\\) để hệ có ma trận mở rộng \\(\\left[\\begin{array}{ccc|c}1&1&1&1\\\\2&m&1&0\\\\1&2-2m&1-m&4+m\\end{array}\\right]\\) có nghiệm.",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-1,1\\}\\)",
+      "\\(m\\ne1\\)",
+      "Mọi số thực.",
+      "Không tồn tại."
+    ],
+    "correct": "\\(m\\ne1\\)",
+    "solution": "Định thức hệ số bằng \\(1-m^2\\) nên hệ có nghiệm duy nhất khi \\(m\\ne\\pm1\\). Với \\(m=-1\\), phương trình ba bằng ba lần phương trình đầu trừ phương trình hai, và hai hàng đầu độc lập, nên hệ có nghiệm. Với \\(m=1\\), vế trái dòng ba bằng dòng hai trừ dòng một nhưng \\(5\\ne0-1\\), nên hệ vô nghiệm. Gộp lại được \\(m\\ne1\\).",
+    "quick": "Kiểm tra riêng cả hai giá trị làm định thức bằng 0.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 3,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 119,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m&1&1\\\\1&m&1\\\\1&1&m\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^3\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne 1\\)",
+      "\\(m\\notin\\{-1,2\\}\\)",
+      "\\(m\\notin\\{-2,1\\}\\)",
+      "\\(m\\ne -2\\)"
+    ],
+    "correct": "\\(m\\notin\\{-2,1\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nCộng các cột từ cột thứ hai đến cột cuối vào cột đầu. Mọi phần tử của cột đầu đều bằng \\(m+2\\).\nLấy từng hàng từ hàng thứ hai trở đi trừ hàng đầu. Ma trận mới là ma trận tam giác trên với đường chéo \\((m+2,m-1,m-1)\\). Do đó \\(\\det A_m=\\left(m-1\\right)^{2}\\left(m+2\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-2,1\\}\\).",
+    "quick": "Khi \\(m=1\\), ba hàng trùng nhau. Khi \\(m=-2\\), tổng mỗi hàng bằng \\(0\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-2\\) và \\(m=1\\). Thay từng giá trị vào ma trận cấp 3 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 120,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m&-2&-2\\\\-2&m&-2\\\\-2&-2&m\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^3\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-2,4\\}\\)",
+      "\\(m\\notin\\{2,-4\\}\\)",
+      "\\(m\\ne -2\\)",
+      "\\(m\\ne 4\\)"
+    ],
+    "correct": "\\(m\\notin\\{-2,4\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=m\\) là phần tử trên đường chéo chính và \\(c=-2\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^2(d+2c)\\).\nỞ đây \\(d-c=m+2\\) và \\(d+2c=m-4\\). Do đó \\(\\det A_m=\\left(m-4\\right)\\left(m+2\\right)^{2}\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-2,4\\}\\).",
+    "quick": "Ngoài đường chéo là \\(-2\\) nên hiệu hai hệ số là \\(m+2\\) và tổng một hàng là \\(m-4\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-2\\) và \\(m=4\\). Thay từng giá trị vào ma trận cấp 3 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 121,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m+2&1&1\\\\1&m+2&1\\\\1&1&m+2\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^3\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-2,1\\}\\)",
+      "\\(m\\ne -1\\)",
+      "\\(m\\ne -4\\)",
+      "\\(m\\notin\\{-4,-1\\}\\)"
+    ],
+    "correct": "\\(m\\notin\\{-4,-1\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=m+2\\) là phần tử trên đường chéo chính và \\(c=1\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^2(d+2c)\\).\nThật vậy, cộng tất cả các cột còn lại vào cột đầu rồi trừ hàng đầu khỏi từng hàng phía dưới. Đường chéo của ma trận tam giác thu được gồm \\(d+2c\\) và 2 phần tử \\(d-c\\).\nỞ đây \\(d-c=m+1\\) và \\(d+2c=m+4\\). Do đó \\(\\det A_m=\\left(m+1\\right)^{2}\\left(m+4\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-4,-1\\}\\).",
+    "quick": "Đặt \\(u=m+2\\). Loại \\(u=1\\) và \\(u=-2\\), rồi đổi về \\(m\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-4\\) và \\(m=-1\\). Thay từng giá trị vào ma trận cấp 3 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 122,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}2&m&m\\\\m&2&m\\\\m&m&2\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^3\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne 2\\)",
+      "\\(m\\notin\\{-1,2\\}\\)",
+      "\\(m\\notin\\{-2,1\\}\\)",
+      "\\(m\\ne -1\\)"
+    ],
+    "correct": "\\(m\\notin\\{-1,2\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=2\\) là phần tử trên đường chéo chính và \\(c=m\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^2(d+2c)\\).\nThật vậy, cộng tất cả các cột còn lại vào cột đầu rồi trừ hàng đầu khỏi từng hàng phía dưới. Đường chéo của ma trận tam giác thu được gồm \\(d+2c\\) và 2 phần tử \\(d-c\\).\nỞ đây \\(d-c=2-m\\) và \\(d+2c=2m+2\\). Do đó \\(\\det A_m=2\\left(m-2\\right)^{2}\\left(m+1\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-1,2\\}\\).",
+    "quick": "Tham số nằm ngoài đường chéo nên mỗi hàng có hai số \\(m\\). Tổng hàng bằng \\(2+2m\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-1\\) và \\(m=2\\). Thay từng giá trị vào ma trận cấp 3 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 123,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}2m+1&1&1\\\\1&2m+1&1\\\\1&1&2m+1\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^3\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-\\frac{3}{2},0\\}\\)",
+      "\\(m\\notin\\{-\\frac{1}{2},1\\}\\)",
+      "\\(m\\ne 0\\)",
+      "\\(m\\notin\\{0,\\frac{3}{2}\\}\\)"
+    ],
+    "correct": "\\(m\\notin\\{-\\frac{3}{2},0\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=2m+1\\) là phần tử trên đường chéo chính và \\(c=1\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^2(d+2c)\\).\nỞ đây \\(d-c=2m\\) và \\(d+2c=2m+3\\). Do đó \\(\\det A_m=4m^{2}\\left(2m+3\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-\\frac{3}{2},0\\}\\).",
+    "quick": "Khi \\(m=0\\), toàn bộ ma trận bằng \\(1\\) ở mọi vị trí. Còn phải loại giá trị làm tổng một hàng bằng \\(0\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-\\frac{3}{2}\\) và \\(m=0\\). Thay từng giá trị vào ma trận cấp 3 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 124,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m+1&m&m\\\\m&m+1&m\\\\m&m&m+1\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^3\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne 0\\)",
+      "\\(m\\notin\\{-\\frac{1}{3},0\\}\\)",
+      "\\(m\\ne \\frac{1}{3}\\)",
+      "\\(m\\ne -\\frac{1}{3}\\)"
+    ],
+    "correct": "\\(m\\ne -\\frac{1}{3}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=m+1\\) là phần tử trên đường chéo chính và \\(c=m\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^2(d+2c)\\).\nỞ đây \\(d-c=1\\) và \\(d+2c=3m+1\\). Do đó \\(\\det A_m=3m+1\\).\nVậy điều kiện cần và đủ là \\(m\\ne -\\frac{1}{3}\\).",
+    "quick": "Hiệu giữa phần tử trên và ngoài đường chéo luôn bằng \\(1\\). Chỉ tổng hàng mới có thể bằng \\(0\\).",
+    "casio": "Giải \\(3m+1=0\\) bằng chức năng SOLVE, được \\(m=-\\frac{1}{3}\\). Hiệu \\(d-c\\) là hằng số khác \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 125,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m&1&1&1\\\\1&m&1&1\\\\1&1&m&1\\\\1&1&1&m\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^4\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne 1\\)",
+      "\\(m\\notin\\{-3,1\\}\\)",
+      "\\(m\\notin\\{-1,3\\}\\)",
+      "\\(m\\ne -3\\)"
+    ],
+    "correct": "\\(m\\notin\\{-3,1\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nCộng các cột từ cột thứ hai đến cột cuối vào cột đầu. Mọi phần tử của cột đầu đều bằng \\(m+3\\).\nLấy từng hàng từ hàng thứ hai trở đi trừ hàng đầu. Ma trận mới là ma trận tam giác trên với đường chéo \\((m+3,m-1,m-1,m-1)\\). Do đó \\(\\det A_m=\\left(m-1\\right)^{3}\\left(m+3\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-3,1\\}\\).",
+    "quick": "Khi \\(m=1\\), bốn hàng trùng nhau. Khi \\(m=-3\\), tổng mỗi hàng bằng \\(0\\). Cả hai trường hợp đều phải loại.",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-3\\) và \\(m=1\\). Thay từng giá trị vào ma trận cấp 4 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 126,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m&2&2&2\\\\2&m&2&2\\\\2&2&m&2\\\\2&2&2&m\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^4\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-4,2\\}\\)",
+      "\\(m\\notin\\{-2,6\\}\\)",
+      "\\(m\\notin\\{-6,2\\}\\)",
+      "\\(m\\ne -6\\)"
+    ],
+    "correct": "\\(m\\notin\\{-6,2\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=m\\) là phần tử trên đường chéo chính và \\(c=2\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^3(d+3c)\\).\nThật vậy, cộng tất cả các cột còn lại vào cột đầu rồi trừ hàng đầu khỏi từng hàng phía dưới. Đường chéo của ma trận tam giác thu được gồm \\(d+3c\\) và 3 phần tử \\(d-c\\).\nỞ đây \\(d-c=m-2\\) và \\(d+3c=m+6\\). Do đó \\(\\det A_m=\\left(m-2\\right)^{3}\\left(m+6\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-6,2\\}\\).",
+    "quick": "Mỗi hàng có ba số \\(2\\) nằm ngoài đường chéo. Vì vậy tổng hàng là \\(m+6\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-6\\) và \\(m=2\\). Thay từng giá trị vào ma trận cấp 4 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 127,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m-1&-1&-1&-1\\\\-1&m-1&-1&-1\\\\-1&-1&m-1&-1\\\\-1&-1&-1&m-1\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^4\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne 0\\)",
+      "\\(m\\notin\\{1,4\\}\\)",
+      "\\(m\\notin\\{-4,0\\}\\)",
+      "\\(m\\notin\\{0,4\\}\\)"
+    ],
+    "correct": "\\(m\\notin\\{0,4\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=m-1\\) là phần tử trên đường chéo chính và \\(c=-1\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^3(d+3c)\\).\nỞ đây \\(d-c=m\\) và \\(d+3c=m-4\\). Do đó \\(\\det A_m=m^{3}\\left(m-4\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{0,4\\}\\).",
+    "quick": "Khi \\(m=0\\), mọi phần tử bằng \\(-1\\). Khi \\(m=4\\), tổng mỗi hàng bằng \\(0\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=0\\) và \\(m=4\\). Thay từng giá trị vào ma trận cấp 4 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 128,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}3&m&m&m\\\\m&3&m&m\\\\m&m&3&m\\\\m&m&m&3\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^4\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-1,3\\}\\)",
+      "\\(m\\notin\\{-3,1\\}\\)",
+      "\\(m\\ne 3\\)",
+      "\\(m\\ne -1\\)"
+    ],
+    "correct": "\\(m\\notin\\{-1,3\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=3\\) là phần tử trên đường chéo chính và \\(c=m\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^3(d+3c)\\).\nThật vậy, cộng tất cả các cột còn lại vào cột đầu rồi trừ hàng đầu khỏi từng hàng phía dưới. Đường chéo của ma trận tam giác thu được gồm \\(d+3c\\) và 3 phần tử \\(d-c\\).\nỞ đây \\(d-c=3-m\\) và \\(d+3c=3m+3\\). Do đó \\(\\det A_m=-3\\left(m-3\\right)^{3}\\left(m+1\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-1,3\\}\\).",
+    "quick": "Trên mỗi hàng có một số \\(3\\) và ba số \\(m\\). Tổng hàng là \\(3+3m\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-1\\) và \\(m=3\\). Thay từng giá trị vào ma trận cấp 4 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 129,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}2m+1&-1&-1&-1\\\\-1&2m+1&-1&-1\\\\-1&-1&2m+1&-1\\\\-1&-1&-1&2m+1\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^4\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\ne -1\\)",
+      "\\(m\\ne 1\\)",
+      "\\(m\\notin\\{-1,1\\}\\)",
+      "\\(m\\notin\\{-2,2\\}\\)"
+    ],
+    "correct": "\\(m\\notin\\{-1,1\\}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=2m+1\\) là phần tử trên đường chéo chính và \\(c=-1\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^3(d+3c)\\).\nỞ đây \\(d-c=2m+2\\) và \\(d+3c=2m-2\\). Do đó \\(\\det A_m=16\\left(m-1\\right)\\left(m+1\\right)^{3}\\).\nVậy điều kiện cần và đủ là \\(m\\notin\\{-1,1\\}\\).",
+    "quick": "Có thể đặt \\(u=2m+1\\). Loại \\(u=-1\\) và \\(u=3\\), rồi giải hai phương trình bậc nhất theo \\(m\\).",
+    "casio": "Kiểm tra bằng máy tính khi \\(m=-1\\) và \\(m=1\\). Thay từng giá trị vào ma trận cấp 4 rồi tính \\(\\det(\\mathrm{MatA})\\), kết quả bằng \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
+  },
+  {
+    "id": 130,
+    "type": "parameter_unique_determinant",
+    "question": "Cho hệ phương trình tuyến tính \\(A_m x=b\\), với \\(m\\in\\mathbb R\\) và ma trận hệ số \\(A_m=\\begin{pmatrix}m+3&m&m&m\\\\m&m+3&m&m\\\\m&m&m+3&m\\\\m&m&m&m+3\\end{pmatrix}\\). Hệ có nghiệm duy nhất với mọi \\(b\\in\\mathbb R^4\\) khi và chỉ khi điều kiện nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "\\(m\\notin\\{-\\frac{3}{4},0\\}\\)",
+      "\\(m\\ne -\\frac{3}{4}\\)",
+      "\\(m\\ne \\frac{3}{4}\\)",
+      "\\(m\\ne -3\\)"
+    ],
+    "correct": "\\(m\\ne -\\frac{3}{4}\\)",
+    "solution": "Hệ có nghiệm duy nhất với mọi vế phải khi và chỉ khi \\(\\det A_m\\ne0\\).\nGọi \\(d=m+3\\) là phần tử trên đường chéo chính và \\(c=m\\) là phần tử ngoài đường chéo. Ta có \\(\\det A_m=(d-c)^3(d+3c)\\).\nỞ đây \\(d-c=3\\) và \\(d+3c=4m+3\\). Do đó \\(\\det A_m=27\\left(4m+3\\right)\\).\nVậy điều kiện cần và đủ là \\(m\\ne -\\frac{3}{4}\\).",
+    "quick": "Hiệu hai hệ số bằng \\(3\\) với mọi \\(m\\). Giá trị duy nhất cần loại làm cho tổng mỗi hàng bằng \\(0\\).",
+    "casio": "Giải \\(4m+3=0\\) bằng chức năng SOLVE, được \\(m=-\\frac{3}{4}\\). Hiệu \\(d-c\\) là hằng số khác \\(0\\).",
+    "difficulty": 2,
+    "topic": "Hệ phương trình tuyến tính"
   }
 ]

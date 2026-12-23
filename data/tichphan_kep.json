@@ -1960,5 +1960,527 @@
     "casio": "Không cần CASIO.",
     "difficulty": 2,
     "topic": "Tích phân kép – Ứng dụng"
+  },
+  {
+    "id": 110,
+    "type": "double_integral_triangle_symmetry",
+    "question": "Tính \\(I=\\iint_D(x^2-2xy)\\,dA\\), với \\(D\\) là tam giác giới hạn bởi \\(y=2x,\\ y=-2x,\\ y=-2\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\frac73\\)",
+      "\\(\\frac13\\)",
+      "\\(-\\frac43\\)",
+      "\\(-\\frac23\\)"
+    ],
+    "correct": "\\(\\frac13\\)",
+    "solution": "Với \\(-2\\le y\\le0\\), ta có \\(y/2\\le x\\le-y/2\\). Hạng tử \\(xy\\) lẻ theo \\(x\\) nên có tích phân bằng 0 trên mỗi lát cắt ngang. Do đó \\(I=\\int_{-2}^0[x^3/3]_{y/2}^{-y/2}\\,dy=\\int_{-2}^0(-y^3/12)\\,dy=1/3\\).",
+    "quick": "Dùng lát cắt ngang để triệt tiêu \\(xy\\) trước khi tích phân.",
+    "casio": "Tính \\(\\int_{-2}^0(-x^3/12)\\,dx\\) để kiểm tra.",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 111,
+    "type": "double_integral_parabola_symmetry",
+    "question": "Tính \\(I=\\iint_D(2xy-3)\\,dA\\), với \\(D=\\{(x,y):y\\le2-x^2,\\ y\\ge0,\\ y\\ge x,\\ y\\ge-x\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(7\\)",
+      "\\(14\\)",
+      "\\(-7\\)",
+      "\\(-14\\)"
+    ],
+    "correct": "\\(-7\\)",
+    "solution": "Biên dưới là \\(y=|x|\\). Phương trình \\(2-x^2=|x|\\) cho \\(x=\\pm1\\). Miền đối xứng qua trục tung nên \\(\\iint_D 2xy\\,dA=0\\). Diện tích miền bằng \\(2\\int_0^1(2-x^2-x)\\,dx=7/3\\). Suy ra \\(I=-3(7/3)=-7\\).",
+    "quick": "Bỏ hạng tử lẻ theo \\(x\\), rồi nhân diện tích với \\(-3\\).",
+    "casio": "Tính \\(-6\\int_0^1(2-x^2-x)\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 112,
+    "type": "double_integral_between_parabolas",
+    "question": "Tính \\(\\iint_D x^2\\,dA\\), với \\(D\\) gồm cả hai phần đối xứng qua trục tung, nằm giữa \\(y=x^2\\) và \\(x^2=4y\\), phía dưới \\(y=4\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\frac{64}{15}\\)",
+      "\\(-\\frac{896}{15}\\)",
+      "\\(\\frac{896}{15}\\)",
+      "\\(-\\frac{64}{15}\\)"
+    ],
+    "correct": "\\(\\frac{896}{15}\\)",
+    "solution": "Ở độ cao \\(0\\le y\\le4\\), phần bên phải có \\(\\sqrt y\\le x\\le2\\sqrt y\\). Do \\(x^2\\) chẵn theo \\(x\\), tích phân bằng \\(2\\int_0^4[(x^3/3)]_{\\sqrt y}^{2\\sqrt y}\\,dy=\\frac{14}{3}\\int_0^4y^{3/2}\\,dy=\\frac{896}{15}\\).",
+    "quick": "Hai phần bằng nhau. Cận phải là \\(2\\sqrt y\\), nên khi lấy lũy thừa ba xuất hiện hệ số \\(2^3-1=7\\).",
+    "casio": "Tính \\((14/3)\\int_0^4 x^{3/2}\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 113,
+    "type": "polar_absolute_value",
+    "question": "Tính \\(I=\\iint_D\\frac{|y-x|}{x^2+y^2}\\,dA\\), với \\(D=\\{(x,y):x^2+y^2\\le2x,\\ y\\ge0\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(1\\)",
+      "\\(3\\)",
+      "\\(2\\)",
+      "\\(0\\)"
+    ],
+    "correct": "\\(1\\)",
+    "solution": "Đặt \\(x=r\\cos t,\\ y=r\\sin t\\). Miền có \\(0\\le t\\le\\pi/2,\\ 0\\le r\\le2\\cos t\\). Với \\(r>0\\), thừa số \\(r\\) trong \\(dA\\) triệt tiêu mẫu \\(r\\) còn lại. Biểu thức sau đổi biến bị chặn nên tích phân hội tụ tại gốc. Tích phân theo \\(r\\) cho \\(2\\cos t\\,|\\sin t-\\cos t|\\). Tách tại \\(t=\\pi/4\\), ta được \\(I=\\int_0^{\\pi/4}(1+\\cos 2t-\\sin 2t)\\,dt+\\int_{\\pi/4}^{\\pi/2}(\\sin 2t-1-\\cos 2t)\\,dt=\\pi/4+(1-\\pi/4)=1\\).",
+    "quick": "Đường \\(y=x\\) ứng với \\(t=\\pi/4\\), là nơi biểu thức trong dấu giá trị tuyệt đối đổi dấu.",
+    "casio": "Chọn radian rồi tính \\(\\int_0^{\\pi/2}2\\cos x\\,|\\sin x-\\cos x|\\,dx\\).",
+    "difficulty": 3,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 114,
+    "type": "iterated_bounds_symmetric",
+    "question": "Cho \\(I=\\iint_D(x^2+y^2)\\,dA\\), với \\(D\\) gồm cả hai phần đối xứng qua trục tung, nằm giữa \\(y=x^2\\) và \\(x^2=4y\\), phía dưới \\(y=4\\). Khẳng định nào đúng?",
+    "matrix": null,
+    "options": [
+      "\\(I=2\\int_0^4\\int_{\\sqrt y}^{2\\sqrt y}(x^2+y^2)\\,dx\\,dy\\)",
+      "\\(I=\\int_0^4\\int_{\\sqrt y}^{2\\sqrt y}(x^2+y^2)\\,dx\\,dy\\)",
+      "\\(I=0\\)",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "\\(I=2\\int_0^4\\int_{\\sqrt y}^{2\\sqrt y}(x^2+y^2)\\,dx\\,dy\\)",
+    "solution": "Với \\(0\\le y\\le4\\), hai đoạn theo \\(x\\) là \\([-2\\sqrt y,-\\sqrt y]\\) và \\([\\sqrt y,2\\sqrt y]\\). Hàm \\(x^2+y^2\\) chẵn theo \\(x\\) nên tích phân trên hai đoạn bằng nhau. Vì vậy lấy tích phân trên đoạn bên phải rồi nhân 2.",
+    "quick": "Kiểm tra cả hai nhánh của mỗi parabol khi giải \\(x\\) theo \\(y\\).",
+    "casio": "Chẳng hạn tại \\(y=1\\), hai đoạn là \\([-2,-1]\\) và \\([1,2]\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 115,
+    "type": "iterated_bounds_circle_parabola",
+    "question": "Với \\(f\\) liên tục và \\(D=\\{(x,y):x^2+y^2\\le2,\\ x\\ge0,\\ y\\ge\\sqrt x\\}\\), công thức tích phân lặp nào biểu diễn \\(\\iint_D f(x,y)\\,dA\\) với mọi \\(f\\)?",
+    "matrix": null,
+    "options": [
+      "\\(\\int_0^{\\sqrt2}\\int_{\\sqrt y}^{\\sqrt{2-y^2}}f(x,y)\\,dx\\,dy\\)",
+      "\\(\\int_0^1\\int_{\\sqrt x}^{\\sqrt{2-x^2}}f(x,y)\\,dy\\,dx\\)",
+      "\\(\\int_0^1\\int_{y^2}^{\\sqrt{2-y^2}}f(x,y)\\,dx\\,dy\\)",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "\\(\\int_0^1\\int_{\\sqrt x}^{\\sqrt{2-x^2}}f(x,y)\\,dy\\,dx\\)",
+    "solution": "Trên lát cắt đứng, \\(\\sqrt x\\le y\\le\\sqrt{2-x^2}\\). Lát cắt tồn tại khi \\(x\\le2-x^2\\), tức \\((x-1)(x+2)\\le0\\). Kết hợp với \\(x\\ge0\\) được \\(0\\le x\\le1\\).",
+    "quick": "Tích phân theo \\(y\\) trước để dùng một cặp cận trên toàn miền.",
+    "casio": "Giải \\(x^2+x-2=0\\), lấy nghiệm không âm \\(x=1\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 116,
+    "type": "polar_bounds_two_circles",
+    "question": "Cho \\(I=\\iint_D f(x,y)\\,dA\\), với \\(D=\\{(x,y):x^2+y^2+2y\\le0,\\ x^2+y^2\\ge2\\}\\). Công thức nào đúng với mọi hàm \\(f\\) liên tục?",
+    "matrix": null,
+    "options": [
+      "\\(I=\\int_{-3\\pi/4}^{-\\pi/4}\\int_{\\sqrt2}^{-2\\sin\\varphi}rf(r\\cos\\varphi,r\\sin\\varphi)\\,dr\\,d\\varphi\\)",
+      "\\(I=\\int_{-3\\pi/4}^{-\\pi/4}\\int_{-2\\sin\\varphi}^{\\sqrt2}rf(r\\cos\\varphi,r\\sin\\varphi)\\,dr\\,d\\varphi\\)",
+      "Các phương án còn lại đều sai.",
+      "\\(I=\\int_{\\pi/4}^{3\\pi/4}\\int_{\\sqrt2}^{-2\\sin\\varphi}rf(r\\cos\\varphi,r\\sin\\varphi)\\,dr\\,d\\varphi\\)"
+    ],
+    "correct": "\\(I=\\int_{-3\\pi/4}^{-\\pi/4}\\int_{\\sqrt2}^{-2\\sin\\varphi}rf(r\\cos\\varphi,r\\sin\\varphi)\\,dr\\,d\\varphi\\)",
+    "solution": "Trong tọa độ cực, điều kiện thứ hai cho \\(r\\ge\\sqrt2\\), nên có thể chia điều kiện thứ nhất cho \\(r>0\\) để được \\(r\\le-2\\sin\\varphi\\). Suy ra \\(\\sin\\varphi\\le-\\sqrt2/2\\), tương ứng \\(-3\\pi/4\\le\\varphi\\le-\\pi/4\\) trong một chu kỳ. Đổi phần tử diện tích thành \\(r\\,dr\\,d\\varphi\\).",
+    "quick": "Tia hướng thẳng xuống có \\(\\varphi=-\\pi/2\\) và đi từ \\(r=\\sqrt2\\) tới \\(r=2\\).",
+    "casio": "Ở chế độ radian, kiểm tra \\(-2\\sin(-3\\pi/4)=-2\\sin(-\\pi/4)=\\sqrt2\\).",
+    "difficulty": 3,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 117,
+    "type": "double_integral_disk_difference",
+    "question": "Tính \\(\\iint_D 2x\\,dA\\), trong đó \\(D\\) nằm bên trong đường tròn \\(x^2+y^2=4x\\) và bên ngoài đường tròn \\(x^2+y^2=2x\\).",
+    "matrix": null,
+    "options": [
+      "\\(4\\pi\\)",
+      "\\(14\\pi\\)",
+      "\\(\\frac{2\\pi}{3}\\)",
+      "\\(-\\frac{2\\pi}{3}\\)"
+    ],
+    "correct": "\\(14\\pi\\)",
+    "solution": "Đĩa lớn có tâm \\((2,0)\\), bán kính 2. Đĩa nhỏ có tâm \\((1,0)\\), bán kính 1 và nằm trong đĩa lớn. Trên đĩa tâm \\((a,0)\\), tích phân của \\(x-a\\) bằng 0 do đối xứng. Vậy tích phân của \\(2x\\) bằng \\(2a\\) nhân diện tích đĩa. Lấy hiệu được \\(2\\cdot2\\cdot4\\pi-2\\cdot1\\cdot\\pi=14\\pi\\).",
+    "quick": "Hoành độ trung bình trên mỗi đĩa bằng hoành độ tâm.",
+    "casio": "Tính \\(2(2\\cdot4-1\\cdot1)\\pi\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 118,
+    "type": "polar_bounds_sector",
+    "question": "Viết \\(I=\\iint_D(x+1)\\,dA\\) trong tọa độ cực, biết \\(D=\\{(x,y):x^2+y^2\\le4,\\ y\\ge-x,\\ y\\le0\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\int_0^{2\\pi}\\int_0^1 r\\,dr\\,d\\varphi\\)",
+      "\\(\\int_{-\\pi/4}^0\\int_0^2(r\\cos\\varphi+1)r\\,dr\\,d\\varphi\\)",
+      "\\(\\int_{5\\pi/4}^{2\\pi}\\int_0^2(r\\cos\\varphi+1)\\,dr\\,d\\varphi\\)",
+      "\\(\\int_0^\\pi\\int_0^1 r^2\\,dr\\,d\\varphi\\)"
+    ],
+    "correct": "\\(\\int_{-\\pi/4}^0\\int_0^2(r\\cos\\varphi+1)r\\,dr\\,d\\varphi\\)",
+    "solution": "Từ \\(y\\le0\\) và \\(x\\ge-y\\) suy ra miền nằm trong góc phần tư IV, giữa tia \\(y=-x\\) và trục hoành dương. Do đó \\(-\\pi/4\\le\\varphi\\le0,\\ 0\\le r\\le2\\). Thay \\(x=r\\cos\\varphi\\) và \\(dA=r\\,dr\\,d\\varphi\\) thu được tích phân với biểu thức \\((r\\cos\\varphi+1)r\\).",
+    "quick": "Kiểm tra đủ ba yếu tố: góc quét, bán kính và hệ số \\(r\\) của phần tử diện tích.",
+    "casio": "Có thể kiểm tra diện tích hình quạt bằng \\((1/2)\\cdot2^2\\cdot(\\pi/4)=\\pi/2\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 119,
+    "type": "shifted_disk_linear",
+    "question": "Tính \\(I=\\iint_D (2x-y)\\,dA\\), với \\(D=\\{(x,y):x^2+y^2+4x-2y\\le4\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(-5\\pi\\)",
+      "\\(45\\pi\\)",
+      "\\(-45\\pi\\)",
+      "\\(-15\\pi\\)"
+    ],
+    "correct": "\\(-45\\pi\\)",
+    "solution": "Hoàn thành bình phương được \\((x+2)^2+(y-1)^2\\le9\\). Đặt \\(u=x+2,\\ v=y-1\\), khi đó \\(2x-y=2u-v-5\\). Trên đĩa tâm gốc bán kính 3, tích phân của \\(u\\) và \\(v\\) đều bằng 0 do đối xứng. Vậy \\(I=-5\\cdot9\\pi=-45\\pi\\).",
+    "quick": "Với hàm bậc nhất, lấy giá trị tại tâm \\((-2,1)\\) nhân diện tích đĩa.",
+    "casio": "Tính \\([2(-2)-1]\\pi\\cdot3^2\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 120,
+    "type": "shifted_disk_product",
+    "question": "Tính \\(I=\\iint_D xy\\,dA\\), với \\(D=\\{(x,y):(x-2)^2+(y+3)^2\\le4\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(-24\\pi\\)",
+      "\\(-6\\pi\\)",
+      "\\(24\\pi\\)",
+      "\\(-12\\pi\\)"
+    ],
+    "correct": "\\(-24\\pi\\)",
+    "solution": "Đặt \\(u=x-2,\\ v=y+3\\). Ta có \\(xy=(u+2)(v-3)=uv-3u+2v-6\\). Trên đĩa \\(u^2+v^2\\le4\\), các hạng \\(uv,u,v\\) đều lẻ theo ít nhất một biến nên có tích phân bằng 0. Suy ra \\(I=-6\\cdot4\\pi=-24\\pi\\).",
+    "quick": "Trên đĩa tâm \\((a,b)\\), giá trị trung bình của \\(xy\\) bằng \\(ab\\).",
+    "casio": "Tính \\(2(-3)\\pi\\cdot2^2\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 121,
+    "type": "shifted_disk_linear",
+    "question": "Tính \\(I=\\iint_D x\\,dA\\), với \\(D=\\{(x,y):x^2+y^2\\le4x\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(4\\pi\\)",
+      "\\(8\\pi\\)",
+      "\\(0\\)",
+      "\\(16\\pi\\)"
+    ],
+    "correct": "\\(8\\pi\\)",
+    "solution": "Viết lại miền thành \\((x-2)^2+y^2\\le4\\). Đặt \\(u=x-2,\\ v=y\\). Khi đó \\(x=u+2\\) và \\(dA=du\\,dv\\). Trên đĩa \\(u^2+v^2\\le4\\), tích phân của \\(u\\) bằng 0 do đối xứng. Vậy \\(I=2\\cdot\\pi\\cdot2^2=8\\pi\\).",
+    "quick": "Hoành độ trung bình của đĩa là hoành độ tâm, bằng 2.",
+    "casio": "Tính \\(2\\pi\\cdot2^2\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 122,
+    "type": "shifted_disk_radial_square",
+    "question": "Tính \\(I=\\iint_D \\left[(x+1)^2+y^2\\right]\\,dA\\), với \\(D=\\{(x,y):(x+1)^2+y^2\\le9\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(9\\pi\\)",
+      "\\(81\\pi\\)",
+      "\\(\\dfrac{27\\pi}{2}\\)",
+      "\\(\\dfrac{81\\pi}{2}\\)"
+    ],
+    "correct": "\\(\\dfrac{81\\pi}{2}\\)",
+    "solution": "Tâm đĩa là \\((-1,0)\\). Đặt \\(x=-1+r\\cos t,\\ y=r\\sin t\\), với \\(0\\le r\\le3,\\ 0\\le t\\le2\\pi\\). Khi đó \\((x+1)^2+y^2=r^2\\) và \\(dA=r\\,dr\\,dt\\). Vậy \\(I=2\\pi\\int_0^3r^3\\,dr=2\\pi\\cdot\\dfrac{3^4}{4}=\\dfrac{81\\pi}{2}\\).",
+    "quick": "Bình phương khoảng cách đến tâm là \\(r^2\\). Nhân thêm \\(r\\) từ phần tử diện tích.",
+    "casio": "Tính \\(2\\pi\\int_0^3 x^3\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 123,
+    "type": "shifted_disk_distance",
+    "question": "Tính \\(I=\\iint_D \\sqrt{x^2-6x+y^2+9}\\,dA\\), với \\(D=\\{(x,y):x^2+y^2-6x\\le-5\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{16\\pi}{3}\\)",
+      "\\(4\\pi\\)",
+      "\\(\\dfrac{8\\pi}{3}\\)",
+      "\\(8\\pi\\)"
+    ],
+    "correct": "\\(\\dfrac{16\\pi}{3}\\)",
+    "solution": "Hoàn thành bình phương được \\((x-3)^2+y^2\\le4\\). Đặt \\(x=3+r\\cos t,\\ y=r\\sin t\\), với \\(0\\le r\\le2,\\ 0\\le t\\le2\\pi\\). Căn thức bằng \\(\\sqrt{r^2}=r\\). Vì \\(dA=r\\,dr\\,dt\\), ta có \\(I=2\\pi\\int_0^2r^2\\,dr=\\dfrac{16\\pi}{3}\\).",
+    "quick": "Biểu thức dưới căn chính là bình phương khoảng cách đến tâm \\((3,0)\\).",
+    "casio": "Tính \\(2\\pi\\int_0^2 x^2\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 124,
+    "type": "shifted_disk_linear",
+    "question": "Tính \\(I=\\iint_D y\\,dA\\), với \\(D=\\{(x,y):x^2+y^2+4y\\le0\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(8\\pi\\)",
+      "\\(-4\\pi\\)",
+      "\\(-8\\pi\\)",
+      "\\(0\\)"
+    ],
+    "correct": "\\(-8\\pi\\)",
+    "solution": "Miền có dạng \\(x^2+(y+2)^2\\le4\\). Đặt \\(u=x,\\ v=y+2\\), nên \\(y=v-2\\) và \\(dA=du\\,dv\\). Trên đĩa \\(u^2+v^2\\le4\\), tích phân của \\(v\\) bằng 0 do đối xứng. Vậy \\(I=-2\\cdot4\\pi=-8\\pi\\).",
+    "quick": "Tung độ tâm là \\(-2\\). Nhân tung độ này với diện tích đĩa.",
+    "casio": "Tính \\((-2)\\pi\\cdot2^2\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 125,
+    "type": "shifted_disk_radial_square",
+    "question": "Tính \\(I=\\iint_D \\left[x^2+(y-1)^2+1\\right]\\,dA\\), với \\(D=\\{(x,y):x^2+(y-1)^2\\le4\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(8\\pi\\)",
+      "\\(4\\pi\\)",
+      "\\(16\\pi\\)",
+      "\\(12\\pi\\)"
+    ],
+    "correct": "\\(12\\pi\\)",
+    "solution": "Đặt \\(x=r\\cos t,\\ y=1+r\\sin t\\), với \\(0\\le r\\le2,\\ 0\\le t\\le2\\pi\\). Ta có \\(x^2+(y-1)^2+1=r^2+1\\) và \\(dA=r\\,dr\\,dt\\). Do đó \\(I=2\\pi\\int_0^2(r^3+r)\\,dr=2\\pi(4+2)=12\\pi\\).",
+    "quick": "Hạng tử 1 đóng góp đúng bằng diện tích đĩa \\(4\\pi\\).",
+    "casio": "Tính \\(2\\pi\\int_0^2(x^3+x)\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 126,
+    "type": "shifted_disk_distance",
+    "question": "Tính \\(I=\\iint_D \\sqrt{x^2+(y-3)^2}\\,dA\\), với \\(D=\\{(x,y):x^2+y^2-6y\\le-8\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\pi\\)",
+      "\\(\\dfrac{2\\pi}{3}\\)",
+      "\\(2\\pi\\)",
+      "\\(\\dfrac{\\pi}{2}\\)"
+    ],
+    "correct": "\\(\\dfrac{2\\pi}{3}\\)",
+    "solution": "Viết lại miền thành \\(x^2+(y-3)^2\\le1\\). Đặt \\(x=r\\cos t,\\ y=3+r\\sin t\\), với \\(0\\le r\\le1,\\ 0\\le t\\le2\\pi\\). Căn thức bằng \\(r\\) và \\(dA=r\\,dr\\,dt\\). Suy ra \\(I=2\\pi\\int_0^1r^2\\,dr=\\dfrac{2\\pi}{3}\\).",
+    "quick": "Tâm mới là \\((0,3)\\), bán kính bằng 1 nên cận trên của \\(r\\) bằng 1.",
+    "casio": "Tính \\(2\\pi\\int_0^1x^2\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 127,
+    "type": "shifted_disk_linear",
+    "question": "Tính \\(I=\\iint_D (x+y)\\,dA\\), với \\(D=\\{(x,y):x^2+y^2-2x+4y\\le-1\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(4\\pi\\)",
+      "\\(-12\\pi\\)",
+      "\\(-4\\pi\\)",
+      "\\(0\\)"
+    ],
+    "correct": "\\(-4\\pi\\)",
+    "solution": "Hoàn thành bình phương được \\((x-1)^2+(y+2)^2\\le4\\). Đặt \\(u=x-1,\\ v=y+2\\), nên \\(x+y=u+v-1\\) và \\(dA=du\\,dv\\). Do đối xứng trên đĩa \\(u^2+v^2\\le4\\), tích phân của \\(u+v\\) bằng 0. Vì thế \\(I=-\\pi\\cdot2^2=-4\\pi\\).",
+    "quick": "Tại tâm \\((1,-2)\\), tổng \\(x+y\\) bằng \\(-1\\). Nhân với diện tích \\(4\\pi\\).",
+    "casio": "Tính \\((1-2)\\pi\\cdot2^2\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 128,
+    "type": "shifted_disk_radial_square",
+    "question": "Tính \\(I=\\iint_D \\left[9-(x-2)^2-(y-1)^2\\right]\\,dA\\), với \\(D=\\{(x,y):(x-2)^2+(y-1)^2\\le9\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{81\\pi}{2}\\)",
+      "\\(81\\pi\\)",
+      "\\(9\\pi\\)",
+      "\\(\\dfrac{81\\pi}{4}\\)"
+    ],
+    "correct": "\\(\\dfrac{81\\pi}{2}\\)",
+    "solution": "Đặt \\(x=2+r\\cos t,\\ y=1+r\\sin t\\), với \\(0\\le r\\le3,\\ 0\\le t\\le2\\pi\\). Khi đó hàm dưới dấu tích phân bằng \\(9-r^2\\) và \\(dA=r\\,dr\\,dt\\). Vậy \\(I=2\\pi\\int_0^3(9r-r^3)\\,dr=2\\pi\\left[\\dfrac{9r^2}{2}-\\dfrac{r^4}{4}\\right]_0^3=\\dfrac{81\\pi}{2}\\).",
+    "quick": "Dời gốc đến \\((2,1)\\) để gộp hai bình phương thành \\(r^2\\).",
+    "casio": "Tính \\(2\\pi\\int_0^3(9x-x^3)\\,dx\\).",
+    "difficulty": 2,
+    "topic": "Tích phân kép – Đường tròn lệch tâm"
+  },
+  {
+    "id": 129,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D (x-2y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x+y=1,\\ x+y=3,\\ x-2y=2,\\ x-2y=5\\).",
+    "matrix": null,
+    "options": [
+      "\\(21\\)",
+      "\\(7\\)",
+      "\\(-7\\)",
+      "\\(\\dfrac72\\)"
+    ],
+    "correct": "\\(7\\)",
+    "solution": "Đặt \\(u=x+y,\\ v=x-2y\\). Miền mới là \\(1\\le u\\le3,\\ 2\\le v\\le5\\). Định thức \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=-2-1=-3\\), nên \\(dx\\,dy=\\dfrac13\\,du\\,dv\\). Do đó \\(I=\\dfrac13\\int_1^3du\\int_2^5v\\,dv=\\dfrac23\\cdot\\dfrac{25-4}{2}=7\\).",
+    "quick": "Diện tích miền ban đầu là \\(2\\cdot3/3=2\\). Giá trị trung bình của \\(v\\) là \\((2+5)/2\\).",
+    "casio": "Tính \\((3-1)(5^2-2^2)/(2\\cdot3)\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 130,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(2x+y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(2x+y=1,\\ 2x+y=2,\\ x+y=2,\\ x+y=3\\).",
+    "matrix": null,
+    "options": [
+      "\\(3\\)",
+      "\\(\\dfrac{5}{2}\\)",
+      "\\(\\dfrac{3}{4}\\)",
+      "\\(\\dfrac{3}{2}\\)"
+    ],
+    "correct": "\\(\\dfrac{3}{2}\\)",
+    "solution": "Đặt \\(u=2x+y,\\ v=x+y\\). Miền mới là hình chữ nhật \\(1\\le u\\le 2,\\ 2\\le v\\le 3\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=2\\cdot 1-1\\cdot 1=1\\), nên \\(dx\\,dy=du\\,dv\\). Vì \\(2x+y=u\\), ta được \\(I=\\int_{2}^{3}dv\\int_{1}^{2}u\\,du=\\dfrac{1(2^2-1^2)}{2}=\\dfrac{3}{2}\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(2-1)(3-2)}{1}=1\\). Nhân với giá trị trung bình của \\(u\\) là \\(\\dfrac{1+2}{2}\\).",
+    "casio": "Tính \\(\\dfrac{1(2^2-1^2)}{2\\cdot 1}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 131,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(x+y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x-y=1,\\ x-y=3,\\ x+y=2,\\ x+y=4\\).",
+    "matrix": null,
+    "options": [
+      "\\(6\\)",
+      "\\(12\\)",
+      "\\(4\\)",
+      "\\(3\\)"
+    ],
+    "correct": "\\(6\\)",
+    "solution": "Đặt \\(u=x-y,\\ v=x+y\\). Miền mới là hình chữ nhật \\(1\\le u\\le 3,\\ 2\\le v\\le 4\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=1\\cdot 1-(-1)\\cdot 1=2\\), nên \\(dx\\,dy=\\dfrac{1}{2}du\\,dv\\). Vì \\(x+y=v\\), ta được \\(I=\\dfrac{1}{2}\\int_{1}^{3}du\\int_{2}^{4}v\\,dv=\\dfrac{2(4^2-2^2)}{4}=6\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(3-1)(4-2)}{2}=2\\). Nhân với giá trị trung bình của \\(v\\) là \\(\\dfrac{2+4}{2}\\).",
+    "casio": "Tính \\(\\dfrac{2(4^2-2^2)}{2\\cdot 2}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 132,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(x+2y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x+2y=0,\\ x+2y=2,\\ x+3y=1,\\ x+3y=4\\).",
+    "matrix": null,
+    "options": [
+      "\\(3\\)",
+      "\\(15\\)",
+      "\\(6\\)",
+      "\\(2\\)"
+    ],
+    "correct": "\\(6\\)",
+    "solution": "Đặt \\(u=x+2y,\\ v=x+3y\\). Miền mới là hình chữ nhật \\(0\\le u\\le 2,\\ 1\\le v\\le 4\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=1\\cdot 3-2\\cdot 1=1\\), nên \\(dx\\,dy=du\\,dv\\). Vì \\(x+2y=u\\), ta được \\(I=\\int_{1}^{4}dv\\int_{0}^{2}u\\,du=\\dfrac{3(2^2-0^2)}{2}=6\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(2-0)(4-1)}{1}=6\\). Nhân với giá trị trung bình của \\(u\\) là \\(\\dfrac{0+2}{2}\\).",
+    "casio": "Tính \\(\\dfrac{3(2^2-0^2)}{2\\cdot 1}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 133,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(x-y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(2x-y=1,\\ 2x-y=2,\\ x-y=1,\\ x-y=3\\).",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(4\\)",
+      "\\(3\\)",
+      "\\(8\\)"
+    ],
+    "correct": "\\(4\\)",
+    "solution": "Đặt \\(u=2x-y,\\ v=x-y\\). Miền mới là hình chữ nhật \\(1\\le u\\le 2,\\ 1\\le v\\le 3\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=2\\cdot (-1)-(-1)\\cdot 1=-1\\), nên \\(dx\\,dy=du\\,dv\\). Vì \\(x-y=v\\), ta được \\(I=\\int_{1}^{2}du\\int_{1}^{3}v\\,dv=\\dfrac{1(3^2-1^2)}{2}=4\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(2-1)(3-1)}{1}=2\\). Nhân với giá trị trung bình của \\(v\\) là \\(\\dfrac{1+3}{2}\\).",
+    "casio": "Tính \\(\\dfrac{1(3^2-1^2)}{2\\cdot 1}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 134,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(x+y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x+y=2,\\ x+y=4,\\ x+3y=0,\\ x+3y=1\\).",
+    "matrix": null,
+    "options": [
+      "\\(6\\)",
+      "\\(\\dfrac{1}{2}\\)",
+      "\\(\\dfrac{3}{2}\\)",
+      "\\(3\\)"
+    ],
+    "correct": "\\(3\\)",
+    "solution": "Đặt \\(u=x+y,\\ v=x+3y\\). Miền mới là hình chữ nhật \\(2\\le u\\le 4,\\ 0\\le v\\le 1\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=1\\cdot 3-1\\cdot 1=2\\), nên \\(dx\\,dy=\\dfrac{1}{2}du\\,dv\\). Vì \\(x+y=u\\), ta được \\(I=\\dfrac{1}{2}\\int_{0}^{1}dv\\int_{2}^{4}u\\,du=\\dfrac{1(4^2-2^2)}{4}=3\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(4-2)(1-0)}{2}=1\\). Nhân với giá trị trung bình của \\(u\\) là \\(\\dfrac{2+4}{2}\\).",
+    "casio": "Tính \\(\\dfrac{1(4^2-2^2)}{2\\cdot 2}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 135,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(x-y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x-2y=0,\\ x-2y=2,\\ x-y=3,\\ x-y=4\\).",
+    "matrix": null,
+    "options": [
+      "\\(7\\)",
+      "\\(2\\)",
+      "\\(\\dfrac{7}{2}\\)",
+      "\\(14\\)"
+    ],
+    "correct": "\\(7\\)",
+    "solution": "Đặt \\(u=x-2y,\\ v=x-y\\). Miền mới là hình chữ nhật \\(0\\le u\\le 2,\\ 3\\le v\\le 4\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=1\\cdot (-1)-(-2)\\cdot 1=1\\), nên \\(dx\\,dy=du\\,dv\\). Vì \\(x-y=v\\), ta được \\(I=\\int_{0}^{2}du\\int_{3}^{4}v\\,dv=\\dfrac{2(4^2-3^2)}{2}=7\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(2-0)(4-3)}{1}=2\\). Nhân với giá trị trung bình của \\(v\\) là \\(\\dfrac{3+4}{2}\\).",
+    "casio": "Tính \\(\\dfrac{2(4^2-3^2)}{2\\cdot 1}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 136,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(3x+y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(3x+y=1,\\ 3x+y=3,\\ 2x+y=0,\\ 2x+y=2\\).",
+    "matrix": null,
+    "options": [
+      "\\(4\\)",
+      "\\(2\\)",
+      "\\(8\\)",
+      "\\(6\\)"
+    ],
+    "correct": "\\(8\\)",
+    "solution": "Đặt \\(u=3x+y,\\ v=2x+y\\). Miền mới là hình chữ nhật \\(1\\le u\\le 3,\\ 0\\le v\\le 2\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=3\\cdot 1-1\\cdot 2=1\\), nên \\(dx\\,dy=du\\,dv\\). Vì \\(3x+y=u\\), ta được \\(I=\\int_{0}^{2}dv\\int_{1}^{3}u\\,du=\\dfrac{2(3^2-1^2)}{2}=8\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(3-1)(2-0)}{1}=4\\). Nhân với giá trị trung bình của \\(u\\) là \\(\\dfrac{1+3}{2}\\).",
+    "casio": "Tính \\(\\dfrac{2(3^2-1^2)}{2\\cdot 1}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 137,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(2x+y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x+2y=1,\\ x+2y=2,\\ 2x+y=1,\\ 2x+y=4\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{15}{2}\\)",
+      "\\(\\dfrac{5}{2}\\)",
+      "\\(\\dfrac{3}{2}\\)",
+      "\\(5\\)"
+    ],
+    "correct": "\\(\\dfrac{5}{2}\\)",
+    "solution": "Đặt \\(u=x+2y,\\ v=2x+y\\). Miền mới là hình chữ nhật \\(1\\le u\\le 2,\\ 1\\le v\\le 4\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=1\\cdot 1-2\\cdot 2=-3\\), nên \\(dx\\,dy=\\dfrac{1}{3}du\\,dv\\). Vì \\(2x+y=v\\), ta được \\(I=\\dfrac{1}{3}\\int_{1}^{2}du\\int_{1}^{4}v\\,dv=\\dfrac{1(4^2-1^2)}{6}=\\dfrac{5}{2}\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(2-1)(4-1)}{3}=1\\). Nhân với giá trị trung bình của \\(v\\) là \\(\\dfrac{1+4}{2}\\).",
+    "casio": "Tính \\(\\dfrac{1(4^2-1^2)}{2\\cdot 3}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
+  },
+  {
+    "id": 138,
+    "type": "double_integral_change_variables",
+    "question": "Tính \\(I=\\iint_D(x+y)\\,dx\\,dy\\), trong đó \\(D\\) là miền giới hạn bởi bốn đường thẳng \\(x+y=1,\\ x+y=4,\\ 2x-y=2,\\ 2x-y=4\\).",
+    "matrix": null,
+    "options": [
+      "\\(5\\)",
+      "\\(15\\)",
+      "\\(6\\)",
+      "\\(\\dfrac{5}{2}\\)"
+    ],
+    "correct": "\\(5\\)",
+    "solution": "Đặt \\(u=x+y,\\ v=2x-y\\). Miền mới là hình chữ nhật \\(1\\le u\\le 4,\\ 2\\le v\\le 4\\). Ta có \\(\\dfrac{\\partial(u,v)}{\\partial(x,y)}=1\\cdot (-1)-1\\cdot 2=-3\\), nên \\(dx\\,dy=\\dfrac{1}{3}du\\,dv\\). Vì \\(x+y=u\\), ta được \\(I=\\dfrac{1}{3}\\int_{2}^{4}dv\\int_{1}^{4}u\\,du=\\dfrac{2(4^2-1^2)}{6}=5\\).",
+    "quick": "Diện tích \\(D\\) bằng \\(\\dfrac{(4-1)(4-2)}{3}=2\\). Nhân với giá trị trung bình của \\(u\\) là \\(\\dfrac{1+4}{2}\\).",
+    "casio": "Tính \\(\\dfrac{2(4^2-1^2)}{2\\cdot 3}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân kép"
   }
 ]

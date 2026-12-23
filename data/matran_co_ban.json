@@ -1582,5 +1582,203 @@
     "casio": "CASIO fx-580VNX: MENU 4 (Matrix), nhập các ma trận rồi nhân/nghịch đảo để kiểm tra. Hoặc giải hệ 2 ẩn bằng MENU A.",
     "difficulty": 3,
     "topic": "Ứng dụng ma trận trong sản xuất"
+  },
+  {
+    "id": 89,
+    "type": "rank",
+    "question": "Tính hạng của \\(A=\\begin{pmatrix}3&2&4&6&5\\\\2&1&3&5&4\\\\4&5&3&6&7\\\\4&5&3&7&8\\end{pmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correct": "3",
+    "solution": "Định thức con lấy các hàng 1, 2, 3 và các cột 1, 2, 4 bằng \\(-5\\), nên hạng ít nhất bằng 3. Mặt khác \\(6R_1-7R_2-6R_3+5R_4=0\\), nên bốn hàng phụ thuộc. Vậy hạng bằng 3.",
+    "quick": "Dùng một định thức con khác 0 và một quan hệ giữa các hàng.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 90,
+    "type": "rank",
+    "question": "Tính hạng của \\(A=\\begin{pmatrix}1&1&2&-1\\\\2&3&5&3\\\\4&7&2&6\\\\10&17&9&15\\end{pmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct": "3",
+    "solution": "Ta có \\(R_4=R_2+2R_3\\). Định thức con của ba hàng và ba cột đầu bằng \\(-9\\), nên ba hàng đầu độc lập. Vậy hạng bằng 3.",
+    "quick": "Kiểm tra hàng cuối trước.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 91,
+    "type": "matrix_equation",
+    "question": "Tìm \\(X\\) thỏa mãn \\(X\\begin{pmatrix}2&5\\\\1&3\\end{pmatrix}=\\begin{pmatrix}4&2\\\\5&6\\\\-1&7\\end{pmatrix}\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\begin{pmatrix}9&15\\\\7&12\\\\-1&6\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}10&-16\\\\9&-18\\\\-10&19\\end{pmatrix}\\)",
+      "Các phương án còn lại đều sai.",
+      "\\(\\begin{pmatrix}10&7\\\\-8&16\\\\0&12\\end{pmatrix}\\)"
+    ],
+    "correct": "\\(\\begin{pmatrix}10&-16\\\\9&-18\\\\-10&19\\end{pmatrix}\\)",
+    "solution": "Đặt \\(A=\\begin{pmatrix}2&5\\\\1&3\\end{pmatrix}\\), gọi vế phải là \\(B\\). Vì \\(\\det A=1\\), ta có \\(A^{-1}=\\begin{pmatrix}3&-5\\\\-1&2\\end{pmatrix}\\). Nhân bên phải với \\(A^{-1}\\) được \\(X=BA^{-1}=\\begin{pmatrix}10&-16\\\\9&-18\\\\-10&19\\end{pmatrix}\\).",
+    "quick": "Giữ đúng thứ tự nhân ma trận.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 92,
+    "type": "rank_parameter",
+    "question": "Tìm tất cả \\(m\\) để \\(A=\\begin{pmatrix}1&1&2&1\\\\2&2&3&-1\\\\1&1&3&4\\\\3&3&4&m\\end{pmatrix}\\) có hạng 3.",
+    "matrix": null,
+    "options": [
+      "\\(m=-3\\)",
+      "\\(m\\ne-3\\)",
+      "\\(m=0\\)",
+      "\\(m\\ne0\\)"
+    ],
+    "correct": "\\(m\\ne-3\\)",
+    "solution": "Hai cột đầu trùng nhau nên hạng tối đa là 3. Định thức con trên hàng 1, 2, 4 và cột 1, 3, 4 bằng \\(-(m+3)\\). Khi \\(m=-3\\), có \\(R_3=3R_1-R_2\\) và \\(R_4=2R_2-R_1\\), nên hạng chỉ bằng 2. Vậy cần \\(m\\ne-3\\).",
+    "quick": "Khi định thức con bằng 0, kiểm tra các hàng còn lại.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 93,
+    "type": "matrix_equation",
+    "question": "Cho \\(A=\\begin{pmatrix}1&3\\\\2&5\\end{pmatrix}\\) và \\(I\\) là ma trận đơn vị cấp 2. Tìm \\(X\\) thỏa mãn \\(XA+I=A^T\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\begin{pmatrix}4&-2\\\\-7&5\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}9&2\\\\-3&0\\end{pmatrix}\\)",
+      "Không tồn tại ma trận X.",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "\\(\\begin{pmatrix}4&-2\\\\-7&5\\end{pmatrix}\\)",
+    "solution": "Vì \\(\\det A=-1\\), ta có \\(A^{-1}=\\begin{pmatrix}-5&3\\\\2&-1\\end{pmatrix}\\). Từ \\(XA=A^T-I\\) suy ra \\(X=\\begin{pmatrix}0&2\\\\3&4\\end{pmatrix}\\begin{pmatrix}-5&3\\\\2&-1\\end{pmatrix}=\\begin{pmatrix}4&-2\\\\-7&5\\end{pmatrix}\\).",
+    "quick": "Nhân bên phải với ma trận nghịch đảo.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 94,
+    "type": "rank_parameter_max",
+    "question": "Tìm tất cả \\(m\\) để hạng của \\(A=\\begin{pmatrix}1&-1&0&1\\\\3&2&1&2\\\\5&10&3&m\\end{pmatrix}\\) đạt giá trị lớn nhất.",
+    "matrix": null,
+    "options": [
+      "\\(m=1\\)",
+      "\\(m\\ne1\\)",
+      "\\(m=2\\)",
+      "\\(m\\ne2\\)"
+    ],
+    "correct": "\\(m\\ne2\\)",
+    "solution": "Định thức con lấy các cột 1, 2, 4 bằng \\(5(m-2)\\), nên hạng đạt 3 khi \\(m\\ne2\\). Khi \\(m=2\\), hàng ba bằng \\(3R_2-4R_1\\) nên hạng chỉ bằng 2.",
+    "quick": "Ma trận có ba hàng nên hạng lớn nhất có thể là 3.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 95,
+    "type": "inverse_row_swap",
+    "question": "Cho \\(A\\) khả nghịch cấp 3. Khi đổi chỗ hai hàng 1 và 2 của \\(A\\), ma trận nghịch đảo mới thu được từ \\(A^{-1}\\) bằng phép nào luôn đúng?",
+    "matrix": null,
+    "options": [
+      "Đổi chỗ hàng 1 và hàng 2.",
+      "Đổi chỗ cột 1 và cột 2.",
+      "Đổi dấu toàn bộ ma trận.",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "Đổi chỗ cột 1 và cột 2.",
+    "solution": "Gọi \\(P\\) là ma trận hoán vị hai hàng đầu. Ma trận mới là \\(PA\\), với \\(P^{-1}=P\\). Do đó \\((PA)^{-1}=A^{-1}P\\). Nhân \\(P\\) bên phải đổi chỗ hai cột đầu của \\(A^{-1}\\).",
+    "quick": "Trong nghịch đảo của tích, thứ tự hai thừa số đảo lại.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 96,
+    "type": "adjugate_dimensions",
+    "question": "Cho \\(A=\\begin{pmatrix}1&1&0\\\\1&2&0\\end{pmatrix}\\), \\(B=\\begin{pmatrix}2&1\\\\1&-1\\\\2&0\\end{pmatrix}\\). Ký hiệu \\(P_M\\) là ma trận phụ hợp của ma trận vuông \\(M\\). Phép toán nào xác định?",
+    "matrix": null,
+    "options": [
+      "\\(BP_{AB}\\)",
+      "\\(AB^{-1}\\)",
+      "\\(A^{-1}B\\)",
+      "\\(AP_B\\)"
+    ],
+    "correct": "\\(BP_{AB}\\)",
+    "solution": "Ma trận \\(A\\) có kích thước \\(2\\times3\\), \\(B\\) có kích thước \\(3\\times2\\). Do đó \\(AB\\) và \\(P_{AB}\\) đều có kích thước \\(2\\times2\\), nên \\(BP_{AB}\\) xác định. Cả \\(A\\) và \\(B\\) đều không vuông nên các biểu thức chứa \\(A^{-1},B^{-1},P_B\\) không xác định theo quy ước đã nêu.",
+    "quick": "Xét kích thước trước khi thực hiện phép nhân.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 97,
+    "type": "rank_parameter",
+    "question": "Tìm \\(m\\) để \\(A=\\begin{pmatrix}-1&2&1&-1\\\\2&-3&1&0\\\\3&-4&5&4\\\\1&-1&4&2m\\end{pmatrix}\\) có hạng 3.",
+    "matrix": null,
+    "options": [
+      "\\(m=0\\)",
+      "\\(m=-2\\)",
+      "\\(m=2\\)",
+      "Kết quả khác."
+    ],
+    "correct": "\\(m=2\\)",
+    "solution": "Định thức con của ba hàng và ba cột đầu bằng \\(-2\\), nên hạng ít nhất là 3. Trừ hàng 3 rồi cộng hàng 2 vào hàng 4, được hàng cuối \\((0,0,0,2m-4)\\). Suy ra \\(\\det A=-2(2m-4)\\). Hạng đúng bằng 3 khi \\(m=2\\).",
+    "quick": "Dùng một định thức con cấp 3 cố định để chứng minh hạng không giảm xuống 2.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 98,
+    "type": "rank",
+    "question": "Hạng \\(r(A)\\) của ma trận \\(A=\\begin{pmatrix}-2&6&7&-7\\\\3&4&5&2\\\\1&-16&-19&12\\\\-1&1&-3&1\\end{pmatrix}\\) bằng bao nhiêu?",
+    "matrix": null,
+    "options": [
+      "\\(r(A)=2\\)",
+      "\\(r(A)=4\\)",
+      "\\(r(A)=3\\)",
+      "\\(r(A)=1\\)"
+    ],
+    "correct": "\\(r(A)=3\\)",
+    "solution": "Gọi \\(H_i\\) là hàng thứ \\(i\\) của \\(A\\). Vì \\(2H_1+H_2+H_3=0\\) nên \\(r(A)\\le 3\\).\nChọn các hàng \\(1,2,4\\) và các cột \\(1,2,3\\). Định thức con \\(\\begin{vmatrix}-2&6&7\\\\3&4&5\\\\-1&1&-3\\end{vmatrix}=107\\ne0\\) nên \\(r(A)\\ge3\\). Vậy \\(r(A)=3\\).",
+    "quick": "Ba hàng đầu phụ thuộc tuyến tính. Khi kiểm tra định thức con cấp ba, hãy dùng hàng cuối.",
+    "casio": "Nhập ma trận con gồm ba cột đầu của các hàng \\(1,2,4\\). Tính \\(\\det(\\mathrm{MatA})\\) được \\(107\\).",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
+  },
+  {
+    "id": 99,
+    "type": "rank_parameter",
+    "question": "Tìm \\(m\\) để ma trận \\(A=\\begin{pmatrix}m+1&22&10&-2\\\\-4&-6&-1&-3\\\\-1&-5&-4&4\\\\1&5&4&-4\\end{pmatrix}\\) có hạng bằng \\(2\\).",
+    "matrix": null,
+    "options": [
+      "\\(m=12\\)",
+      "\\(m=-19\\)",
+      "\\(m=-10\\)",
+      "\\(m=9\\)"
+    ],
+    "correct": "\\(m=9\\)",
+    "solution": "Gọi \\(H_i\\) là hàng thứ \\(i\\). Ta có \\(H_4=-H_3\\). Hai hàng \\(H_2,H_3\\) độc lập vì \\(\\begin{vmatrix}-6&-1\\\\-5&-4\\end{vmatrix}=19\\ne0\\).\nThay \\(H_1\\) bằng \\(H_1+2H_2+2H_3=(m-9,0,0,0)\\). Định thức con của ba hàng và ba cột đầu là \\(19(m-9)\\). Để hạng bằng \\(2\\), cần \\(m=9\\).\nKhi \\(m=9\\), hàng đầu sau biến đổi bằng không và chỉ còn hai hàng độc lập. Vậy \\(m=9\\).",
+    "quick": "Hai hàng cuối đối nhau nên \\(\\det A=0\\) với mọi \\(m\\). Hãy xét định thức con cấp ba.",
+    "casio": "Thử từng giá trị \\(m\\) vào khối ba hàng và ba cột đầu. Chỉ \\(m=9\\) cho định thức bằng \\(0\\). Kiểm tra thêm định thức con cấp hai bằng \\(19\\).",
+    "difficulty": 2,
+    "topic": "Ma trận cơ bản"
   }
 ]

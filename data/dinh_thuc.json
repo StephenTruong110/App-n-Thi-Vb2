@@ -1793,5 +1793,95 @@
     "casio": "CASIO: Det = (m − 1)(m − 2)²; thay m = 1, 2 rồi đếm hàng khác 0 sau khi đưa bậc thang.",
     "difficulty": 3,
     "topic": "Định thức & hạng"
+  },
+  {
+    "id": 91,
+    "type": "det_inverse_product",
+    "question": "Cho \\(A,B\\) vuông cấp 3, \\(\\det A=3,\\ \\det B=1\\). Tính \\(\\det((2AB)^{-1})\\).",
+    "matrix": null,
+    "options": [
+      "\\(6\\)",
+      "\\(\\frac1{24}\\)",
+      "\\(\\frac23\\)",
+      "\\(\\frac83\\)"
+    ],
+    "correct": "\\(\\frac1{24}\\)",
+    "solution": "Ta có \\(\\det(2AB)=2^3\\det A\\det B=24\\). Định thức của ma trận nghịch đảo bằng nghịch đảo của định thức, nên kết quả là \\(1/24\\).",
+    "quick": "Hệ số 2 được nâng lên lũy thừa 3.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Định thức"
+  },
+  {
+    "id": 92,
+    "type": "det_power",
+    "question": "Cho \\(A=\\begin{pmatrix}1&1&1\\\\1&2&1\\\\2&3&5\\end{pmatrix}\\), \\(B=\\begin{pmatrix}3&4&1\\\\-2&1&0\\\\1&0&0\\end{pmatrix}\\). Với mọi số nguyên \\(n\\ge0\\), biểu thức nào bằng \\(\\det(A^{-1}B^{2n+1})\\)?",
+    "matrix": null,
+    "options": [
+      "\\(\\frac13\\)",
+      "\\(-\\frac1{3^{2n+1}}\\)",
+      "\\(-\\frac13\\)",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "\\(-\\frac13\\)",
+    "solution": "Trừ dòng đầu khỏi dòng hai của \\(A\\), rồi khai triển theo dòng hai, được \\(\\det A=5-2=3\\). Khai triển \\(B\\) theo cột ba được \\(\\det B=-1\\). Vậy \\(\\det(A^{-1}B^{2n+1})=(-1)^{2n+1}/3=-1/3\\).",
+    "quick": "Dùng tính nhân của định thức trước khi xét lũy thừa.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Định thức"
+  },
+  {
+    "id": 93,
+    "type": "det_triangular_product",
+    "question": "Cho \\(A=\\begin{pmatrix}1&0&0\\\\5&1&0\\\\-2&1&2\\end{pmatrix}\\) và \\(B=\\begin{pmatrix}-1&2&1\\\\0&1&4\\\\0&0&1\\end{pmatrix}\\). Tính \\(\\det(2AB)\\).",
+    "matrix": null,
+    "options": [
+      "-16",
+      "18",
+      "5",
+      "-4"
+    ],
+    "correct": "-16",
+    "solution": "Hai ma trận đều tam giác, nên \\(\\det A=1\\cdot1\\cdot2=2\\) và \\(\\det B=(-1)\\cdot1\\cdot1=-1\\). Suy ra \\(\\det(2AB)=2^3\\cdot2\\cdot(-1)=-16\\).",
+    "quick": "Lấy tích đường chéo của từng ma trận.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Định thức"
+  },
+  {
+    "id": 94,
+    "type": "invertibility_parameter",
+    "question": "Tìm đầy đủ các giá trị thực của \\(m\\) để \\(A=\\begin{pmatrix}1&2&1\\\\m&1&-1\\\\-1&3&m\\end{pmatrix}\\) khả nghịch.",
+    "matrix": null,
+    "options": [
+      "\\(m>-2\\)",
+      "\\(m\\notin\\{-1,3\\}\\)",
+      "\\(m\\ne0\\)",
+      "\\(m=1\\)"
+    ],
+    "correct": "\\(m\\notin\\{-1,3\\}\\)",
+    "solution": "Khai triển theo dòng đầu được \\(\\det A=(m+3)-2(m^2-1)+(3m+1)=-2(m-3)(m+1)\\). Ma trận khả nghịch khi \\(m\\ne3\\) và \\(m\\ne-1\\).",
+    "quick": "Tìm các giá trị làm định thức bằng 0 rồi loại chúng.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Định thức"
+  },
+  {
+    "id": 95,
+    "type": "det_scaled_product",
+    "question": "Cho hai ma trận vuông cấp 3 có \\(\\det A=2,\\ \\det B=3\\). Tính \\(\\det(2AB)\\).",
+    "matrix": null,
+    "options": [
+      "12",
+      "24",
+      "48",
+      "Các phương án còn lại đều sai."
+    ],
+    "correct": "48",
+    "solution": "Vì cấp ma trận bằng 3, \\(\\det(2AB)=2^3\\det A\\det B=8\\cdot2\\cdot3=48\\).",
+    "quick": "Nhân một ma trận cấp 3 với 2 làm định thức tăng theo hệ số 8.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 1,
+    "topic": "Định thức"
   }
 ]

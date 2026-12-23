@@ -1654,5 +1654,294 @@
     "casio": "CASIO: giải hệ \\(2A+4B=10\\), \\(-4A+2B=0\\).",
     "difficulty": 3,
     "topic": "Phương trình vi phân cấp 2 – Sin cos"
+  },
+  {
+    "id": 93,
+    "type": "characteristic_roots",
+    "question": "Nghiệm của phương trình đặc trưng ứng với \\(y''+4y'+13y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(k=-4\\pm6i\\)",
+      "\\(k=-2\\pm3i\\)",
+      "\\(k=2\\pm3i\\)",
+      "\\(k=-2\\pm9i\\)"
+    ],
+    "correct": "\\(k=-2\\pm3i\\)",
+    "solution": "Phương trình đặc trưng là \\(k^2+4k+13=0\\). Hoàn thành bình phương được \\((k+2)^2=-9\\) nên \\(k=-2\\pm3i\\).",
+    "quick": "Viết \\(k^2+4k+13=(k+2)^2+9\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 94,
+    "type": "particular_exponential_resonance",
+    "question": "Với \\(y''-4y'+4y=e^{2x}\\), dạng thử tối giản theo phương pháp hệ số bất định là",
+    "matrix": null,
+    "options": [
+      "\\(y_p=Axe^{2x}\\)",
+      "\\(y_p=(Ax+B)e^{2x}\\)",
+      "\\(y_p=Ax^2e^{2x}\\)",
+      "\\(y_p=Ae^{2x}\\)"
+    ],
+    "correct": "\\(y_p=Ax^2e^{2x}\\)",
+    "solution": "Đa thức đặc trưng là \\((k-2)^2\\). Vì 2 là nghiệm kép, nhân dạng thử \\(Ae^{2x}\\) với \\(x^2\\). Thay \\(y_p=Ax^2e^{2x}\\) vào vế trái được \\(2Ae^{2x}\\), nên \\(A=1/2\\).",
+    "quick": "Nghiệm đặc trưng bội hai dẫn tới thừa số \\(x^2\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 95,
+    "type": "particular_trig_resonance",
+    "question": "Với \\(y''+y=\\sin x\\), dạng thử chuẩn theo phương pháp hệ số bất định là",
+    "matrix": null,
+    "options": [
+      "\\(y_p=A\\sin x+B\\cos x\\)",
+      "\\(y_p=Ax\\sin x\\)",
+      "\\(y_p=x^2(A\\cos x+B\\sin x)\\)",
+      "\\(y_p=x(A\\cos x+B\\sin x)\\)"
+    ],
+    "correct": "\\(y_p=x(A\\cos x+B\\sin x)\\)",
+    "solution": "Nghiệm thuần nhất đã chứa \\(\\cos x\\) và \\(\\sin x\\), với nghiệm đặc trưng đơn \\(\\pm i\\). Nhân dạng thử lượng giác với \\(x\\). Khi đó \\(y_p^{\\prime\\prime}+y_p=-2A\\sin x+2B\\cos x\\), nên \\(A=-1/2\\) và \\(B=0\\).",
+    "quick": "Dùng cả sin và cos khi lập dạng thử rồi mới so hệ số.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 96,
+    "type": "particular_polynomial",
+    "question": "Với \\(y''-3y'+2y=x^2\\), dạng thử đa thức tối giản theo phương pháp hệ số bất định là",
+    "matrix": null,
+    "options": [
+      "\\(y_p=Ax^2+Bx+C\\)",
+      "\\(y_p=Ax^2\\)",
+      "\\(y_p=x(Ax^2+Bx+C)\\)",
+      "\\(y_p=Ae^{x^2}\\)"
+    ],
+    "correct": "\\(y_p=Ax^2+Bx+C\\)",
+    "solution": "Đa thức đặc trưng \\((k-1)(k-2)\\) không có nghiệm 0. Chọn đa thức đầy đủ bậc hai \\(y_p=Ax^2+Bx+C\\). So hệ số được \\(2A=1\\), \\(2B-6A=0\\) và \\(2C-3B+2A=0\\), nên \\(A=1/2,B=3/2,C=7/4\\).",
+    "quick": "Vế phải đa thức bậc hai và 0 không phải nghiệm đặc trưng.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 97,
+    "type": "homogeneous_constant_coeff",
+    "question": "Nghiệm tổng quát của \\(y''-y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=C_1e^x\\)",
+      "\\(y=C_1e^x+C_2e^{-x}\\)",
+      "\\(y=C_1\\cos x+C_2\\sin x\\)",
+      "\\(y=(C_1+C_2x)e^x\\)"
+    ],
+    "correct": "\\(y=C_1e^x+C_2e^{-x}\\)",
+    "solution": "Phương trình đặc trưng \\(k^2-1=0\\) có hai nghiệm phân biệt \\(1,-1\\). Hai nghiệm độc lập là \\(e^x,e^{-x}\\) nên nghiệm tổng quát là \\(C_1e^x+C_2e^{-x}\\).",
+    "quick": "Phân tích \\(k^2-1=(k-1)(k+1)\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 98,
+    "type": "homogeneous_constant_coeff",
+    "question": "Nghiệm tổng quát của \\(y''=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=C_1x^2+C_2x\\)",
+      "\\(y=C_1e^x+C_2\\)",
+      "\\(y=C_1x+C_2\\)",
+      "\\(y=C\\)"
+    ],
+    "correct": "\\(y=C_1x+C_2\\)",
+    "solution": "Tích phân một lần được \\(y'=C_1\\). Tích phân lần nữa được \\(y=C_1x+C_2\\), với hai hằng số độc lập.",
+    "quick": "Lấy nguyên hàm hai lần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 99,
+    "type": "characteristic_real_part",
+    "question": "Phần thực của mỗi nghiệm đặc trưng của \\(y''+2y'+5y=0\\) bằng",
+    "matrix": null,
+    "options": [
+      "\\(1\\)",
+      "\\(-2\\)",
+      "\\(2\\)",
+      "\\(-1\\)"
+    ],
+    "correct": "\\(-1\\)",
+    "solution": "Phương trình đặc trưng \\(k^2+2k+5=0\\) tương đương \\((k+1)^2=-4\\), nên \\(k=-1\\pm2i\\). Hai nghiệm có cùng phần thực bằng \\(-1\\).",
+    "quick": "Với hai nghiệm phức liên hợp, phần thực bằng \\(-b/(2a)\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 100,
+    "type": "homogeneous_constant_coeff_official",
+    "question": "Nghiệm tổng quát của phương trình vi phân \\(y''-8y'+41y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=C_1e^{4x}+C_2e^{5x}\\)",
+      "\\(y=C_1e^{-4x}+C_2e^{-5x}\\)",
+      "\\(y=e^{4x}(C_1\\cos5x+C_2\\sin5x)\\)",
+      "\\(y=e^{5x}(C_1\\cos4x+C_2\\sin4x)\\)"
+    ],
+    "correct": "\\(y=e^{4x}(C_1\\cos5x+C_2\\sin5x)\\)",
+    "solution": "Phương trình đặc trưng: \\(r^2-8r+41=0\\). Ta có \\(\\Delta=64-164=-100\\), nên \\(r=4\\pm5i\\). Vì vậy nghiệm tổng quát là \\(y=e^{4x}(C_1\\cos5x+C_2\\sin5x)\\).",
+    "quick": "Đưa phương trình đặc trưng về \\((r-4)^2+25=0\\), suy ra \\(r=4\\pm5i\\).",
+    "casio": "CASIO: Giải phương trình bậc hai \\(r^2-8r+41=0\\) ở chế độ số phức để kiểm tra \\(4\\pm5i\\).",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 101,
+    "type": "homogeneous_constant_coeff_official",
+    "question": "Nghiệm tổng quát của phương trình vi phân \\(y''-22y'+121y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=e^{11x}(C_1x+C_2)\\)",
+      "\\(y=e^{-11x}(C_1x+C_2)\\)",
+      "\\(y=C_1e^{11x}+C_2e^{-11x}\\)",
+      "\\(y=e^{11x}(C_1\\cos x+C_2\\sin x)\\)"
+    ],
+    "correct": "\\(y=e^{11x}(C_1x+C_2)\\)",
+    "solution": "Phương trình đặc trưng: \\(r^2-22r+121=(r-11)^2=0\\), có nghiệm kép \\(r=11\\). Do đó nghiệm tổng quát là \\(y=(C_1+C_2x)e^{11x}\\), tương đương phương án đã chọn.",
+    "quick": "Nghiệm đặc trưng kép \\(r=11\\) cho hai nghiệm độc lập \\(e^{11x}\\) và \\(xe^{11x}\\).",
+    "casio": "CASIO: Kiểm tra phương trình đặc trưng có nghiệm kép 11; nghiệm tổng quát phải có thêm thừa số \\(x\\) ở nghiệm thứ hai.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 102,
+    "type": "homogeneous_constant_coeff_official",
+    "question": "Nghiệm tổng quát của phương trình vi phân \\(y''+4y'+3y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=C_1e^x+C_2e^{-3x}\\)",
+      "\\(y=C_1e^{-x}+C_2e^{-3x}\\)",
+      "\\(y=C_1e^{-x}+C_2e^{3x}\\)",
+      "\\(y=C_1e^x+C_2e^{3x}\\)"
+    ],
+    "correct": "\\(y=C_1e^{-x}+C_2e^{-3x}\\)",
+    "solution": "Phương trình đặc trưng: \\(r^2+4r+3=0=(r+1)(r+3)\\), nên hai nghiệm thực phân biệt là \\(r=-1,-3\\). Vậy \\(y=C_1e^{-x}+C_2e^{-3x}\\).",
+    "quick": "Phân tích ngay \\(r^2+4r+3=(r+1)(r+3)\\).",
+    "casio": "CASIO: Giải phương trình bậc hai với hệ số \\(1,4,3\\), nhận hai nghiệm \\(-1,-3\\).",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 103,
+    "type": "homogeneous_constant_coeff_official",
+    "question": "Nghiệm tổng quát của phương trình vi phân \\(y''-2y'+10y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=e^x(C_1\\cos3x+C_2\\sin3x)\\)",
+      "\\(y=e^{3x}(C_1\\cos x+C_2\\sin x)\\)",
+      "\\(y=e^{-x}(C_1\\cos3x+C_2\\sin3x)\\)",
+      "\\(y=e^{-x}(C_1\\cos3x-C_2\\sin3x)\\)"
+    ],
+    "correct": "\\(y=e^x(C_1\\cos3x+C_2\\sin3x)\\)",
+    "solution": "Phương trình đặc trưng: \\(r^2-2r+10=0\\). Ta có \\(\\Delta=4-40=-36\\), nên \\(r=1\\pm3i\\). Suy ra \\(y=e^x(C_1\\cos3x+C_2\\sin3x)\\).",
+    "quick": "Viết \\(r^2-2r+10=(r-1)^2+9\\), nên phần thực là 1 và phần ảo là 3.",
+    "casio": "CASIO: Giải phương trình bậc hai \\(r^2-2r+10=0\\) ở chế độ số phức để kiểm tra \\(1\\pm3i\\).",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 104,
+    "type": "nonhomogeneous_constant_coeff_official",
+    "question": "Biết \\(y_p=e^x\\) là một nghiệm riêng của phương trình \\(y''+2y'+26y=29e^x\\). Nghiệm tổng quát của phương trình là",
+    "matrix": null,
+    "options": [
+      "\\(y=e^x+e^{-x}(C_1\\cos5x+C_2\\sin5x)\\)",
+      "\\(y=29e^x+e^{-x}(C_1\\cos5x+C_2\\sin5x)\\)",
+      "\\(y=e^x+C_1e^{-x}+C_2e^{5x}\\)",
+      "\\(y=29e^x+C_1e^{-x}+C_2e^{5x}\\)"
+    ],
+    "correct": "\\(y=e^x+e^{-x}(C_1\\cos5x+C_2\\sin5x)\\)",
+    "solution": "Nghiệm thuần nhất có phương trình đặc trưng \\(r^2+2r+26=0\\), suy ra \\(r=-1\\pm5i\\). Do đó \\(y_h=e^{-x}(C_1\\cos5x+C_2\\sin5x)\\). Đề đã cho một nghiệm riêng \\(y_p=e^x\\); kiểm tra: \\(y_p''+2y_p'+26y_p=(1+2+26)e^x=29e^x\\). Vậy \\(y=y_h+y_p\\).",
+    "quick": "Nghiệm tổng quát không thuần nhất bằng \\(y_h+y_p\\); giữ đúng nghiệm riêng đã cho là \\(e^x\\), không nhân thêm 29.",
+    "casio": "CASIO: Giải phương trình đặc trưng \\(r^2+2r+26=0\\); kiểm tra nghiệm riêng bằng cách thay \\(y_p=e^x\\) vào vế trái.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 2"
+  },
+  {
+    "id": 105,
+    "type": "particular_form_exp_polynomial_resonance",
+    "question": "Phương trình \\(y''-4y'+4y=e^{2x}(x^3-4x+2)\\) có thể chọn nghiệm riêng theo phương pháp hệ số bất định dưới dạng nào?",
+    "matrix": null,
+    "options": [
+      "\\(y_p=x^2e^{2x}(Ax^3+Bx^2+Cx+D)\\)",
+      "\\(y_p=x^2(Ax^3+Bx^2+Cx+D)\\)",
+      "\\(y_p=e^{2x}(Ax^3+Bx^2+Cx+D)\\)",
+      "\\(y_p=Ax^3+Bx^2+Cx+D\\)"
+    ],
+    "correct": "\\(y_p=x^2e^{2x}(Ax^3+Bx^2+Cx+D)\\)",
+    "solution": "Phương trình thuần nhất có phương trình đặc trưng \\((r-2)^2=0\\), nên \\(r=2\\) là nghiệm kép. Vế phải là \\(e^{2x}\\) nhân đa thức bậc 3. Vì cộng hưởng bội 2, dạng nghiệm riêng phải nhân thêm \\(x^2\\): \\(y_p=x^2e^{2x}Q_3(x)\\), trong đó \\(Q_3\\) là đa thức bậc 3 tổng quát.",
+    "quick": "Số mũ \\(2\\) trùng nghiệm kép của phương trình đặc trưng nên nhân dạng thử với \\(x^2\\); đa thức giữ bậc 3.",
+    "casio": "Không cần CASIO; xác định bậc cộng hưởng từ phương trình đặc trưng và bậc đa thức ở vế phải.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 2 – Dạng nghiệm riêng"
+  },
+  {
+    "id": 106,
+    "type": "particular_form_exponential",
+    "question": "Phương trình \\(y''+4y'=2e^{2x}\\) có thể chọn một nghiệm riêng dưới dạng nào?",
+    "matrix": null,
+    "options": [
+      "\\(y_p=(x+A)e^{2x}\\)",
+      "\\(y_p=Ax+B\\)",
+      "\\(y_p=Ae^{2x}\\)",
+      "\\(y_p=Ax\\)"
+    ],
+    "correct": "\\(y_p=Ae^{2x}\\)",
+    "solution": "Phương trình thuần nhất có phương trình đặc trưng \\(r^2+4r=r(r+4)=0\\), với các nghiệm 0 và -4. Số mũ 2 ở vế phải không phải nghiệm đặc trưng nên không có cộng hưởng. Vì vậy chọn \\(y_p=Ae^{2x}\\). Thay vào phương trình: \\(y_p'=2Ae^{2x}\\), \\(y_p''=4Ae^{2x}\\), nên \\(12Ae^{2x}=2e^{2x}\\), suy ra \\(A=1/6\\).",
+    "quick": "Số mũ 2 không là nghiệm đặc trưng → thử \\(Ae^{2x}\\); nếu cần hệ số thì \\(12A=2\\).",
+    "casio": "CASIO không cần thiết; có thể kiểm tra hệ số \\(A=1/6\\) bằng phép tính số.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2 – Dạng nghiệm riêng"
+  },
+  {
+    "id": 107,
+    "type": "particular_form_trigonometric",
+    "question": "Phương trình \\(y''+4y'+4y=\\cos x\\) có thể chọn nghiệm riêng dưới dạng nào?",
+    "matrix": null,
+    "options": [
+      "\\(y_p=A\\sin x\\)",
+      "\\(y_p=e^{-2x}(A\\sin x+B\\cos x)\\)",
+      "\\(y_p=e^{2x}(A\\sin x+B\\cos x)\\)",
+      "\\(y_p=A\\sin x+B\\cos x\\)"
+    ],
+    "correct": "\\(y_p=A\\sin x+B\\cos x\\)",
+    "solution": "Phương trình thuần nhất có phương trình đặc trưng \\((r+2)^2=0\\), với nghiệm kép \\(-2\\). Vế phải là \\(\\cos x\\), tương ứng cặp hàm lượng giác có tần số 1; cặp \\(\\pm i\\) không trùng nghiệm đặc trưng \\(-2\\). Vì vậy không có cộng hưởng và dạng nghiệm riêng là \\(y_p=A\\sin x+B\\cos x\\).",
+    "quick": "Vế phải là lượng giác tần số 1; nghiệm đặc trưng thuần nhất là -2 kép nên không cộng hưởng.",
+    "casio": "Không cần CASIO; chỉ cần so sánh dạng vế phải với nghiệm của phương trình đặc trưng.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 2 – Dạng nghiệm riêng"
+  },
+  {
+    "id": 108,
+    "type": "particular_form_exp_trigonometric",
+    "question": "Phương trình \\(y''-4y'+3y=e^{3x}\\sin x\\) có thể chọn nghiệm riêng dưới dạng nào?",
+    "matrix": null,
+    "options": [
+      "\\(y_p=A\\sin x+B\\cos x\\)",
+      "\\(y_p=e^{3x}(A\\sin x+B\\cos x)\\)",
+      "\\(y_p=xe^{3x}(A\\sin x+B\\cos x)\\)",
+      "\\(y_p=x(A\\sin x+B\\cos x)\\)"
+    ],
+    "correct": "\\(y_p=e^{3x}(A\\sin x+B\\cos x)\\)",
+    "solution": "Phương trình thuần nhất có phương trình đặc trưng \\((r-1)(r-3)=0\\), với nghiệm 1 và 3. Vế phải \\(e^{3x}\\sin x\\) tương ứng cặp số phức \\(3\\pm i\\), không trùng với hai nghiệm thực 1 và 3. Vì vậy không có cộng hưởng; dạng nghiệm riêng là \\(y_p=e^{3x}(A\\sin x+B\\cos x)\\), không cần nhân thêm \\(x\\).",
+    "quick": "Không chỉ so số mũ 3: phải so cả cặp \\(3\\pm i\\) với nghiệm đặc trưng. Không trùng nên không nhân \\(x\\).",
+    "casio": "Không cần CASIO; xét nghiệm đặc trưng và dạng số mũ–lượng giác ở vế phải.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 2 – Dạng nghiệm riêng"
   }
+
 ]

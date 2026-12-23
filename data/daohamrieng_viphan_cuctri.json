@@ -660,7 +660,7 @@
     ],
     "correct": "\\(1\\)",
     "solution": "Hệ \\(2x+y+1=0\\), \\(x+2y-1=0\\) có định thức 3 khác 0, nên có đúng một nghiệm và do đó đúng một điểm dừng.",
-    "quick": "Đếm nghiệm của hệ gradient bằng 0.",
+    "quick": "Đếm số nghiệm của hệ \\(f_x=0,\\ f_y=0\\).",
     "casio": "Dùng EQN giải hệ hai ẩn để xác nhận có một nghiệm.",
     "difficulty": 2,
     "topic": "Hàm nhiều biến"
@@ -731,7 +731,7 @@
       "\\(4\\)"
     ],
     "correct": "\\(0\\)",
-    "solution": "Gradient bằng 0 cho \\(2x-4=0\\Rightarrow a=2\\), \\(2y-6=0\\Rightarrow b=3\\), \\(2z+2=0\\Rightarrow c=-1\\). Vì Hessian dương xác định, đây là cực tiểu. Khi đó \\(2a-b+c=4-3-1=0\\).",
+    "solution": "Cho từng đạo hàm riêng cấp một bằng 0, ta được \\(2x-4=0\\Rightarrow a=2\\), \\(2y-6=0\\Rightarrow b=3\\), \\(2z+2=0\\Rightarrow c=-1\\). Vì Hessian dương xác định, đây là cực tiểu. Khi đó \\(2a-b+c=4-3-1=0\\).",
     "quick": "Giải ba phương trình đạo hàm riêng bằng 0.",
     "casio": "Dùng EQN ba ẩn cho hệ 2x=4, 2y=6, 2z=-2.",
     "difficulty": 3,
@@ -739,42 +739,6 @@
   },
   {
     "id": 42,
-    "type": "gradient",
-    "question": "Cho \\(f(x,y,z)=x^2y+yz^2\\). Gradient \\(\\nabla f(1,2,1)\\) bằng",
-    "matrix": null,
-    "options": [
-      "\\((4,2,4)\\)",
-      "\\((2,4,2)\\)",
-      "\\((4,4,2)\\)",
-      "\\((2,2,4)\\)"
-    ],
-    "correct": "\\((4,2,4)\\)",
-    "solution": "\\(f'_x=2xy\\), \\(f'_y=x^2+z^2\\), \\(f'_z=2yz\\). Tại (1,2,1), ta được (4,2,4).",
-    "quick": "Gradient là bộ ba đạo hàm riêng.",
-    "casio": "CASIO kiểm tra từng thành phần sau khi thay điểm.",
-    "difficulty": 2,
-    "topic": "Hàm nhiều biến"
-  },
-  {
-    "id": 43,
-    "type": "directional_derivative",
-    "question": "Cho \\(f(x,y)=x^2+y^2\\). Đạo hàm theo hướng từ O đến điểm (3,4) tại (1,2) bằng",
-    "matrix": null,
-    "options": [
-      "\\(\\dfrac{22}{5}\\)",
-      "\\(6\\)",
-      "\\(\\dfrac{14}{5}\\)",
-      "\\(22\\)"
-    ],
-    "correct": "\\(\\dfrac{22}{5}\\)",
-    "solution": "Vector đơn vị theo hướng là \\((3/5,4/5)\\). Gradient tại (1,2) là (2,4). Tích vô hướng bằng \\(2\\cdot3/5+4\\cdot4/5=22/5\\).",
-    "quick": "Chuẩn hóa vector hướng trước khi lấy tích vô hướng với gradient.",
-    "casio": "CASIO: (2·3+4·4)/5=22/5.",
-    "difficulty": 3,
-    "topic": "Hàm nhiều biến"
-  },
-  {
-    "id": 44,
     "type": "chain_rule_multivar",
     "question": "Cho \\(z=x^2y+\\sin y\\), trong đó \\(x=t^2\\), \\(y=e^t\\). Giá trị \\(dz/dt\\) tại \\(t=0\\) bằng",
     "matrix": null,
@@ -792,7 +756,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 45,
+    "id": 43,
     "type": "extremum_parameter",
     "question": "Hàm \\(f(x,y)=x^2+ky^2+2xy\\) có cực tiểu nghiêm ngặt tại (0,0) khi",
     "matrix": null,
@@ -810,7 +774,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 46,
+    "id": 44,
     "type": "extremum_3var",
     "question": "Hàm \\(f(x,y,z)=x^2+y^2+z^2-2x+4y-6z\\) đạt giá trị nhỏ nhất tại \\((x_0,y_0,z_0)\\). Tính \\(x_0+y_0+z_0+f_{\\min}\\).",
     "matrix": null,
@@ -828,7 +792,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 47,
+    "id": 45,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=x^3+2x^2y-y^4\\). Tính \\(f'_x(1,2)\\).",
     "matrix": null,
@@ -846,7 +810,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 48,
+    "id": 46,
     "type": "second_total_differential",
     "question": "Tìm vi phân toàn phần cấp hai của \\(f(x,y)=x^3+y^3\\).",
     "matrix": null,
@@ -864,7 +828,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 49,
+    "id": 47,
     "type": "stationary_point",
     "question": "Tìm điểm dừng của \\(f(x,y)=x^2+xy+y^2-3x-3y\\).",
     "matrix": null,
@@ -882,7 +846,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 50,
+    "id": 48,
     "type": "stationary_parameter",
     "question": "Cho \\(f(x,y)=x^2-2xy+2y^2+mx\\). Tìm \\(m\\) để hàm số đạt cực trị tại \\((-2,-1)\\).",
     "matrix": null,
@@ -900,7 +864,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 51,
+    "id": 49,
     "type": "profit_maximum",
     "question": "Tìm điểm cực đại của \\(\\pi(x,y)=-x^2-2y^2+2x+8y+50\\).",
     "matrix": null,
@@ -918,7 +882,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 52,
+    "id": 50,
     "type": "partial_from_common_data",
     "question": "Cho \\(f(x,y)=x^3+y^3-12x-3y\\). Tính \\(f'_x(1,2)\\).",
     "matrix": null,
@@ -936,7 +900,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 53,
+    "id": 51,
     "type": "mixed_derivative",
     "question": "Cho \\(f(x,y)=x^3+y^3-12x-3y\\). Tính \\(f''_{xy}(1,2)\\).",
     "matrix": null,
@@ -954,7 +918,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 54,
+    "id": 52,
     "type": "critical_points_count",
     "question": "Cho \\(f(x,y)=x^3+y^3-12x-3y\\). Số điểm cực trị của hàm số là",
     "matrix": null,
@@ -972,7 +936,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 55,
+    "id": 53,
     "type": "short_extrema",
     "question": "Cho \\(f(x,y)=x^3+y^3-3x-12y\\). Hàm đạt cực tiểu tại \\(M(a,b)\\). Tính \\(a^2+b^2\\).",
     "matrix": null,
@@ -990,7 +954,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 56,
+    "id": 54,
     "type": "partial_derivative_chain",
     "question": "Tìm \\(f'_x(x,y)\\) của \\(f(x,y)=\\sin(xy^2)\\).",
     "matrix": null,
@@ -1008,7 +972,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 57,
+    "id": 55,
     "type": "partial_parameter_log",
     "question": "Cho hàm số \\(f(x,y)=\\ln(x^2+my)\\). Tìm tham số \\(m\\) để đạo hàm riêng \\(f'_y(2,1)=\\dfrac{1}{2}\\).",
     "matrix": null,
@@ -1026,7 +990,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 58,
+    "id": 56,
     "type": "total_differential_parameter",
     "question": "Cho \\(f(x,y)=mx^2+4xy\\). Biết \\(df(1,1)=6dx+4dy\\). Tìm \\(m\\).",
     "matrix": null,
@@ -1044,7 +1008,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 59,
+    "id": 57,
     "type": "second_differential_exp",
     "question": "Tìm \\(d^2 f\\) của \\(f(x,y)=e^{x+y}\\).",
     "matrix": null,
@@ -1062,7 +1026,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 60,
+    "id": 58,
     "type": "stationary_count_cubic",
     "question": "Hàm \\(f(x,y)=x^3+y^3-3xy\\) có bao nhiêu điểm dừng?",
     "matrix": null,
@@ -1080,7 +1044,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 61,
+    "id": 59,
     "type": "hessian_delta_zero",
     "question": "Khi xét cực trị tại điểm dừng \\(M\\), nếu \\(\\Delta=AC-B^2=0\\) thì kết luận đúng là",
     "matrix": null,
@@ -1098,7 +1062,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 62,
+    "id": 60,
     "type": "three_variable_min",
     "question": "Gọi \\(M(a,b,c)\\) là điểm cực tiểu của \\(f=x^2+y^2+z^2-xy-yz-2x\\). Tính \\(a+b+c\\).",
     "matrix": null,
@@ -1116,7 +1080,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 63,
+    "id": 61,
     "type": "partial_y_exp",
     "question": "Tính đạo hàm riêng theo \\(y\\) của \\(f(x,y)=e^{x^2+3y}\\).",
     "matrix": null,
@@ -1134,7 +1098,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 64,
+    "id": 62,
     "type": "second_partial_cos",
     "question": "Cho \\(f(x,y)=\\cos(x+2y)\\). Tính \\(f''_{yy}(x,y)\\).",
     "matrix": null,
@@ -1152,7 +1116,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 65,
+    "id": 63,
     "type": "total_differential_arctan",
     "question": "Tính vi phân toàn phần của \\(f(x,y)=\\arctan(x+y)\\) tại \\((0,0)\\).",
     "matrix": null,
@@ -1170,7 +1134,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 66,
+    "id": 64,
     "type": "second_differential_parameter",
     "question": "Cho \\(f(x,y)=mx^2y^2\\). Biết \\(d^2 f(1,1)=4(dx)^2+16\\,dx\\,dy+4(dy)^2\\). Tìm \\(m\\).",
     "matrix": null,
@@ -1188,7 +1152,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 67,
+    "id": 65,
     "type": "quadratic_form_min",
     "question": "Cho \\(f(x,y)=x^2+mxy+y^2\\). Tìm \\(m\\) để hàm luôn đạt cực tiểu tự do tại điểm dừng \\((0,0)\\).",
     "matrix": null,
@@ -1206,7 +1170,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 68,
+    "id": 66,
     "type": "cobb_douglas_budget",
     "question": "Tối đa hóa \\(Q(L,K)=LK\\) với ràng buộc ngân sách \\(2L+4K=80\\). Phương án tối ưu là",
     "matrix": null,
@@ -1224,7 +1188,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 69,
+    "id": 67,
     "type": "max_two_variable_value",
     "question": "Tìm giá trị cực đại của \\(f(x,y)=4x+6y-x^2-y^2\\).",
     "matrix": null,
@@ -1242,7 +1206,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 70,
+    "id": 68,
     "type": "critical_difference",
     "question": "Cho \\(f(x,y)=x^2+xy+y^2-3x-6y\\) đạt cực trị tại \\(M(a,b)\\). Tính \\(a-b\\).",
     "matrix": null,
@@ -1260,7 +1224,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 71,
+    "id": 69,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=x^2e^{xy}\\). Tính \\(f'_x(x,y)\\).",
     "matrix": null,
@@ -1278,7 +1242,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 72,
+    "id": 70,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=\\ln(x+y^2)\\), với \\(x+y^2\\gt0\\). Tính \\(f'_y(x,y)\\).",
     "matrix": null,
@@ -1296,7 +1260,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 73,
+    "id": 71,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=(x^2+y^2)^{3/2}\\). Tính \\(f'_x(x,y)\\).",
     "matrix": null,
@@ -1314,7 +1278,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 74,
+    "id": 72,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=\\arctan(xy)\\). Tính \\(f'_y(x,y)\\).",
     "matrix": null,
@@ -1332,7 +1296,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 75,
+    "id": 73,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=\\dfrac{x}{y}+\\dfrac{y}{x}\\), với \\(xy\\ne0\\). Tính \\(f'_x(x,y)\\).",
     "matrix": null,
@@ -1350,7 +1314,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 76,
+    "id": 74,
     "type": "partial_derivative_higher_order",
     "question": "Cho \\(f(x,y)=e^{x^2+y^2}\\). Tính \\(f''_{xy}(x,y)\\).",
     "matrix": null,
@@ -1368,7 +1332,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 77,
+    "id": 75,
     "type": "partial_derivative_higher_order",
     "question": "Cho \\(f(x,y)=\\ln(1+x^2y)\\), với \\(1+x^2y\\gt0\\). Tính \\(f''_{xy}(x,y)\\).",
     "matrix": null,
@@ -1386,7 +1350,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 78,
+    "id": 76,
     "type": "partial_derivative_higher_order",
     "question": "Cho \\(f(x,y)=\\sin(x^2+y^2)\\). Tính \\(f''_{xx}(x,y)\\).",
     "matrix": null,
@@ -1404,7 +1368,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 79,
+    "id": 77,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=x^2y^3e^z\\). Giá trị của \\(f'''_{xyz}(1,1,0)\\) bằng",
     "matrix": null,
@@ -1422,7 +1386,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 80,
+    "id": 78,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=xz^2+y^2e^{xz}\\). Giá trị của \\(f'_z(1,2,0)\\) bằng",
     "matrix": null,
@@ -1440,7 +1404,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 81,
+    "id": 79,
     "type": "partial_derivative_implicit",
     "question": "Cho \\(z=z(x,y)\\gt0\\) xác định bởi \\(x^2+y^2+z^2=6\\). Tính \\(z'_x(1,1)\\), biết \\(z(1,1)=2\\).",
     "matrix": null,
@@ -1458,7 +1422,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 82,
+    "id": 80,
     "type": "partial_derivative_implicit",
     "question": "Cho \\(z=z(x,y)\\) xác định bởi \\(e^z+xz-y=0\\). Tính \\(z'_y(0,1)\\), biết \\(z(0,1)=0\\).",
     "matrix": null,
@@ -1476,7 +1440,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 83,
+    "id": 81,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=\\dfrac{x+y}{x-y}\\), với \\(x\\ne y\\). Tính \\(f'_x(x,y)\\).",
     "matrix": null,
@@ -1494,7 +1458,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 84,
+    "id": 82,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=x^y\\), với \\(x\\gt0\\). Tính \\(f'_y(x,y)\\).",
     "matrix": null,
@@ -1512,7 +1476,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 85,
+    "id": 83,
     "type": "partial_derivative_higher_order",
     "question": "Cho \\(f(x,y)=\\ln(x^2+y^2)\\), với \\((x,y)\\ne(0,0)\\). Giá trị của \\(f''_{xx}+f''_{yy}\\) bằng",
     "matrix": null,
@@ -1530,7 +1494,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 86,
+    "id": 84,
     "type": "partial_derivative_higher_order",
     "question": "Cho \\(f(x,y)=x^3y^2+e^{xy}\\). Tính \\(f'''_{xxy}(1,1)\\).",
     "matrix": null,
@@ -1548,7 +1512,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 87,
+    "id": 85,
     "type": "partial_derivative_higher_order",
     "question": "Cho \\(f(x,y)=\\cos(xy^2)\\). Tính \\(f''_{yy}(x,y)\\).",
     "matrix": null,
@@ -1566,7 +1530,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 88,
+    "id": 86,
     "type": "partial_derivative",
     "question": "Cho \\(f(x,y)=e^{x/y}\\), với \\(y\\ne0\\). Tính \\(f'_y(x,y)\\).",
     "matrix": null,
@@ -1584,7 +1548,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 89,
+    "id": 87,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\ln(x+y+z)\\), với \\(x+y+z\\gt0\\). Tính \\(f''_{xz}(x,y,z)\\).",
     "matrix": null,
@@ -1602,7 +1566,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 90,
+    "id": 88,
     "type": "partial_derivative_chain",
     "question": "Cho \\(z=\\sin(xy)\\), trong đó \\(x=t^2+s\\), \\(y=t-s\\). Tính \\(\\dfrac{\\partial z}{\\partial t}\\) tại \\((t,s)=(1,0)\\).",
     "matrix": null,
@@ -1620,7 +1584,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 91,
+    "id": 89,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=x^2yz+e^{yz}\\). Tính \\(f'_x(x,y,z)\\).",
     "matrix": null,
@@ -1638,7 +1602,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 92,
+    "id": 90,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\sin(xyz)\\). Tính \\(f'_z(x,y,z)\\).",
     "matrix": null,
@@ -1656,7 +1620,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 93,
+    "id": 91,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\ln(x^2+y^2+z^2)\\), với \\(x^2+y^2+z^2\\gt0\\). Tính \\(f'_y(x,y,z)\\).",
     "matrix": null,
@@ -1674,7 +1638,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 94,
+    "id": 92,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=e^{xy+z}\\). Tính \\(f'_x(x,y,z)\\).",
     "matrix": null,
@@ -1692,7 +1656,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 95,
+    "id": 93,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=zx^y\\), với \\(x\\gt0\\). Tính \\(f'_y(x,y,z)\\).",
     "matrix": null,
@@ -1710,7 +1674,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 96,
+    "id": 94,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\sqrt{x+y+z}\\), với \\(x+y+z\\gt0\\). Tính \\(f'_z(x,y,z)\\).",
     "matrix": null,
@@ -1728,7 +1692,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 97,
+    "id": 95,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\dfrac{1}{\\sqrt{x^2+y^2+z^2}}\\), với \\(x^2+y^2+z^2\\gt0\\). Tính \\(f'_x(x,y,z)\\).",
     "matrix": null,
@@ -1746,7 +1710,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 98,
+    "id": 96,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\arctan(x+yz)\\). Tính \\(f'_y(x,y,z)\\).",
     "matrix": null,
@@ -1764,7 +1728,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 99,
+    "id": 97,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=\\dfrac{xy}{z}+z^2\\), với \\(z\\ne0\\). Tính \\(f'_z(x,y,z)\\).",
     "matrix": null,
@@ -1782,7 +1746,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 100,
+    "id": 98,
     "type": "partial_derivative_3var",
     "question": "Cho \\(f(x,y,z)=x^2e^{yz}\\). Tính \\(f'_y(x,y,z)\\).",
     "matrix": null,
@@ -1800,7 +1764,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 101,
+    "id": 99,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=x^2y^3z^4\\). Tính \\(f'''_{xyz}(x,y,z)\\).",
     "matrix": null,
@@ -1818,7 +1782,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 102,
+    "id": 100,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=e^{xyz}\\). Giá trị của \\(f''_{xy}(1,1,1)\\) bằng",
     "matrix": null,
@@ -1836,7 +1800,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 103,
+    "id": 101,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=\\sin(xy+z)\\). Giá trị của \\(f''_{xz}(1,2,0)\\) bằng",
     "matrix": null,
@@ -1854,7 +1818,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 104,
+    "id": 102,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=\\ln(x+y+z)\\), với \\(x+y+z\\gt0\\). Tính \\(f'''_{xxz}(x,y,z)\\).",
     "matrix": null,
@@ -1872,7 +1836,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 105,
+    "id": 103,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=(x^2+y^2+z^2)^2\\). Tính \\(f''_{xx}+f''_{yy}+f''_{zz}\\).",
     "matrix": null,
@@ -1890,7 +1854,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 106,
+    "id": 104,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=\\cos(xyz)\\). Tính \\(f''_{zz}(x,y,z)\\).",
     "matrix": null,
@@ -1908,7 +1872,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 107,
+    "id": 105,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=x^2ye^z\\). Giá trị của \\(f'''_{xxz}(1,2,0)\\) bằng",
     "matrix": null,
@@ -1926,7 +1890,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 108,
+    "id": 106,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=\\ln(1+xyz)\\), với \\(1+xyz\\gt0\\). Tính \\(f''_{xy}(x,y,z)\\).",
     "matrix": null,
@@ -1944,7 +1908,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 109,
+    "id": 107,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=\\dfrac{x+y}{z-x}\\), với \\(z\\ne x\\). Giá trị của \\(f''_{xz}(1,1,3)\\) bằng",
     "matrix": null,
@@ -1962,7 +1926,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 110,
+    "id": 108,
     "type": "partial_derivative_3var_higher_order",
     "question": "Cho \\(f(x,y,z)=e^{x^2y+z^3}\\). Giá trị của \\(f''_{xz}(1,1,1)\\) bằng",
     "matrix": null,
@@ -1980,7 +1944,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 111,
+    "id": 109,
     "type": "partial_derivative_official",
     "question": "Cho \\(f(x,y)=x/y\\). Tính đạo hàm riêng \\(f'_y(x,y)\\).",
     "matrix": null,
@@ -1998,7 +1962,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 112,
+    "id": 110,
     "type": "mixed_partial_official",
     "question": "Cho \\(f(x,y)=x^4-2x^2y^3+y^2\\). Tính \\(f''_{xy}(x,y)\\).",
     "matrix": null,
@@ -2016,7 +1980,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 113,
+    "id": 111,
     "type": "total_differential_official",
     "question": "Tìm vi phân toàn phần cấp một của \\(f(x,y)=\\ln(x^2+y^2)\\).",
     "matrix": null,
@@ -2034,25 +1998,7 @@
     "topic": "Vi phân hàm nhiều biến"
   },
   {
-    "id": 114,
-    "type": "gradient_official",
-    "question": "Cho \\(f(x,y)=2x^2+xy+y^2-3x\\). Vector gradient của hàm số tại \\(O(0,0)\\) là",
-    "matrix": null,
-    "options": [
-      "\\((-3;0)\\)",
-      "\\((-3;1)\\)",
-      "\\((0;0)\\)",
-      "\\((4;1)\\)"
-    ],
-    "correct": "\\((-3;0)\\)",
-    "solution": "\\(f'_x=4x+y-3\\), \\(f'_y=x+2y\\). Tại \\(O(0,0)\\): \\(\\nabla f=(-3,0)\\).",
-    "quick": "Lập \\(\\nabla f=(f_x,f_y)\\) rồi thế \\((0,0)\\).",
-    "casio": "CASIO có thể kiểm tra từng đạo hàm riêng tại \\((0,0)\\) bằng đạo hàm số.",
-    "difficulty": 2,
-    "topic": "Hàm nhiều biến"
-  },
-  {
-    "id": 115,
+    "id": 112,
     "type": "stationary_point_official",
     "question": "Cho \\(f(x,y)=2x^2+xy+y^2-3x\\) đạt cực trị tại điểm dừng \\(M_0(x_0,y_0)\\). Tính \\(x_0+y_0\\).",
     "matrix": null,
@@ -2070,7 +2016,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 116,
+    "id": 113,
     "type": "extremum_value_official",
     "question": "Giá trị cực tiểu của \\(f(x,y)=2x^2+xy+y^2-3x\\) bằng",
     "matrix": null,
@@ -2088,7 +2034,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 117,
+    "id": 114,
     "type": "partial_derivative_3vars_stationary_official",
     "question": "Cho \\(f(x,y,z)=x^2+2y^2+z^2-4x+8y-6z+2026\\). Nếu \\(M(x_0,y_0,z_0)\\) là điểm dừng thì \\(x_0+y_0+z_0\\) bằng",
     "matrix": null,
@@ -2106,7 +2052,7 @@
     "topic": "Hàm nhiều biến ba ẩn"
   },
   {
-    "id": 118,
+    "id": 115,
     "type": "partial_derivative_value_official",
     "question": "Cho \\(f(x,y)=x^3y^2-2x^2y+5y-1\\). Giá trị \\(f'_x(1,2)\\) bằng",
     "matrix": null,
@@ -2124,7 +2070,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 119,
+    "id": 116,
     "type": "second_partial_official",
     "question": "Cho \\(z=e^{2x+3y}\\). Đạo hàm riêng cấp hai \\(z''_{yy}\\) bằng",
     "matrix": null,
@@ -2142,7 +2088,7 @@
     "topic": "Hàm nhiều biến"
   },
   {
-    "id": 120,
+    "id": 117,
     "type": "stationary_point_official",
     "question": "Tìm điểm dừng của hàm \\(z=x^2+y^2-2x+4y+5\\).",
     "matrix": null,
@@ -2160,7 +2106,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 121,
+    "id": 118,
     "type": "extremum_value_official",
     "question": "Giá trị cực tiểu của hàm \\(z=x^2+y^2-4x+6y+10\\) bằng",
     "matrix": null,
@@ -2178,7 +2124,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 122,
+    "id": 119,
     "type": "extremum_parameter_official",
     "question": "Cho \\(z=x^2+my^2-2xy+4x\\). Điều kiện của \\(m\\) để hàm đạt cực tiểu tự do tại điểm dừng là",
     "matrix": null,
@@ -2196,7 +2142,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 123,
+    "id": 120,
     "type": "second_total_differential_official",
     "question": "Vi phân toàn phần cấp hai của \\(z=e^{2x-y}\\) tại \\(O(0,0)\\) là",
     "matrix": null,
@@ -2214,7 +2160,7 @@
     "topic": "Vi phân hàm nhiều biến"
   },
   {
-    "id": 124,
+    "id": 121,
     "type": "chain_rule_official",
     "question": "Cho \\(z=u^2+v^3\\), trong đó \\(u=xe^y\\), \\(v=x+2y\\). Giá trị \\(\\dfrac{\\partial z}{\\partial x}\\) tại \\((x,y)=(1,0)\\) bằng",
     "matrix": null,
@@ -2232,7 +2178,7 @@
     "topic": "Hàm hợp nhiều biến"
   },
   {
-    "id": 125,
+    "id": 122,
     "type": "stationary_point_abscissa",
     "question": "Cho hàm số \\(u=f(x,y)=2xy+\\dfrac{50}{x}+\\dfrac{10}{y}\\), với \\(x\\gt0,\\ y\\gt0\\). Hoành độ của điểm dừng trên miền \\(x\\gt0,\\ y\\gt0\\) là",
     "matrix": null,
@@ -2250,7 +2196,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 126,
+    "id": 123,
     "type": "extremum_application_profit_two_markets",
     "question": "Một công ty bán một thiết bị công nghiệp ở thị trường trong nước và nước ngoài. Nếu số thiết bị bán ở thị trường trong nước là \\(x\\) và ở thị trường nước ngoài là \\(y\\), lợi nhuận được ước tính bởi \\(P(x,y)=50x+40y-\\dfrac{x^2}{5}-\\dfrac{y^2}{10}+\\dfrac{xy}{10}\\) (USD). Lợi nhuận cao nhất đạt được khi \\((x,y)\\) bằng",
     "matrix": null,
@@ -2268,7 +2214,7 @@
     "topic": "Cực trị hàm nhiều biến – Ứng dụng"
   },
   {
-    "id": 127,
+    "id": 124,
     "type": "extremum_application_cost_automation_labor",
     "question": "Một nhà sản xuất ô tô ước tính tổng chi phí hằng năm cho nhân công và thiết bị tự động hóa bởi \\(C(x,y)=2x^2+3y^2+4xy-31x-38y+137\\), trong đó \\(x\\) và \\(y\\) được tính theo triệu đô la. Giá trị \\((x,y)\\) để tổng chi phí thấp nhất là",
     "matrix": null,
@@ -2286,7 +2232,7 @@
     "topic": "Cực trị hàm nhiều biến – Ứng dụng"
   },
   {
-    "id": 128,
+    "id": 125,
     "type": "total_differential_arctan_ratio",
     "question": "Cho \\(z=\\arctan\\left(\\dfrac{y}{x}\\right)\\). Vi phân toàn phần tại điểm \\((1,1)\\) là",
     "matrix": null,
@@ -2304,7 +2250,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 129,
+    "id": 126,
     "type": "euler_log_quadratic_identity",
     "question": "Cho \\(z=\\ln(x^2+my^2)\\), với \\(m\\gt0\\). Giá trị của \\(xz_x+yz_y\\) bằng",
     "matrix": null,
@@ -2322,7 +2268,7 @@
     "topic": "Đạo hàm riêng"
   },
   {
-    "id": 130,
+    "id": 127,
     "type": "total_differential_rational_two_vars",
     "question": "Tìm vi phân toàn phần của \\(z=\\dfrac{x+y}{x-y}\\), với \\(x\\ne y\\).",
     "matrix": null,
@@ -2340,7 +2286,7 @@
     "topic": "Vi phân toàn phần"
   },
   {
-    "id": 131,
+    "id": 128,
     "type": "schwarz_theorem_concept",
     "question": "Cho \\(z=f(x,y)\\) có các đạo hàm riêng cấp hai liên tục. Theo định lý Schwarz, khẳng định nào đúng?",
     "matrix": null,
@@ -2358,7 +2304,7 @@
     "topic": "Đạo hàm riêng cấp hai"
   },
   {
-    "id": 132,
+    "id": 129,
     "type": "second_total_differential_exp_xy",
     "question": "Cho \\(z=e^{x+y}\\). Vi phân toàn phần cấp hai tại \\((0,0)\\) là",
     "matrix": null,
@@ -2376,7 +2322,7 @@
     "topic": "Vi phân cấp hai"
   },
   {
-    "id": 133,
+    "id": 130,
     "type": "laplacian_log_radial",
     "question": "Cho \\(z=\\ln(x^2+y^2)\\), với \\((x,y)\\ne(0,0)\\). Giá trị \\(z_{xx}+z_{yy}\\) bằng",
     "matrix": null,
@@ -2394,7 +2340,7 @@
     "topic": "Đạo hàm riêng cấp hai"
   },
   {
-    "id": 134,
+    "id": 131,
     "type": "stationary_points_count_quartic",
     "question": "Hàm số \\(z=x^4+y^4-2x^2-2y^2\\) có bao nhiêu điểm dừng?",
     "matrix": null,
@@ -2412,7 +2358,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 135,
+    "id": 132,
     "type": "hessian_maximum_criterion_alt_delta",
     "question": "Tại điểm dừng \\(M_0\\), đặt \\(A=z_{xx}(M_0)\\), \\(B=z_{xy}(M_0)\\), \\(C=z_{yy}(M_0)\\) và \\(\\Delta=B^2-AC\\). Điều kiện đủ để hàm đạt cực đại tại \\(M_0\\) là",
     "matrix": null,
@@ -2430,7 +2376,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 136,
+    "id": 133,
     "type": "degenerate_hessian_true_min",
     "question": "Hàm số \\(z=x^4+y^4\\) tại \\((0,0)\\) có tính chất nào sau đây?",
     "matrix": null,
@@ -2448,7 +2394,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 137,
+    "id": 134,
     "type": "quadratic_no_extremum_parameter",
     "question": "Cho \\(z=x^2+y^2-kxy\\). Điều kiện để hàm không có cực trị tại điểm dừng \\((0,0)\\) là",
     "matrix": null,
@@ -2466,7 +2412,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 138,
+    "id": 135,
     "type": "cubic_extremum_parameter_min_point",
     "question": "Cho \\(z=x^3+y^3-3axy\\), với \\(a\\gt0\\). Hàm số đạt cực tiểu tại điểm nào?",
     "matrix": null,
@@ -2484,7 +2430,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 139,
+    "id": 136,
     "type": "cubic_origin_saddle",
     "question": "Với \\(z=x^3+y^3-3axy\\), \\(a\\gt0\\), điểm dừng \\((0,0)\\) là",
     "matrix": null,
@@ -2502,7 +2448,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 140,
+    "id": 137,
     "type": "infinite_stationary_points_parameter",
     "question": "Cho \\(z=x^2+y^2+2xy+mx\\). Tìm \\(m\\) để hàm số có vô số điểm dừng.",
     "matrix": null,
@@ -2520,7 +2466,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 141,
+    "id": 138,
     "type": "exp_quadratic_min_value",
     "question": "Giá trị cực tiểu của \\(z=e^{x^2+y^2-2x}\\) là",
     "matrix": null,
@@ -2538,7 +2484,7 @@
     "topic": "Cực trị hàm nhiều biến"
   },
   {
-    "id": 142,
+    "id": 139,
     "type": "implicit_partial_xyz_exp",
     "question": "Hàm ẩn \\(z=z(x,y)\\) được xác định bởi \\(xyz+e^z=m\\). Đạo hàm riêng \\(z_y\\) bằng",
     "matrix": null,
@@ -2556,7 +2502,7 @@
     "topic": "Hàm ẩn nhiều biến"
   },
   {
-    "id": 143,
+    "id": 140,
     "type": "implicit_function_theorem_failure",
     "question": "Phương trình \\(x+y+z-e^z=0\\) đi qua điểm \\((1,0,0)\\). Đạo hàm riêng \\(z_x\\) tại điểm này có thể xác định bằng công thức hàm ẩn thông thường hay không?",
     "matrix": null,
@@ -2574,7 +2520,7 @@
     "topic": "Hàm ẩn nhiều biến"
   },
   {
-    "id": 144,
+    "id": 141,
     "type": "chain_rule_uv_xy",
     "question": "Cho \\(z=f(u,v)\\), \\(u=x^2+y^2\\), \\(v=xy\\). Công thức đúng của \\(z_x\\) là",
     "matrix": null,
@@ -2592,7 +2538,7 @@
     "topic": "Hàm hợp nhiều biến"
   },
   {
-    "id": 145,
+    "id": 142,
     "type": "chain_rule_mixed_linear_uv",
     "question": "Cho \\(z=f(u,v)\\), \\(u=ax\\), \\(v=by\\), với \\(a,b\\ne0\\). Đạo hàm hỗn hợp \\(z_{xy}\\) bằng",
     "matrix": null,
@@ -2610,7 +2556,7 @@
     "topic": "Hàm hợp nhiều biến"
   },
   {
-    "id": 146,
+    "id": 143,
     "type": "chain_rule_power_uv_point",
     "question": "Cho \\(z=u^v\\), \\(u=x+y\\), \\(v=x-y\\). Giá trị \\(z_x\\) tại \\((x,y)=(1,0)\\) bằng",
     "matrix": null,
@@ -2628,7 +2574,7 @@
     "topic": "Hàm hợp nhiều biến"
   },
   {
-    "id": 147,
+    "id": 144,
     "type": "homogeneous_ratio_chain_identity",
     "question": "Cho \\(z=f\\left(\\dfrac{y}{x}\\right)\\), với \\(x\\ne0\\). Khẳng định nào đúng?",
     "matrix": null,
@@ -2646,7 +2592,7 @@
     "topic": "Hàm hợp nhiều biến"
   },
   {
-    "id": 148,
+    "id": 145,
     "type": "three_variable_shifted_square_min",
     "question": "Tìm cực trị của \\(w=(x-1)^2+(y-2)^2+(z+3)^2+5\\).",
     "matrix": null,
@@ -2664,7 +2610,7 @@
     "topic": "Cực trị hàm nhiều biến ba ẩn"
   },
   {
-    "id": 149,
+    "id": 146,
     "type": "three_variable_infinite_stationary_line",
     "question": "Cho \\(w=x^2+y^2+z^2-2xy-4z\\). Tập các điểm dừng là",
     "matrix": null,
@@ -2682,7 +2628,7 @@
     "topic": "Cực trị hàm nhiều biến ba ẩn"
   },
   {
-    "id": 150,
+    "id": 147,
     "type": "three_variable_stationary_parameter",
     "question": "Cho \\(w=x^2+y^2+z^2+k(x+y+z)\\). Tìm \\(k\\) để điểm dừng là \\((-1,-1,-1)\\).",
     "matrix": null,
@@ -2694,13 +2640,13 @@
     ],
     "correct": "\\(k=2\\)",
     "solution": "\\(w_x=2x+k\\), tương tự cho \\(y,z\\). Tại \\((-1,-1,-1)\\), điều kiện điểm dừng là \\(-2+k=0\\), nên \\(k=2\\).",
-    "quick": "Mỗi phương trình gradient đều là \\(2(-1)+k=0\\).",
+    "quick": "Thay \\(x=y=z=-1\\) vào \\(w_x=w_y=w_z=0\\). Cả ba phương trình đều cho \\(-2+k=0\\).",
     "casio": "Không cần CASIO.",
     "difficulty": 2,
     "topic": "Cực trị hàm nhiều biến ba ẩn"
   },
   {
-    "id": 151,
+    "id": 148,
     "type": "application_marginal_cost_two_products",
     "question": "Cho hàm tổng chi phí \\(C(x,y)=2x^2+xy+y^2+100\\). Chi phí biên đối với sản phẩm \\(x\\) tại \\((x,y)=(10,5)\\) bằng",
     "matrix": null,
@@ -2718,7 +2664,7 @@
     "topic": "Đạo hàm riêng – Ứng dụng"
   },
   {
-    "id": 152,
+    "id": 149,
     "type": "application_profit_max_two_products",
     "question": "Cho lợi nhuận \\(\\pi(x,y)=-x^2-2y^2+2xy+10x+4y-15\\). Sản lượng \\((x,y)\\) để lợi nhuận tối đa là",
     "matrix": null,
@@ -2736,7 +2682,7 @@
     "topic": "Cực trị hàm nhiều biến – Ứng dụng"
   },
   {
-    "id": 153,
+    "id": 150,
     "type": "application_cost_min_lk_constraint",
     "question": "Một doanh nghiệp có hàm sản xuất \\(Q=LK\\), giá lao động \\(w=2\\), giá vốn \\(r=8\\). Chi phí tối thiểu để sản xuất \\(Q=100\\) là",
     "matrix": null,
@@ -2754,7 +2700,7 @@
     "topic": "Cực trị có điều kiện – Ứng dụng"
   },
   {
-    "id": 154,
+    "id": 151,
     "type": "application_open_box_min_surface",
     "question": "Một hộp chữ nhật không nắp có thể tích \\(4\\,\\text{m}^3\\). Kích thước \\((x,y,z)\\) để diện tích vật liệu nhỏ nhất là",
     "matrix": null,
@@ -2772,7 +2718,7 @@
     "topic": "Cực trị có điều kiện – Ứng dụng"
   },
   {
-    "id": 155,
+    "id": 152,
     "type": "application_cobb_douglas_utility_budget",
     "question": "Cho hàm ích lợi \\(U(x,y)=x^{0.5}y^{0.5}\\), thu nhập \\(I=100\\), giá \\(P_x=2\\), \\(P_y=5\\). Kết hợp tiêu dùng tối ưu là",
     "matrix": null,
@@ -2790,7 +2736,7 @@
     "topic": "Cực trị có điều kiện – Ứng dụng"
   },
   {
-    "id": 156,
+    "id": 153,
     "type": "application_mpl_diminishing",
     "question": "Cho hàm sản xuất \\(Q=50L^{3/4}K^{1/4}\\). Nếu vốn \\(K\\) cố định, năng suất biên của lao động \\(MPL=\\partial Q/\\partial L\\) sẽ",
     "matrix": null,
@@ -2808,7 +2754,7 @@
     "topic": "Đạo hàm riêng – Ứng dụng"
   },
   {
-    "id": 157,
+    "id": 154,
     "type": "application_price_discrimination_two_markets",
     "question": "Doanh nghiệp bán trên hai thị trường với \\(q_1=24-p_1\\), \\(q_2=24-2p_2\\), chi phí \\(C=6(q_1+q_2)\\). Cặp giá tối đa hóa lợi nhuận là",
     "matrix": null,
@@ -2826,7 +2772,7 @@
     "topic": "Cực trị hàm nhiều biến – Ứng dụng"
   },
   {
-    "id": 158,
+    "id": 155,
     "type": "application_cost_elasticity_partial",
     "question": "Cho \\(C(x,y)=ax^2+by^2\\), với \\(a,b\\gt0\\). Nếu tăng \\(x\\) khoảng 1% và giữ nguyên \\(y\\), phần trăm thay đổi xấp xỉ của chi phí là",
     "matrix": null,
@@ -2844,7 +2790,7 @@
     "topic": "Đạo hàm riêng – Ứng dụng"
   },
   {
-    "id": 159,
+    "id": 156,
     "type": "application_marginal_cost_y",
     "question": "Cho \\(C(x,y)=x^2+y^2+xy+10\\). Tại \\((x,y)=(3,4)\\), chi phí biên đối với sản phẩm \\(y\\) bằng",
     "matrix": null,
@@ -2860,5 +2806,689 @@
     "casio": "Thế \\(x=3,y=4\\) vào \\(2y+x\\).",
     "difficulty": 2,
     "topic": "Đạo hàm riêng – Ứng dụng"
+  },
+  {
+    "id": 157,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=2 x^{2} + 3 x y + y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=4\\,(dx)^2+3\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+6\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=4\\,(dx)^2+6\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=4\\,(dx)^2-6\\,dx\\,dy+2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=4\\,(dx)^2+6\\,dx\\,dy+2\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=4 x + 3 y,\\ z_y=3 x + 2 y\\). Suy ra \\(z_{xx}=4,\\ z_{xy}=3,\\ z_{yy}=2\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=4\\,(dx)^2+6\\,dx\\,dy+2\\,(dy)^2\\).",
+    "quick": "Hạng \\(3xy\\) cho \\(z_{xy}=3\\), nên hệ số của \\(dx\\,dy\\) là 6.",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=2,\\ dy=1\\). Nhập \\(4\\cdot 4+2\\cdot 3\\cdot 2+2\\cdot 1\\), được \\(30\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 158,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=x^{2} - 4 x y + 3 y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=2\\,(dx)^2-8\\,dx\\,dy+6\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2-4\\,dx\\,dy+6\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+8\\,dx\\,dy+6\\,(dy)^2\\)",
+      "\\(d^2z=(dx)^2-8\\,dx\\,dy+3\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=2\\,(dx)^2-8\\,dx\\,dy+6\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=2 x - 4 y,\\ z_y=- 4 x + 6 y\\). Suy ra \\(z_{xx}=2,\\ z_{xy}=-4,\\ z_{yy}=6\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2\\,(dx)^2-8\\,dx\\,dy+6\\,(dy)^2\\).",
+    "quick": "Giữ dấu âm của \\(-4xy\\) khi nhân đôi hệ số hỗn hợp.",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(2\\cdot 1+2\\cdot (-4)\\cdot 1+6\\cdot 1\\), được \\(0\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 159,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=3 x^{2} + 5 x - 2 y^{2} - 7 y\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=6\\,(dx)^2+4\\,(dy)^2\\)",
+      "\\(d^2z=3\\,(dx)^2-2\\,(dy)^2\\)",
+      "\\(d^2z=6\\,(dx)^2+2\\,dx\\,dy-4\\,(dy)^2\\)",
+      "\\(d^2z=6\\,(dx)^2-4\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=6\\,(dx)^2-4\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=6 x + 5,\\ z_y=- 4 y - 7\\). Suy ra \\(z_{xx}=6,\\ z_{xy}=0,\\ z_{yy}=-4\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=6\\,(dx)^2-4\\,(dy)^2\\).",
+    "quick": "Các số hạng bậc nhất mất đi sau hai lần lấy đạo hàm. Hàm tách thành tổng hai hàm một biến nên \\(z_{xy}=0\\).",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(6\\cdot 1+2\\cdot 0\\cdot 1+(-4)\\cdot 1\\), được \\(2\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 160,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=5 x y - 2 x + 3 y\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=5\\,dx\\,dy\\)",
+      "\\(d^2z=10\\,dx\\,dy\\)",
+      "\\(d^2z=5\\,(dx)^2+5\\,(dy)^2\\)",
+      "\\(d^2z=-10\\,dx\\,dy\\)"
+    ],
+    "correct": "\\(d^2z=10\\,dx\\,dy\\)",
+    "solution": "Ta có \\(z_x=5 y - 2,\\ z_y=5 x + 3\\). Suy ra \\(z_{xx}=0,\\ z_{xy}=5,\\ z_{yy}=0\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=10\\,dx\\,dy\\).",
+    "quick": "Chỉ \\(5xy\\) đóng góp vào vi phân cấp hai. Cả hai đạo hàm thuần đều bằng 0.",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(0\\cdot 1+2\\cdot 5\\cdot 2+0\\cdot 4\\), được \\(20\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 161,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=\\left(x + y\\right)^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=2\\,(dx)^2+2\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+4\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=(dx)^2+2\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2-4\\,dx\\,dy+2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=2\\,(dx)^2+4\\,dx\\,dy+2\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=2 x + 2 y,\\ z_y=2 x + 2 y\\). Suy ra \\(z_{xx}=2,\\ z_{xy}=2,\\ z_{yy}=2\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2\\,(dx)^2+4\\,dx\\,dy+2\\,(dy)^2\\).",
+    "quick": "Có thể viết ngay \\(d^2z=2(dx+dy)^2\\), rồi khai triển.",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(2\\cdot 1+2\\cdot 2\\cdot 1+2\\cdot 1\\), được \\(8\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 162,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=\\left(2 x - y\\right)^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=4\\,(dx)^2-4\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=8\\,(dx)^2-4\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=8\\,(dx)^2+8\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=8\\,(dx)^2-8\\,dx\\,dy+2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=8\\,(dx)^2-8\\,dx\\,dy+2\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=8 x - 4 y,\\ z_y=- 4 x + 2 y\\). Suy ra \\(z_{xx}=8,\\ z_{xy}=-4,\\ z_{yy}=2\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=8\\,(dx)^2-8\\,dx\\,dy+2\\,(dy)^2\\).",
+    "quick": "Dùng \\(d^2z=2(2dx-dy)^2\\).",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(8\\cdot 1+2\\cdot (-4)\\cdot 1+2\\cdot 1\\), được \\(2\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 163,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=x^{2} y\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=2 y\\,(dx)^2+4 x\\,dx\\,dy\\)",
+      "\\(d^2z=2 y\\,(dx)^2+2 x\\,dx\\,dy\\)",
+      "\\(d^2z=2 y\\,(dx)^2+4 x\\,dx\\,dy+2 x\\,(dy)^2\\)",
+      "\\(d^2z=4 y\\,dx\\,dy+2 x\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=2 y\\,(dx)^2+4 x\\,dx\\,dy\\)",
+    "solution": "Ta có \\(z_x=2 x y,\\ z_y=x^{2}\\). Suy ra \\(z_{xx}=2 y,\\ z_{xy}=2 x,\\ z_{yy}=0\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2 y\\,(dx)^2+4 x\\,dx\\,dy\\).",
+    "quick": "Lấy đạo hàm của \\(2xy\\) theo \\(y\\) được \\(2x\\), nên hệ số hỗn hợp là \\(4x\\).",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(4\\cdot 1+2\\cdot 2\\cdot 2+0\\cdot 4\\), được \\(12\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 164,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=x^{2} + x y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=2\\,(dx)^2+2 y\\,dx\\,dy+2 x\\,(dy)^2\\)",
+      "\\(d^2z=4 y\\,dx\\,dy+2 x\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+4 y\\,dx\\,dy+2 x\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+4 x\\,dx\\,dy+2 y\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=2\\,(dx)^2+4 y\\,dx\\,dy+2 x\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=2 x + y^{2},\\ z_y=2 x y\\). Suy ra \\(z_{xx}=2,\\ z_{xy}=2 y,\\ z_{yy}=2 x\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2\\,(dx)^2+4 y\\,dx\\,dy+2 x\\,(dy)^2\\).",
+    "quick": "Hạng \\(x^2\\) góp \\(2(dx)^2\\). Hạng \\(xy^2\\) góp \\(4y\\,dx\\,dy+2x(dy)^2\\).",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=-1\\). Nhập \\(2\\cdot 1+2\\cdot 4\\cdot -1+2\\cdot 1\\), được \\(-4\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 165,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=x^{3} + 2 x y - y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=6 x\\,(dx)^2+2\\,dx\\,dy-2\\,(dy)^2\\)",
+      "\\(d^2z=3 x\\,(dx)^2+4\\,dx\\,dy-2\\,(dy)^2\\)",
+      "\\(d^2z=6 x\\,(dx)^2+4\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=6 x\\,(dx)^2+4\\,dx\\,dy-2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=6 x\\,(dx)^2+4\\,dx\\,dy-2\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=3 x^{2} + 2 y,\\ z_y=2 x - 2 y\\). Suy ra \\(z_{xx}=6 x,\\ z_{xy}=2,\\ z_{yy}=-2\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=6 x\\,(dx)^2+4\\,dx\\,dy-2\\,(dy)^2\\).",
+    "quick": "Tách ba hạng tử. Mỗi hạng chỉ đóng góp vào một trong ba hệ số.",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(6\\cdot 1+2\\cdot 2\\cdot 1+(-2)\\cdot 1\\), được \\(8\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 166,
+    "type": "second_total_differential",
+    "question": "Cho \\(z=x^{2} y + x y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=2 y\\,(dx)^2+(4 x + 4 y)\\,dx\\,dy+2 x\\,(dy)^2\\)",
+      "\\(d^2z=2 y\\,(dx)^2+(2 x + 2 y)\\,dx\\,dy+2 x\\,(dy)^2\\)",
+      "\\(d^2z=2 x\\,(dx)^2+(4 x + 4 y)\\,dx\\,dy+2 y\\,(dy)^2\\)",
+      "\\(d^2z=2 y\\,(dx)^2+(4 x - 4 y)\\,dx\\,dy+2 x\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=2 y\\,(dx)^2+(4 x + 4 y)\\,dx\\,dy+2 x\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=2 x y + y^{2},\\ z_y=x^{2} + 2 x y\\). Suy ra \\(z_{xx}=2 y,\\ z_{xy}=2 \\left(x + y\\right),\\ z_{yy}=2 x\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2 y\\,(dx)^2+(4 x + 4 y)\\,dx\\,dy+2 x\\,(dy)^2\\).",
+    "quick": "Cộng hai đóng góp vào \\(z_{xy}\\) được \\(2x+2y\\), rồi nhân 2.",
+    "casio": "Tại \\((x,y)=(1,2)\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(4\\cdot 1+2\\cdot 6\\cdot 2+2\\cdot 4\\), được \\(36\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 167,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=x^{2} y + 2 y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(1,2)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=4\\,(dx)^2+2\\,dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+4\\,dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=4\\,(dx)^2+4\\,dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=4\\,(dx)^2+4\\,dx\\,dy+2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=4\\,(dx)^2+4\\,dx\\,dy+4\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=2 x y,\\ z_y=x^{2} + 4 y\\). Suy ra \\(z_{xx}=2 y,\\ z_{xy}=2 x,\\ z_{yy}=4\\). Tại \\(M(1,2)\\), ta được \\(z_{xx}=4,\\ z_{xy}=2,\\ z_{yy}=4\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=4\\,(dx)^2+4\\,dx\\,dy+4\\,(dy)^2\\).",
+    "quick": "Vì \\(z_{xx}=2y\\) và \\(z_{xy}=2x\\), cần thay đúng thứ tự hai tọa độ.",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(4\\cdot 1+2\\cdot 2\\cdot 2+4\\cdot 4\\), được \\(28\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 168,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=x y^{2} - 3 x y\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(2,1)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=-dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=-2\\,dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=2\\,dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=-2\\,dx\\,dy+2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=-2\\,dx\\,dy+4\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=y^{2} - 3 y,\\ z_y=2 x y - 3 x\\). Suy ra \\(z_{xx}=0,\\ z_{xy}=2 y - 3,\\ z_{yy}=2 x\\). Tại \\(M(2,1)\\), ta được \\(z_{xx}=0,\\ z_{xy}=-1,\\ z_{yy}=4\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=-2\\,dx\\,dy+4\\,(dy)^2\\).",
+    "quick": "Tại điểm đã cho, \\(2y-3=-1\\), do đó hệ số của \\(dx\\,dy\\) bằng \\(-2\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(0\\cdot 1+2\\cdot (-1)\\cdot 1+4\\cdot 1\\), được \\(2\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 169,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=x^{3} - x y + y^{3}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(1,-1)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=6\\,(dx)^2-2\\,dx\\,dy-6\\,(dy)^2\\)",
+      "\\(d^2z=6\\,(dx)^2-dx\\,dy-6\\,(dy)^2\\)",
+      "\\(d^2z=6\\,(dx)^2-2\\,dx\\,dy+6\\,(dy)^2\\)",
+      "\\(d^2z=6\\,(dx)^2+2\\,dx\\,dy-6\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=6\\,(dx)^2-2\\,dx\\,dy-6\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=3 x^{2} - y,\\ z_y=- x + 3 y^{2}\\). Suy ra \\(z_{xx}=6 x,\\ z_{xy}=-1,\\ z_{yy}=6 y\\). Tại \\(M(1,-1)\\), ta được \\(z_{xx}=6,\\ z_{xy}=-1,\\ z_{yy}=-6\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=6\\,(dx)^2-2\\,dx\\,dy-6\\,(dy)^2\\).",
+    "quick": "Tung độ bằng \\(-1\\) nên \\(6y=-6\\). Hạng \\(-xy\\) cho hệ số hỗn hợp \\(-2\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(6\\cdot 1+2\\cdot (-1)\\cdot 1+(-6)\\cdot 1\\), được \\(-2\\).",
+    "difficulty": 1,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 170,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=x^{2} y^{2}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(1,2)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=8\\,(dx)^2+8\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=4\\,(dx)^2+16\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=2\\,(dx)^2+16\\,dx\\,dy+8\\,(dy)^2\\)",
+      "\\(d^2z=8\\,(dx)^2+16\\,dx\\,dy+2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=8\\,(dx)^2+16\\,dx\\,dy+2\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=2 x y^{2},\\ z_y=2 x^{2} y\\). Suy ra \\(z_{xx}=2 y^{2},\\ z_{xy}=4 x y,\\ z_{yy}=2 x^{2}\\). Tại \\(M(1,2)\\), ta được \\(z_{xx}=8,\\ z_{xy}=8,\\ z_{yy}=2\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=8\\,(dx)^2+16\\,dx\\,dy+2\\,(dy)^2\\).",
+    "quick": "Với \\(z=x^2y^2\\), hệ số của \\(dx\\,dy\\) là \\(8xy\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(8\\cdot 1+2\\cdot 8\\cdot 2+2\\cdot 4\\), được \\(48\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 171,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=e^{x - y}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(0,0)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=(dx)^2+2\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=(dx)^2-2\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=(dx)^2-dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=-(dx)^2+2\\,dx\\,dy-(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=(dx)^2-2\\,dx\\,dy+(dy)^2\\)",
+    "solution": "Ta có \\(z_x=e^{x - y},\\ z_y=- e^{x - y}\\). Suy ra \\(z_{xx}=e^{x - y},\\ z_{xy}=- e^{x - y},\\ z_{yy}=e^{x - y}\\). Tại \\(M(0,0)\\), ta được \\(z_{xx}=1,\\ z_{xy}=-1,\\ z_{yy}=1\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=(dx)^2-2\\,dx\\,dy+(dy)^2\\).",
+    "quick": "Tại gốc, \\(e^{x-y}=1\\), nên \\(d^2z=(dx-dy)^2\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(1\\cdot 1+2\\cdot (-1)\\cdot 2+1\\cdot 4\\), được \\(1\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 172,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=x e^{y}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(1,0)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=(dx)^2+2\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=2\\,dx\\,dy+(dy)^2\\)",
+      "\\(d^2z=2\\,dx\\,dy\\)"
+    ],
+    "correct": "\\(d^2z=2\\,dx\\,dy+(dy)^2\\)",
+    "solution": "Ta có \\(z_x=e^{y},\\ z_y=x e^{y}\\). Suy ra \\(z_{xx}=0,\\ z_{xy}=e^{y},\\ z_{yy}=x e^{y}\\). Tại \\(M(1,0)\\), ta được \\(z_{xx}=0,\\ z_{xy}=1,\\ z_{yy}=1\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2\\,dx\\,dy+(dy)^2\\).",
+    "quick": "Vì \\(x\\) chỉ có bậc nhất nên \\(z_{xx}=0\\). Dùng \\(e^0=1\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\(0\\cdot 1+2\\cdot 1\\cdot 2+1\\cdot 4\\), được \\(8\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 173,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=\\cos{\\left(x + 2 y \\right)}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(0,0)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=-(dx)^2-2\\,dx\\,dy-4\\,(dy)^2\\)",
+      "\\(d^2z=(dx)^2+4\\,dx\\,dy+4\\,(dy)^2\\)",
+      "\\(d^2z=-(dx)^2-4\\,dx\\,dy-2\\,(dy)^2\\)",
+      "\\(d^2z=-(dx)^2-4\\,dx\\,dy-4\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=-(dx)^2-4\\,dx\\,dy-4\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=- \\sin{\\left(x + 2 y \\right)},\\ z_y=- 2 \\sin{\\left(x + 2 y \\right)}\\). Suy ra \\(z_{xx}=- \\cos{\\left(x + 2 y \\right)},\\ z_{xy}=- 2 \\cos{\\left(x + 2 y \\right)},\\ z_{yy}=- 4 \\cos{\\left(x + 2 y \\right)}\\). Tại \\(M(0,0)\\), ta được \\(z_{xx}=-1,\\ z_{xy}=-2,\\ z_{yy}=-4\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=-(dx)^2-4\\,dx\\,dy-4\\,(dy)^2\\).",
+    "quick": "Tại gốc, \\(-\\cos(0)=-1\\). Khai triển \\(-(dx+2dy)^2\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=2\\). Nhập \\((-1)\\cdot 1+2\\cdot (-2)\\cdot 2+(-4)\\cdot 4\\), được \\(-25\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 174,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=x \\sin{\\left(y \\right)}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(2,0)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=2\\,dx\\,dy\\)",
+      "\\(d^2z=dx\\,dy\\)",
+      "\\(d^2z=2\\,dx\\,dy-2\\,(dy)^2\\)",
+      "\\(d^2z=-2\\,dx\\,dy\\)"
+    ],
+    "correct": "\\(d^2z=2\\,dx\\,dy\\)",
+    "solution": "Ta có \\(z_x=\\sin{\\left(y \\right)},\\ z_y=x \\cos{\\left(y \\right)}\\). Suy ra \\(z_{xx}=0,\\ z_{xy}=\\cos{\\left(y \\right)},\\ z_{yy}=- x \\sin{\\left(y \\right)}\\). Tại \\(M(2,0)\\), ta được \\(z_{xx}=0,\\ z_{xy}=1,\\ z_{yy}=0\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=2\\,dx\\,dy\\).",
+    "quick": "Dùng \\(\\sin0=0,\\ \\cos0=1\\). Chỉ số hạng chứa \\(dx\\,dy\\) còn lại.",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(0\\cdot 1+2\\cdot 1\\cdot 1+0\\cdot 1\\), được \\(2\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 175,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=\\ln{\\left(x + y \\right)}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(1,1)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=-\\dfrac{1}{4}\\,(dx)^2-\\dfrac{1}{4}\\,dx\\,dy-\\dfrac{1}{4}\\,(dy)^2\\)",
+      "\\(d^2z=\\dfrac{1}{4}\\,(dx)^2+\\dfrac{1}{2}\\,dx\\,dy+\\dfrac{1}{4}\\,(dy)^2\\)",
+      "\\(d^2z=-\\dfrac{1}{4}\\,(dx)^2-\\dfrac{1}{2}\\,dx\\,dy-\\dfrac{1}{4}\\,(dy)^2\\)",
+      "\\(d^2z=-\\dfrac{1}{2}\\,(dx)^2-dx\\,dy-\\dfrac{1}{2}\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=-\\dfrac{1}{4}\\,(dx)^2-\\dfrac{1}{2}\\,dx\\,dy-\\dfrac{1}{4}\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=\\dfrac{1}{x + y},\\ z_y=\\dfrac{1}{x + y}\\). Suy ra \\(z_{xx}=- \\dfrac{1}{\\left(x + y\\right)^{2}},\\ z_{xy}=- \\dfrac{1}{\\left(x + y\\right)^{2}},\\ z_{yy}=- \\dfrac{1}{\\left(x + y\\right)^{2}}\\). Tại \\(M(1,1)\\), ta được \\(z_{xx}=- \\dfrac{1}{4},\\ z_{xy}=- \\dfrac{1}{4},\\ z_{yy}=- \\dfrac{1}{4}\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=-\\dfrac{1}{4}\\,(dx)^2-\\dfrac{1}{2}\\,dx\\,dy-\\dfrac{1}{4}\\,(dy)^2\\).",
+    "quick": "Tại \\(M\\), \\(x+y=2>0\\). Dùng \\(d^2z=-(dx+dy)^2/(x+y)^2\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\((- \\dfrac{1}{4})\\cdot 1+2\\cdot (- \\dfrac{1}{4})\\cdot 1+(- \\dfrac{1}{4})\\cdot 1\\), được \\(-1\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 176,
+    "type": "second_total_differential_at_point",
+    "question": "Cho \\(z=\\dfrac{x}{y}\\). Tìm vi phân toàn phần cấp hai \\(d^2z\\) tại \\(M(1,1)\\).",
+    "matrix": null,
+    "options": [
+      "\\(d^2z=-dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=-2\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=2\\,dx\\,dy+2\\,(dy)^2\\)",
+      "\\(d^2z=-2\\,dx\\,dy-2\\,(dy)^2\\)"
+    ],
+    "correct": "\\(d^2z=-2\\,dx\\,dy+2\\,(dy)^2\\)",
+    "solution": "Ta có \\(z_x=\\dfrac{1}{y},\\ z_y=- \\dfrac{x}{y^{2}}\\). Suy ra \\(z_{xx}=0,\\ z_{xy}=- \\dfrac{1}{y^{2}},\\ z_{yy}=\\dfrac{2 x}{y^{3}}\\). Tại \\(M(1,1)\\), ta được \\(z_{xx}=0,\\ z_{xy}=-1,\\ z_{yy}=2\\). Thay vào công thức \\(d^2z=z_{xx}(dx)^2+2z_{xy}\\,dx\\,dy+z_{yy}(dy)^2\\), ta được \\(d^2z=-2\\,dx\\,dy+2\\,(dy)^2\\).",
+    "quick": "Viết \\(z=xy^{-1}\\) và dùng \\((y^{-1})^{\\prime}=-y^{-2}\\) với \\(y\\ne0\\).",
+    "casio": "Tại \\(M\\), chọn \\(dx=1,\\ dy=1\\). Nhập \\(0\\cdot 1+2\\cdot (-1)\\cdot 1+2\\cdot 1\\), được \\(0\\).",
+    "difficulty": 2,
+    "topic": "Vi phân cấp hai"
+  },
+  {
+    "id": 177,
+    "type": "total_differential",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-x^3-y^3+9xy+5\\). Khẳng định nào sau đây đúng về vi phân toàn phần cấp một của hàm số?",
+    "matrix": null,
+    "options": [
+      "\\(df(x;y)=-(3x^2-9y)\\,dx+(3y^2-9x)\\,dy\\)",
+      "\\(df(x;y)=-(3x^2-9y)\\,dx-(3y^2-9x)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-9y)\\,dx+(3y^2-9x)\\,dy\\)",
+      "\\(df(x;y)=-(3x^2-9)\\,dx-(3y^2-9x)\\,dy\\)"
+    ],
+    "correct": "\\(df(x;y)=-(3x^2-9y)\\,dx-(3y^2-9x)\\,dy\\)",
+    "solution": "Giữ \\(y\\) cố định khi lấy đạo hàm theo \\(x\\), ta được \\(f_x=-3x^2+9y\\). Tương tự, \\(f_y=9x-3y^2\\).\nThay vào \\(df=f_x\\,dx+f_y\\,dy\\), suy ra \\(df(x;y)=-(3x^2-9y)\\,dx-(3y^2-9x)\\,dy\\).",
+    "quick": "Hạng tử \\(9xy\\) cho \\(9y\\,dx+9x\\,dy\\). Khi đặt dấu trừ ra ngoài ngoặc, cần đổi dấu cả hai số hạng.",
+    "casio": "Thay \\((x;y)=(1;2)\\) vào từng phương án. Chỉ đáp án đúng có cặp hệ số của \\(dx,dy\\) lần lượt là \\((15;-3)\\).",
+    "difficulty": 2,
+    "topic": "Vi phân toàn phần"
+  },
+  {
+    "id": 178,
+    "type": "critical_point",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-x^3-y^3+9xy+5\\). Hàm số đã cho có các điểm dừng nào?",
+    "matrix": null,
+    "options": [
+      "\\(M_1(0;3),\\quad M_2(0;-3)\\)",
+      "\\(M_1(0;0),\\quad M_2(3;3)\\)",
+      "\\(M_1(3;0),\\quad M_2(-3;0)\\)",
+      "\\(M_1(0;0),\\quad M_2(-3;-3)\\)"
+    ],
+    "correct": "\\(M_1(0;0),\\quad M_2(3;3)\\)",
+    "solution": "Điểm dừng thỏa mãn \\(f_x=-3x^2+9y=0\\) và \\(f_y=9x-3y^2=0\\).\nTừ phương trình đầu suy ra \\(y=\\frac{x^2}{3}\\). Thế vào phương trình thứ hai rồi rút gọn được \\(x(x^3-27)=0\\).\nVới \\(x=0\\) ta có \\(y=0\\). Với \\(x=3\\) ta có \\(y=3\\). Vậy hai điểm dừng là \\((0;0)\\) và \\((3;3)\\).",
+    "quick": "Giữ lại nghiệm \\(x=0\\) khi đưa phương trình về dạng tích. Không chia hai vế cho \\(x\\).",
+    "casio": "Xét riêng \\(x=0\\). Dùng chức năng giải phương trình bậc ba với các hệ số \\(1,0,0,-27\\) để tìm nghiệm thực \\(x=3\\), rồi thế vào \\(y=\\frac{x^2}{3}\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 179,
+    "type": "extremum_2var",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-x^3-y^3+9xy+5\\). Khẳng định nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "Hàm số đạt cực đại tại \\((3;3)\\).",
+      "Hàm số đạt cực tiểu tại \\((0;0)\\).",
+      "Hàm số đạt cực tiểu tại \\((3;3)\\).",
+      "Hàm số đạt cực đại tại \\((3;0)\\)."
+    ],
+    "correct": "Hàm số đạt cực đại tại \\((3;3)\\).",
+    "solution": "Giải hệ \\(f_x=-3x^2+9y=0\\), \\(f_y=9x-3y^2=0\\) bằng cách thế \\(y=\\frac{x^2}{3}\\) vào phương trình thứ hai. Ta được \\(x(x^3-27)=0\\), suy ra hai điểm dừng \\((0;0)\\) và \\((3;3)\\).\nTa có \\(f_{xx}=-6x\\), \\(f_{yy}=-6y\\), \\(f_{xy}=9\\). Đặt \\(D=f_{xx}f_{yy}-(f_{xy})^2=36xy-81\\).\nTại \\((0;0)\\), \\(D=-81<0\\) nên đây là điểm yên ngựa. Tại \\((3;3)\\), \\(D=243>0\\) và \\(f_{xx}=-18<0\\) nên hàm đạt cực đại tại \\((3;3)\\).",
+    "quick": "Tại điểm dừng, xét \\(D\\) trước. Nếu \\(D>0\\) thì \\(f_{xx}<0\\) cho cực đại và \\(f_{xx}>0\\) cho cực tiểu.",
+    "casio": "Tại \\((3;3)\\), tính \\((-18)\\times(-18)-(9)^2=243\\). Sau đó xét dấu của \\(f_{xx}=-18\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 180,
+    "type": "total_differential",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3+y^3-6xy+4\\). Khẳng định nào sau đây đúng về vi phân toàn phần cấp một của hàm số?",
+    "matrix": null,
+    "options": [
+      "\\(df(x;y)=(3x^2-6x)\\,dx+(3y^2-6y)\\,dy\\)",
+      "\\(df(x;y)=(3x^2+6y)\\,dx+(6x+3y^2)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-6y)\\,dx+(-6x+3y^2)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-6y)\\,dx+(6x-3y^2)\\,dy\\)"
+    ],
+    "correct": "\\(df(x;y)=(3x^2-6y)\\,dx+(-6x+3y^2)\\,dy\\)",
+    "solution": "Giữ \\(y\\) cố định khi lấy đạo hàm theo \\(x\\), ta được \\(f_x=3x^2-6y\\). Tương tự, \\(f_y=-6x+3y^2\\).\nThay vào \\(df=f_x\\,dx+f_y\\,dy\\), suy ra \\(df(x;y)=(3x^2-6y)\\,dx+(-6x+3y^2)\\,dy\\).",
+    "quick": "Hằng số có vi phân bằng \\(0\\). Hạng tử \\(-6xy\\) đóng góp vào cả hai hệ số của \\(dx\\) và \\(dy\\).",
+    "casio": "Thay \\((x;y)=(1;2)\\) vào từng phương án. Chỉ đáp án đúng có cặp hệ số của \\(dx,dy\\) lần lượt là \\((-9;6)\\).",
+    "difficulty": 2,
+    "topic": "Vi phân toàn phần"
+  },
+  {
+    "id": 181,
+    "type": "critical_point",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3+y^3-6xy+4\\). Hàm số đã cho có các điểm dừng nào?",
+    "matrix": null,
+    "options": [
+      "\\(M_1(0;0),\\quad M_2(2;-2)\\)",
+      "\\(M_1(2;0),\\quad M_2(0;2)\\)",
+      "\\(M_1(0;0),\\quad M_2(-2;-2)\\)",
+      "\\(M_1(0;0),\\quad M_2(2;2)\\)"
+    ],
+    "correct": "\\(M_1(0;0),\\quad M_2(2;2)\\)",
+    "solution": "Điểm dừng thỏa mãn \\(f_x=3x^2-6y=0\\) và \\(f_y=-6x+3y^2=0\\).\nTừ phương trình đầu suy ra \\(y=\\frac{x^2}{2}\\). Thế vào phương trình thứ hai rồi rút gọn được \\(x(x^3-8)=0\\).\nVới \\(x=0\\) ta có \\(y=0\\). Với \\(x=2\\) ta có \\(y=2\\). Vậy hai điểm dừng là \\((0;0)\\) và \\((2;2)\\).",
+    "quick": "Vì \\(y=x^2/2\\) và \\(x=y^2/2\\) nên cả hai tọa độ đều không âm.",
+    "casio": "Xét riêng \\(x=0\\). Dùng chức năng giải phương trình bậc ba với các hệ số \\(1,0,0,-8\\) để tìm nghiệm thực \\(x=2\\), rồi thế vào \\(y=\\frac{x^2}{2}\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 182,
+    "type": "extremum_2var",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3+y^3-6xy+4\\). Khẳng định nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "Hàm số đạt cực tiểu tại \\((2;2)\\).",
+      "Hàm số đạt cực đại tại \\((0;0)\\).",
+      "Hàm số đạt cực tiểu tại \\((-2;-2)\\).",
+      "Hàm số đạt cực đại tại \\((2;2)\\)."
+    ],
+    "correct": "Hàm số đạt cực tiểu tại \\((2;2)\\).",
+    "solution": "Giải hệ \\(f_x=3x^2-6y=0\\), \\(f_y=-6x+3y^2=0\\) bằng cách thế \\(y=\\frac{x^2}{2}\\) vào phương trình thứ hai. Ta được \\(x(x^3-8)=0\\), suy ra hai điểm dừng \\((0;0)\\) và \\((2;2)\\).\nTa có \\(f_{xx}=6x\\), \\(f_{yy}=6y\\), \\(f_{xy}=-6\\). Đặt \\(D=f_{xx}f_{yy}-(f_{xy})^2=36xy-36\\).\nTại \\((0;0)\\), \\(D=-36<0\\) nên đây là điểm yên ngựa. Tại \\((2;2)\\), \\(D=108>0\\) và \\(f_{xx}=12>0\\) nên hàm đạt cực tiểu tại \\((2;2)\\).",
+    "quick": "Tại điểm dừng, xét \\(D\\) trước. Nếu \\(D>0\\) thì \\(f_{xx}<0\\) cho cực đại và \\(f_{xx}>0\\) cho cực tiểu.",
+    "casio": "Tại \\((2;2)\\), tính \\((12)\\times(12)-(-6)^2=108\\). Sau đó xét dấu của \\(f_{xx}=12\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 183,
+    "type": "total_differential",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-x^3-y^3-3xy+2\\). Khẳng định nào sau đây đúng về vi phân toàn phần cấp một của hàm số?",
+    "matrix": null,
+    "options": [
+      "\\(df(x;y)=(-3x^2)\\,dx+(-3x-3y^2)\\,dy\\)",
+      "\\(df(x;y)=(3x^2+3y)\\,dx+(-3x-3y^2)\\,dy\\)",
+      "\\(df(x;y)=(-3x^2+3y)\\,dx+(3x-3y^2)\\,dy\\)",
+      "\\(df(x;y)=(-3x^2-3y)\\,dx+(-3x-3y^2)\\,dy\\)"
+    ],
+    "correct": "\\(df(x;y)=(-3x^2-3y)\\,dx+(-3x-3y^2)\\,dy\\)",
+    "solution": "Giữ \\(y\\) cố định khi lấy đạo hàm theo \\(x\\), ta được \\(f_x=-3x^2-3y\\). Tương tự, \\(f_y=-3x-3y^2\\).\nThay vào \\(df=f_x\\,dx+f_y\\,dy\\), suy ra \\(df(x;y)=(-3x^2-3y)\\,dx+(-3x-3y^2)\\,dy\\).",
+    "quick": "Cả hai hạng tử bậc ba đều mang dấu âm. Đạo hàm của \\(-3xy\\) theo \\(x\\) là \\(-3y\\).",
+    "casio": "Thay \\((x;y)=(1;2)\\) vào từng phương án. Chỉ đáp án đúng có cặp hệ số của \\(dx,dy\\) lần lượt là \\((-9;-15)\\).",
+    "difficulty": 2,
+    "topic": "Vi phân toàn phần"
+  },
+  {
+    "id": 184,
+    "type": "critical_point",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-x^3-y^3-3xy+2\\). Hàm số đã cho có các điểm dừng nào?",
+    "matrix": null,
+    "options": [
+      "\\(M_1(0;0),\\quad M_2(-1;-1)\\)",
+      "\\(M_1(0;0),\\quad M_2(1;1)\\)",
+      "\\(M_1(0;0),\\quad M_2(1;-1)\\)",
+      "\\(M_1(-1;0),\\quad M_2(0;-1)\\)"
+    ],
+    "correct": "\\(M_1(0;0),\\quad M_2(-1;-1)\\)",
+    "solution": "Điểm dừng thỏa mãn \\(f_x=-3x^2-3y=0\\) và \\(f_y=-3x-3y^2=0\\).\nTừ phương trình đầu suy ra \\(y=-x^2\\). Thế vào phương trình thứ hai rồi rút gọn được \\(x(x^3+1)=0\\).\nVới \\(x=0\\) ta có \\(y=0\\). Với \\(x=-1\\) ta có \\(y=-1\\). Vậy hai điểm dừng là \\((0;0)\\) và \\((-1;-1)\\).",
+    "quick": "Từ \\(y=-x^2\\) và \\(x=-y^2\\) suy ra hai tọa độ đều không dương.",
+    "casio": "Xét riêng \\(x=0\\). Dùng chức năng giải phương trình bậc ba với các hệ số \\(1,0,0,1\\) để tìm nghiệm thực \\(x=-1\\), rồi thế vào \\(y=-x^2\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 185,
+    "type": "extremum_2var",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-x^3-y^3-3xy+2\\). Khẳng định nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "Hàm số đạt cực tiểu tại \\((1;1)\\).",
+      "Hàm số đạt cực đại tại \\((-1;-1)\\).",
+      "Hàm số đạt cực tiểu tại \\((-1;-1)\\).",
+      "Hàm số đạt cực tiểu tại \\((0;0)\\)."
+    ],
+    "correct": "Hàm số đạt cực tiểu tại \\((-1;-1)\\).",
+    "solution": "Giải hệ \\(f_x=-3x^2-3y=0\\), \\(f_y=-3x-3y^2=0\\) bằng cách thế \\(y=-x^2\\) vào phương trình thứ hai. Ta được \\(x(x^3+1)=0\\), suy ra hai điểm dừng \\((0;0)\\) và \\((-1;-1)\\).\nTa có \\(f_{xx}=-6x\\), \\(f_{yy}=-6y\\), \\(f_{xy}=-3\\). Đặt \\(D=f_{xx}f_{yy}-(f_{xy})^2=36xy-9\\).\nTại \\((0;0)\\), \\(D=-9<0\\) nên đây là điểm yên ngựa. Tại \\((-1;-1)\\), \\(D=27>0\\) và \\(f_{xx}=6>0\\) nên hàm đạt cực tiểu tại \\((-1;-1)\\).",
+    "quick": "Tại điểm dừng, xét \\(D\\) trước. Nếu \\(D>0\\) thì \\(f_{xx}<0\\) cho cực đại và \\(f_{xx}>0\\) cho cực tiểu.",
+    "casio": "Tại \\((-1;-1)\\), tính \\((6)\\times(6)-(-3)^2=27\\). Sau đó xét dấu của \\(f_{xx}=6\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 186,
+    "type": "total_differential",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3-y^3-9xy-2\\). Khẳng định nào sau đây đúng về vi phân toàn phần cấp một của hàm số?",
+    "matrix": null,
+    "options": [
+      "\\(df(x;y)=(3x^2-9y)\\,dx+(-9x-3y^2)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-9x)\\,dx+(-3y^2-9y)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-9y)\\,dx+(-3y^2)\\,dy\\)",
+      "\\(df(x;y)=(-3x^2+9y)\\,dx+(-9x-3y^2)\\,dy\\)"
+    ],
+    "correct": "\\(df(x;y)=(3x^2-9y)\\,dx+(-9x-3y^2)\\,dy\\)",
+    "solution": "Giữ \\(y\\) cố định khi lấy đạo hàm theo \\(x\\), ta được \\(f_x=3x^2-9y\\). Tương tự, \\(f_y=-9x-3y^2\\).\nThay vào \\(df=f_x\\,dx+f_y\\,dy\\), suy ra \\(df(x;y)=(3x^2-9y)\\,dx+(-9x-3y^2)\\,dy\\).",
+    "quick": "Đạo hàm của \\(-y^3\\) theo \\(y\\) là \\(-3y^2\\). Hạng tử \\(-9xy\\) đóng góp \\(-9y\\) vào \\(f_x\\) và \\(-9x\\) vào \\(f_y\\).",
+    "casio": "Thay \\((x;y)=(1;2)\\) vào từng phương án. Chỉ đáp án đúng có cặp hệ số của \\(dx,dy\\) lần lượt là \\((-15;-21)\\).",
+    "difficulty": 2,
+    "topic": "Vi phân toàn phần"
+  },
+  {
+    "id": 187,
+    "type": "critical_point",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3-y^3-9xy-2\\). Hàm số đã cho có các điểm dừng nào?",
+    "matrix": null,
+    "options": [
+      "\\(M_1(0;0),\\quad M_2(3;-3)\\)",
+      "\\(M_1(0;0),\\quad M_2(-3;-3)\\)",
+      "\\(M_1(0;0),\\quad M_2(-3;3)\\)",
+      "\\(M_1(0;0),\\quad M_2(3;3)\\)"
+    ],
+    "correct": "\\(M_1(0;0),\\quad M_2(-3;3)\\)",
+    "solution": "Điểm dừng thỏa mãn \\(f_x=3x^2-9y=0\\) và \\(f_y=-9x-3y^2=0\\).\nTừ phương trình đầu suy ra \\(y=\\frac{x^2}{3}\\). Thế vào phương trình thứ hai rồi rút gọn được \\(x(x^3+27)=0\\).\nVới \\(x=0\\) ta có \\(y=0\\). Với \\(x=-3\\) ta có \\(y=3\\). Vậy hai điểm dừng là \\((0;0)\\) và \\((-3;3)\\).",
+    "quick": "Từ \\(y=x^2/3\\) và \\(x=-y^2/3\\) suy ra \\(x\\le0\\) và \\(y\\ge0\\).",
+    "casio": "Xét riêng \\(x=0\\). Dùng chức năng giải phương trình bậc ba với các hệ số \\(1,0,0,27\\) để tìm nghiệm thực \\(x=-3\\), rồi thế vào \\(y=\\frac{x^2}{3}\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 188,
+    "type": "extremum_2var",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3-y^3-9xy-2\\). Khẳng định nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "Hàm số đạt cực tiểu tại \\((-3;3)\\).",
+      "Hàm số đạt cực đại tại \\((0;0)\\).",
+      "Hàm số đạt cực đại tại \\((3;-3)\\).",
+      "Hàm số đạt cực đại tại \\((-3;3)\\)."
+    ],
+    "correct": "Hàm số đạt cực đại tại \\((-3;3)\\).",
+    "solution": "Giải hệ \\(f_x=3x^2-9y=0\\), \\(f_y=-9x-3y^2=0\\) bằng cách thế \\(y=\\frac{x^2}{3}\\) vào phương trình thứ hai. Ta được \\(x(x^3+27)=0\\), suy ra hai điểm dừng \\((0;0)\\) và \\((-3;3)\\).\nTa có \\(f_{xx}=6x\\), \\(f_{yy}=-6y\\), \\(f_{xy}=-9\\). Đặt \\(D=f_{xx}f_{yy}-(f_{xy})^2=-36xy-81\\).\nTại \\((0;0)\\), \\(D=-81<0\\) nên đây là điểm yên ngựa. Tại \\((-3;3)\\), \\(D=243>0\\) và \\(f_{xx}=-18<0\\) nên hàm đạt cực đại tại \\((-3;3)\\).",
+    "quick": "Tại điểm dừng, xét \\(D\\) trước. Nếu \\(D>0\\) thì \\(f_{xx}<0\\) cho cực đại và \\(f_{xx}>0\\) cho cực tiểu.",
+    "casio": "Tại \\((-3;3)\\), tính \\((-18)\\times(-18)-(-9)^2=243\\). Sau đó xét dấu của \\(f_{xx}=-18\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 189,
+    "type": "total_differential",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3+8y^3-12xy+3\\). Khẳng định nào sau đây đúng về vi phân toàn phần cấp một của hàm số?",
+    "matrix": null,
+    "options": [
+      "\\(df(x;y)=(3x^2-12x)\\,dx+(24y^2-12y)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-12y)\\,dx+(-12x+24y^2)\\,dy\\)",
+      "\\(df(x;y)=(3x^2-12y)\\,dx+(12x-24y^2)\\,dy\\)",
+      "\\(df(x;y)=(3x^2+12y)\\,dx+(12x+24y^2)\\,dy\\)"
+    ],
+    "correct": "\\(df(x;y)=(3x^2-12y)\\,dx+(-12x+24y^2)\\,dy\\)",
+    "solution": "Giữ \\(y\\) cố định khi lấy đạo hàm theo \\(x\\), ta được \\(f_x=3x^2-12y\\). Tương tự, \\(f_y=-12x+24y^2\\).\nThay vào \\(df=f_x\\,dx+f_y\\,dy\\), suy ra \\(df(x;y)=(3x^2-12y)\\,dx+(-12x+24y^2)\\,dy\\).",
+    "quick": "Chú ý \\(\\frac{\\partial}{\\partial y}(8y^3)=24y^2\\).",
+    "casio": "Thay \\((x;y)=(1;2)\\) vào từng phương án. Chỉ đáp án đúng có cặp hệ số của \\(dx,dy\\) lần lượt là \\((-21;84)\\).",
+    "difficulty": 2,
+    "topic": "Vi phân toàn phần"
+  },
+  {
+    "id": 190,
+    "type": "critical_point",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3+8y^3-12xy+3\\). Hàm số đã cho có các điểm dừng nào?",
+    "matrix": null,
+    "options": [
+      "\\(M_1(0;0),\\quad M_2(-2;-1)\\)",
+      "\\(M_1(2;0),\\quad M_2(0;1)\\)",
+      "\\(M_1(0;0),\\quad M_2(2;1)\\)",
+      "\\(M_1(0;0),\\quad M_2(1;2)\\)"
+    ],
+    "correct": "\\(M_1(0;0),\\quad M_2(2;1)\\)",
+    "solution": "Điểm dừng thỏa mãn \\(f_x=3x^2-12y=0\\) và \\(f_y=-12x+24y^2=0\\).\nTừ phương trình đầu suy ra \\(y=\\frac{x^2}{4}\\). Thế vào phương trình thứ hai rồi rút gọn được \\(x(x^3-8)=0\\).\nVới \\(x=0\\) ta có \\(y=0\\). Với \\(x=2\\) ta có \\(y=1\\). Vậy hai điểm dừng là \\((0;0)\\) và \\((2;1)\\).",
+    "quick": "Hai hệ số bậc ba khác nhau. Hãy dùng \\(y=x^2/4\\) để kiểm tra thứ tự hai tọa độ.",
+    "casio": "Xét riêng \\(x=0\\). Dùng chức năng giải phương trình bậc ba với các hệ số \\(1,0,0,-8\\) để tìm nghiệm thực \\(x=2\\), rồi thế vào \\(y=\\frac{x^2}{4}\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 191,
+    "type": "extremum_2var",
+    "question": "Cho hàm hai biến số \\(f(x;y)=x^3+8y^3-12xy+3\\). Khẳng định nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "Hàm số đạt cực tiểu tại \\((0;0)\\).",
+      "Hàm số đạt cực tiểu tại \\((1;2)\\).",
+      "Hàm số đạt cực đại tại \\((2;1)\\).",
+      "Hàm số đạt cực tiểu tại \\((2;1)\\)."
+    ],
+    "correct": "Hàm số đạt cực tiểu tại \\((2;1)\\).",
+    "solution": "Giải hệ \\(f_x=3x^2-12y=0\\), \\(f_y=-12x+24y^2=0\\) bằng cách thế \\(y=\\frac{x^2}{4}\\) vào phương trình thứ hai. Ta được \\(x(x^3-8)=0\\), suy ra hai điểm dừng \\((0;0)\\) và \\((2;1)\\).\nTa có \\(f_{xx}=6x\\), \\(f_{yy}=48y\\), \\(f_{xy}=-12\\). Đặt \\(D=f_{xx}f_{yy}-(f_{xy})^2=288xy-144\\).\nTại \\((0;0)\\), \\(D=-144<0\\) nên đây là điểm yên ngựa. Tại \\((2;1)\\), \\(D=432>0\\) và \\(f_{xx}=12>0\\) nên hàm đạt cực tiểu tại \\((2;1)\\).",
+    "quick": "Tại điểm dừng, xét \\(D\\) trước. Nếu \\(D>0\\) thì \\(f_{xx}<0\\) cho cực đại và \\(f_{xx}>0\\) cho cực tiểu.",
+    "casio": "Tại \\((2;1)\\), tính \\((12)\\times(48)-(-12)^2=432\\). Sau đó xét dấu của \\(f_{xx}=12\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 192,
+    "type": "total_differential",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-8x^3+y^3-12xy-4\\). Khẳng định nào sau đây đúng về vi phân toàn phần cấp một của hàm số?",
+    "matrix": null,
+    "options": [
+      "\\(df(x;y)=(-24x^2-12x)\\,dx+(3y^2-12y)\\,dy\\)",
+      "\\(df(x;y)=(-24x^2-12y)\\,dx+(3y^2)\\,dy\\)",
+      "\\(df(x;y)=(24x^2+12y)\\,dx+(-12x+3y^2)\\,dy\\)",
+      "\\(df(x;y)=(-24x^2-12y)\\,dx+(-12x+3y^2)\\,dy\\)"
+    ],
+    "correct": "\\(df(x;y)=(-24x^2-12y)\\,dx+(-12x+3y^2)\\,dy\\)",
+    "solution": "Giữ \\(y\\) cố định khi lấy đạo hàm theo \\(x\\), ta được \\(f_x=-24x^2-12y\\). Tương tự, \\(f_y=-12x+3y^2\\).\nThay vào \\(df=f_x\\,dx+f_y\\,dy\\), suy ra \\(df(x;y)=(-24x^2-12y)\\,dx+(-12x+3y^2)\\,dy\\).",
+    "quick": "Đạo hàm của \\(-8x^3\\) theo \\(x\\) là \\(-24x^2\\). Hệ số của \\(dy\\) có hạng tử \\(-12x\\).",
+    "casio": "Thay \\((x;y)=(1;2)\\) vào từng phương án. Chỉ đáp án đúng có cặp hệ số của \\(dx,dy\\) lần lượt là \\((-48;0)\\).",
+    "difficulty": 2,
+    "topic": "Vi phân toàn phần"
+  },
+  {
+    "id": 193,
+    "type": "critical_point",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-8x^3+y^3-12xy-4\\). Hàm số đã cho có các điểm dừng nào?",
+    "matrix": null,
+    "options": [
+      "\\(M_1(0;0),\\quad M_2(1;2)\\)",
+      "\\(M_1(0;0),\\quad M_2(1;-2)\\)",
+      "\\(M_1(0;0),\\quad M_2(-2;1)\\)",
+      "\\(M_1(0;0),\\quad M_2(-1;-2)\\)"
+    ],
+    "correct": "\\(M_1(0;0),\\quad M_2(1;-2)\\)",
+    "solution": "Điểm dừng thỏa mãn \\(f_x=-24x^2-12y=0\\) và \\(f_y=-12x+3y^2=0\\).\nTừ phương trình đầu suy ra \\(y=-2x^2\\). Thế vào phương trình thứ hai rồi rút gọn được \\(x(x^3-1)=0\\).\nVới \\(x=0\\) ta có \\(y=0\\). Với \\(x=1\\) ta có \\(y=-2\\). Vậy hai điểm dừng là \\((0;0)\\) và \\((1;-2)\\).",
+    "quick": "Phương trình đầu cho \\(y=-2x^2\\). Điểm dừng khác gốc phải có tung độ âm.",
+    "casio": "Xét riêng \\(x=0\\). Dùng chức năng giải phương trình bậc ba với các hệ số \\(1,0,0,-1\\) để tìm nghiệm thực \\(x=1\\), rồi thế vào \\(y=-2x^2\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
+  },
+  {
+    "id": 194,
+    "type": "extremum_2var",
+    "question": "Cho hàm hai biến số \\(f(x;y)=-8x^3+y^3-12xy-4\\). Khẳng định nào sau đây đúng?",
+    "matrix": null,
+    "options": [
+      "Hàm số đạt cực đại tại \\((1;-2)\\).",
+      "Hàm số đạt cực đại tại \\((-2;1)\\).",
+      "Hàm số đạt cực tiểu tại \\((1;-2)\\).",
+      "Hàm số đạt cực đại tại \\((0;0)\\)."
+    ],
+    "correct": "Hàm số đạt cực đại tại \\((1;-2)\\).",
+    "solution": "Giải hệ \\(f_x=-24x^2-12y=0\\), \\(f_y=-12x+3y^2=0\\) bằng cách thế \\(y=-2x^2\\) vào phương trình thứ hai. Ta được \\(x(x^3-1)=0\\), suy ra hai điểm dừng \\((0;0)\\) và \\((1;-2)\\).\nTa có \\(f_{xx}=-48x\\), \\(f_{yy}=6y\\), \\(f_{xy}=-12\\). Đặt \\(D=f_{xx}f_{yy}-(f_{xy})^2=-288xy-144\\).\nTại \\((0;0)\\), \\(D=-144<0\\) nên đây là điểm yên ngựa. Tại \\((1;-2)\\), \\(D=432>0\\) và \\(f_{xx}=-48<0\\) nên hàm đạt cực đại tại \\((1;-2)\\).",
+    "quick": "Tại điểm dừng, xét \\(D\\) trước. Nếu \\(D>0\\) thì \\(f_{xx}<0\\) cho cực đại và \\(f_{xx}>0\\) cho cực tiểu.",
+    "casio": "Tại \\((1;-2)\\), tính \\((-48)\\times(-12)-(-12)^2=432\\). Sau đó xét dấu của \\(f_{xx}=-48\\).",
+    "difficulty": 2,
+    "topic": "Cực trị hàm nhiều biến"
   }
 ]

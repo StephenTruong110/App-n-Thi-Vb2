@@ -1240,5 +1240,77 @@
     "casio": "Không cần CASIO; đọc trị riêng của khối đối xứng 2×2.",
     "difficulty": 2,
     "topic": "Giá trị riêng"
+  },
+  {
+    "id": 70,
+    "type": "eigenvalues",
+    "question": "Cho \\(A=\\begin{pmatrix}-6&1&-3\\\\-2&0&0\\\\7&-1&4\\end{pmatrix}\\). Các giá trị riêng của \\(A\\) là",
+    "matrix": null,
+    "options": [
+      "\\(-2,2,3\\)",
+      "\\(-1,-2,1\\)",
+      "\\(1,-2\\)",
+      "\\(1,-2,-3\\)"
+    ],
+    "correct": "\\(-1,-2,1\\)",
+    "solution": "Đa thức đặc trưng là \\(\\det(\\lambda I-A)=\\lambda^3+2\\lambda^2-\\lambda-2=(\\lambda+2)(\\lambda-1)(\\lambda+1)\\). Ba nghiệm là \\(-2,-1,1\\).",
+    "quick": "Kiểm tra tổng các giá trị riêng bằng vết của A.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Giá trị riêng"
+  },
+  {
+    "id": 71,
+    "type": "eigenvalue_multiplicity",
+    "question": "Cho ma trận \\(A=\\begin{pmatrix}2&0&1&0\\\\3&-1&0&-2\\\\0&0&1&-1\\\\0&0&0&1\\end{pmatrix}\\). Các giá trị riêng có bội đại số bằng \\(1\\) của \\(A\\) là những giá trị nào?",
+    "matrix": null,
+    "options": [
+      "\\(-1\\) và \\(2\\)",
+      "\\(-1\\) và \\(1\\)",
+      "\\(1\\) và \\(2\\)",
+      "\\(0\\) và \\(1\\)"
+    ],
+    "correct": "\\(-1\\) và \\(2\\)",
+    "solution": "Ma trận \\(A\\) có dạng tam giác khối trên với hai khối vuông cấp hai trên đường chéo. Hai khối này đều là ma trận tam giác.\nDo đó \\(P_A(\\lambda)=\\det(\\lambda I-A)=(\\lambda-2)(\\lambda+1)(\\lambda-1)^2\\). Nghiệm \\(1\\) có bội \\(2\\), còn \\(-1\\) và \\(2\\) có bội \\(1\\).",
+    "quick": "Chia ma trận sau hàng thứ hai và cột thứ hai. Khối dưới bên trái bằng không nên có thể xét riêng hai khối trên đường chéo.",
+    "casio": "Có thể đọc các nghiệm từ hai khối tam giác. Đếm số lần mỗi nghiệm xuất hiện trong đa thức đặc trưng.",
+    "difficulty": 2,
+    "topic": "Giá trị riêng"
+  },
+  {
+    "id": 72,
+    "type": "find_eigenvector",
+    "question": "Cho ma trận \\(A=\\begin{pmatrix}1&2&0\\\\-1&4&0\\\\3&-9&1\\end{pmatrix}\\). Vectơ nào sau đây là vectơ riêng của \\(A\\) ứng với giá trị riêng \\(\\lambda=1\\)?",
+    "matrix": null,
+    "options": [
+      "\\(x=(0;6;6)\\)",
+      "\\(x=(7;-6;-3)\\)",
+      "\\(x=(2;6;-4)\\)",
+      "\\(x=(0;0;1)\\)"
+    ],
+    "correct": "\\(x=(0;0;1)\\)",
+    "solution": "Đặt \\(x=(x_1,x_2,x_3)^T\\). Điều kiện \\(Ax=x\\) cho \\(2x_2=0\\) và \\(-x_1+3x_2=0\\). Suy ra \\(x_2=x_1=0\\).\nPhương trình cuối \\(3x_1-9x_2=0\\) tự thỏa mãn. Vì \\(x\\ne0\\) nên \\(x_3\\ne0\\). Trong bốn lựa chọn, chỉ \\(x=(0;0;1)\\) phù hợp.",
+    "quick": "Cột thứ ba của \\(A\\) là \\((0,0,1)^T\\), nên \\(Ae_3=e_3\\).",
+    "casio": "Nhân ma trận \\(A\\) với cột \\((0,0,1)^T\\). Kết quả bằng chính cột ban đầu.",
+    "difficulty": 1,
+    "topic": "Giá trị riêng"
+  },
+  {
+    "id": 73,
+    "type": "characteristic_polynomial",
+    "question": "Cho ma trận \\(A=\\begin{pmatrix}0&1&1\\\\1&0&1\\\\1&1&0\\end{pmatrix}\\). Theo quy ước \\(P_A(\\lambda)=\\det(\\lambda I-A)\\), đa thức đặc trưng của \\(A\\) là đa thức nào?",
+    "matrix": null,
+    "options": [
+      "\\(P_A(\\lambda)=\\lambda^{3}-3\\lambda-2\\)",
+      "\\(P_A(\\lambda)=\\lambda^{3}+3\\lambda+2\\)",
+      "\\(P_A(\\lambda)=-\\lambda^{3}+3\\lambda+2\\)",
+      "\\(P_A(\\lambda)=-\\lambda^{3}-3\\lambda+2\\)"
+    ],
+    "correct": "\\(P_A(\\lambda)=\\lambda^{3}-3\\lambda-2\\)",
+    "solution": "Khai triển \\(P_A(\\lambda)=\\begin{vmatrix}\\lambda&-1&-1\\\\-1&\\lambda&-1\\\\-1&-1&\\lambda\\end{vmatrix}\\) theo hàng đầu.\nTa được \\(P_A(\\lambda)=\\lambda(\\lambda^2-1)-(\\lambda+1)-(\\lambda+1)=\\lambda^3-3\\lambda-2\\).",
+    "quick": "Hệ số của \\(\\lambda^3\\) là \\(1\\) và \\(P_A(0)=-\\det A=-2\\). Hai dấu này đủ để chọn đáp án.",
+    "casio": "Tính \\(\\det A=2\\) rồi đối chiếu hệ số tự do với \\(P_A(0)=-2\\).",
+    "difficulty": 2,
+    "topic": "Giá trị riêng"
   }
 ]

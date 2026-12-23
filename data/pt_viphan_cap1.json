@@ -2068,5 +2068,347 @@
     "casio": "Không cần CASIO.",
     "difficulty": 3,
     "topic": "Phương trình Bernoulli"
+  },
+  {
+    "id": 116,
+    "type": "linear_first_order",
+    "question": "Nghiệm tổng quát của \\(y'+y=e^{-x}\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=(x+C)e^{-x}\\)",
+      "\\(y=xe^{-x}+C\\)",
+      "\\(y=Ce^{-x}-e^{-x}\\)",
+      "\\(y=e^{-x}+C\\)"
+    ],
+    "correct": "\\(y=(x+C)e^{-x}\\)",
+    "solution": "Nhân với \\(e^x\\) được \\((e^xy)'=1\\). Lấy nguyên hàm cho \\(e^xy=x+C\\), nên \\(y=(x+C)e^{-x}\\).",
+    "quick": "Nhân cả hai vế với \\(e^x\\) để tạo đạo hàm của tích.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 117,
+    "type": "linear_first_order",
+    "question": "Trên một khoảng không chứa 0, nghiệm tổng quát của \\(y'-\\frac{y}{x}=x^2\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=x^3+C\\)",
+      "\\(y=\\frac12x^3+Cx\\)",
+      "\\(y=x^3+Cx\\)",
+      "\\(y=\\frac12x^2+C\\)"
+    ],
+    "correct": "\\(y=\\frac12x^3+Cx\\)",
+    "solution": "Chia cho \\(x\\) được \\((y/x)'=x\\). Tích phân cho \\(y/x=x^2/2+C\\). Nhân lại với \\(x\\) được \\(y=x^3/2+Cx\\).",
+    "quick": "Nhận ra đạo hàm \\((y/x)'\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 118,
+    "type": "separable_classification",
+    "question": "Phương trình \\(y'=\\frac{1+y^2}{1+x^2}\\) thuộc loại nào sau đây?",
+    "matrix": null,
+    "options": [
+      "Phương trình tuyến tính cấp một",
+      "Phương trình đẳng cấp cấp một",
+      "Phương trình tách biến",
+      "Phương trình Bernoulli"
+    ],
+    "correct": "Phương trình tách biến",
+    "solution": "Viết lại thành \\(\\frac{dy}{1+y^2}=\\frac{dx}{1+x^2}\\). Mỗi vế chỉ còn một biến nên đây là phương trình tách biến.",
+    "quick": "Đưa các thừa số chứa \\(y\\) sang vế có \\(dy\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 119,
+    "type": "bernoulli_substitution",
+    "question": "Cho \\(y'+y=xy^2\\). Trên khoảng \\(y\\ne0\\), đặt \\(z=1/y\\). Phương trình cho \\(z\\) là",
+    "matrix": null,
+    "options": [
+      "\\(z'+z=x\\)",
+      "\\(z'+z=-x\\)",
+      "\\(z'-z=x\\)",
+      "\\(z'-z=-x\\)"
+    ],
+    "correct": "\\(z'-z=-x\\)",
+    "solution": "Chia hai vế cho \\(y^2\\) được \\(y'/y^2+1/y=x\\). Vì \\(z'=-y'/y^2\\) nên \\(-z'+z=x\\), hay \\(z'-z=-x\\). Nghiệm \\(y=0\\) của phương trình gốc được xét riêng.",
+    "quick": "Đổi dấu khi thay \\(y'/y^2=-z'\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 120,
+    "type": "linear_first_order",
+    "question": "Nghiệm tổng quát của \\(y'+2y=4\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=2+Ce^{-2x}\\)",
+      "\\(y=4+Ce^{-2x}\\)",
+      "\\(y=Ce^{2x}+2\\)",
+      "\\(y=2x+C\\)"
+    ],
+    "correct": "\\(y=2+Ce^{-2x}\\)",
+    "solution": "Đặt \\(u=y-2\\) thì \\(u'+2u=0\\). Do \\((e^{2x}u)'=0\\), có \\(u=Ce^{-2x}\\), tức \\(y=2+Ce^{-2x}\\).",
+    "quick": "Tìm nghiệm hằng \\(y=2\\) trước.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 121,
+    "type": "linear_first_order",
+    "question": "Nghiệm tổng quát của \\(y'-y=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=e^x+C\\)",
+      "\\(y=Ce^x\\)",
+      "\\(y=Ce^{-x}\\)",
+      "\\(y=x+C\\)"
+    ],
+    "correct": "\\(y=Ce^x\\)",
+    "solution": "Ta có \\((e^{-x}y)'=e^{-x}(y'-y)=0\\), suy ra \\(e^{-x}y=C\\). Vậy \\(y=Ce^x\\) với mọi \\(C\\in\\mathbb R\\).",
+    "quick": "Họ nghiệm phải chứa cả nghiệm \\(y=0\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 122,
+    "type": "separable_classification",
+    "question": "Phương trình cấp một nào sau đây tách biến trực tiếp được theo \\(x,y\\)?",
+    "matrix": null,
+    "options": [
+      "\\(y'+xy=x^2\\)",
+      "\\(y''+y=0\\)",
+      "\\(y'=xy\\)",
+      "\\(y'=x+y\\)"
+    ],
+    "correct": "\\(y'=xy\\)",
+    "solution": "Với \\(y'=xy\\), khi \\(y\\ne0\\) ta viết được \\(dy/y=x\\,dx\\). Trường hợp \\(y=0\\) cũng là nghiệm. Hai phương trình cấp một còn lại có vế phải lần lượt là \\(x+y\\) và \\(x(x-y)\\), không tách thành tích của một hàm theo \\(x\\) và một hàm theo \\(y\\).",
+    "quick": "Tìm dạng \\(y'=f(x)g(y)\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 123,
+    "type": "linear_first_order",
+    "question": "Trên một khoảng không chứa 0, nghiệm tổng quát của \\(y'+\\frac{y}{x}=0\\) là",
+    "matrix": null,
+    "options": [
+      "\\(y=Cx\\)",
+      "\\(y=C\\ln|x|\\)",
+      "\\(y=e^{-x}+C\\)",
+      "\\(y=\\frac Cx\\)"
+    ],
+    "correct": "\\(y=\\frac Cx\\)",
+    "solution": "Nhân phương trình với \\(x\\) được \\(xy'+y=0\\), tức \\((xy)'=0\\). Vậy \\(xy=C\\) và \\(y=C/x\\).",
+    "quick": "Nhận ra \\((xy)'\\).",
+    "casio": "Không cần máy tính.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 124,
+    "type": "separable_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(2xy\\,dx+dy=0\\) (xét các nghiệm không đồng nhất bằng 0).",
+    "matrix": null,
+    "options": [
+      "\\(x^2y+y=C\\)",
+      "\\(xy^2+y=C\\)",
+      "\\(2xy+1=C\\)",
+      "\\(x^2+\\ln|y|=C\\)"
+    ],
+    "correct": "\\(x^2+\\ln|y|=C\\)",
+    "solution": "Từ \\(2xy\\,dx+dy=0\\), suy ra \\(\\dfrac{dy}{dx}=-2xy\\). Với \\(y\\ne0\\), tách biến: \\(\\dfrac{dy}{y}=-2x\\,dx\\). Lấy tích phân: \\(\\ln|y|=-x^2+C_1\\), hay \\(x^2+\\ln|y|=C\\). Ngoài họ nghiệm này, \\(y\\equiv0\\) cũng là một nghiệm của phương trình.",
+    "quick": "Chia cho \\(y\\): \\(d(\\ln|y|)=-2x\\,dx\\), rồi tích phân hai vế.",
+    "casio": "CASIO không giải phương trình vi phân ký hiệu trực tiếp. Có thể kiểm tra bằng cách lấy đạo hàm \\(x^2+\\ln|y|\\) theo \\(x\\), rồi dùng \\(y'=-2xy\\).",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 125,
+    "type": "separable_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\((1+y^2)\\,dx+x\\ln x\\,dy=0\\), với \\(x>0, x\\ne1\\).",
+    "matrix": null,
+    "options": [
+      "\\((1+y^2)x+x\\ln x=C\\)",
+      "\\(\\ln|\\ln x|+\\arcsin y=C\\)",
+      "\\(\\ln|\\ln x|+\\sqrt{1+y^2}=C\\)",
+      "\\(\\ln|\\ln x|+\\arctan y=C\\)"
+    ],
+    "correct": "\\(\\ln|\\ln x|+\\arctan y=C\\)",
+    "solution": "Xem \\(y\\) là hàm của \\(x\\): \\(\\dfrac{dy}{dx}=-\\dfrac{1+y^2}{x\\ln x}\\). Tách biến: \\(\\dfrac{dy}{1+y^2}=-\\dfrac{dx}{x\\ln x}\\). Lấy tích phân: \\(\\arctan y=-\\ln|\\ln x|+C\\). Chuyển vế được \\(\\ln|\\ln x|+\\arctan y=C\\).",
+    "quick": "Nhận ra \\(\\int\\dfrac{dy}{1+y^2}=\\arctan y\\) và \\(\\int\\dfrac{dx}{x\\ln x}=\\ln|\\ln x|\\).",
+    "casio": "CASIO không giải phương trình vi phân ký hiệu trực tiếp; có thể vi phân biểu thức đáp án để kiểm tra lại hai vế.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 126,
+    "type": "separable_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(\\sqrt{1-y^2}\\,dx+x\\ln x\\,dy=0\\), với \\(x>0, x\\ne1, |y|<1\\).",
+    "matrix": null,
+    "options": [
+      "\\(x\\sqrt{1+y^2}+xy\\ln x=C\\)",
+      "\\(\\ln|\\ln x|+\\arcsin y=C\\)",
+      "\\(\\ln|\\ln x|+\\sqrt{1-y^2}=C\\)",
+      "\\(\\ln|\\ln x|+\\arctan y=C\\)"
+    ],
+    "correct": "\\(\\ln|\\ln x|+\\arcsin y=C\\)",
+    "solution": "Ta có \\(\\dfrac{dy}{dx}=-\\dfrac{\\sqrt{1-y^2}}{x\\ln x}\\). Tách biến: \\(\\dfrac{dy}{\\sqrt{1-y^2}}=-\\dfrac{dx}{x\\ln x}\\). Lấy tích phân: \\(\\arcsin y=-\\ln|\\ln x|+C\\), nên \\(\\ln|\\ln x|+\\arcsin y=C\\). Phương trình gốc còn có hai nghiệm hằng \\(y\\equiv1\\) và \\(y\\equiv-1\\).",
+    "quick": "Hai nguyên hàm chuẩn: \\(\\int\\dfrac{dy}{\\sqrt{1-y^2}}=\\arcsin y\\), \\(\\int\\dfrac{dx}{x\\ln x}=\\ln|\\ln x|\\).",
+    "casio": "CASIO không giải phương trình vi phân ký hiệu trực tiếp; dùng đạo hàm để kiểm tra biểu thức nghiệm trên miền xác định.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 127,
+    "type": "separable_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(\\dfrac{\\sqrt{1-y^2}}{y}\\,dx+\\sqrt{1+x^2}\\,dy=0\\), với \\(y\\ne0\\) và \\(|y|<1\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\arctan x-\\sqrt{1-y^2}=C\\)",
+      "\\(\\arctan x-\\ln|1-y^2|=C\\)",
+      "\\(\\ln\\left|x+\\sqrt{1+x^2}\\right|-\\sqrt{1-y^2}=C\\)",
+      "\\(\\ln\\left|x+\\sqrt{1+x^2}\\right|-\\ln(1-y^2)=C\\)"
+    ],
+    "correct": "\\(\\ln\\left|x+\\sqrt{1+x^2}\\right|-\\sqrt{1-y^2}=C\\)",
+    "solution": "Tách biến: \\(\\dfrac{y}{\\sqrt{1-y^2}}\\,dy=-\\dfrac{dx}{\\sqrt{1+x^2}}\\). Ta có \\(\\int\\dfrac{y}{\\sqrt{1-y^2}}\\,dy=-\\sqrt{1-y^2}\\) và \\(\\int\\dfrac{dx}{\\sqrt{1+x^2}}=\\ln\\left(x+\\sqrt{1+x^2}\\right)\\). Suy ra \\(\\ln\\left(x+\\sqrt{1+x^2}\\right)-\\sqrt{1-y^2}=C\\). Vì \\(x+\\sqrt{1+x^2}>0\\), dấu giá trị tuyệt đối là không cần thiết. Hai nghiệm hằng \\(y\\equiv\\pm1\\) cũng thỏa mãn phương trình gốc.",
+    "quick": "Đặt nguyên hàm theo từng biến; nhớ \\(\\int y(1-y^2)^{-1/2}dy=-\\sqrt{1-y^2}\\).",
+    "casio": "CASIO không giải phương trình vi phân ký hiệu trực tiếp; kiểm tra bằng đạo hàm riêng theo \\(x\\) và \\(y\\) của biểu thức nghiệm.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 128,
+    "type": "separable_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(\\sqrt{1+y^2}\\,dx+xy\\ln x\\,dy=0\\), với \\(x>0, x\\ne1, y\\ne0\\).",
+    "matrix": null,
+    "options": [
+      "\\((1+y^2)x+xy\\ln x=C\\)",
+      "\\(\\ln|\\ln x|+\\arcsin y=C\\)",
+      "\\(\\ln|\\ln x|+\\sqrt{1+y^2}=C\\)",
+      "\\(\\ln|\\ln x|+\\arctan y=C\\)"
+    ],
+    "correct": "\\(\\ln|\\ln x|+\\sqrt{1+y^2}=C\\)",
+    "solution": "Ta có \\(\\dfrac{dy}{dx}=-\\dfrac{\\sqrt{1+y^2}}{xy\\ln x}\\). Tách biến: \\(\\dfrac{y}{\\sqrt{1+y^2}}\\,dy=-\\dfrac{dx}{x\\ln x}\\). Lấy tích phân: \\(\\sqrt{1+y^2}=-\\ln|\\ln x|+C\\). Do đó \\(\\ln|\\ln x|+\\sqrt{1+y^2}=C\\).",
+    "quick": "Dùng \\(\\int\\dfrac{y}{\\sqrt{1+y^2}}dy=\\sqrt{1+y^2}\\) và \\(\\int\\dfrac{dx}{x\\ln x}=\\ln|\\ln x|\\).",
+    "casio": "CASIO không giải phương trình vi phân ký hiệu trực tiếp; có thể vi phân biểu thức đáp án để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 129,
+    "type": "separable_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(x\\,dy-2y\\ln x\\,dx=0\\), với \\(x>0\\) và \\(y\\ne0\\).",
+    "matrix": null,
+    "options": [
+      "\\(y=(\\ln x)^2+C\\)",
+      "\\(y=\\dfrac{\\ln x}{x}+C\\)",
+      "\\(\\ln|y|=x(1+\\ln x)+C\\)",
+      "\\(\\ln|y|=(\\ln x)^2+C\\)"
+    ],
+    "correct": "\\(\\ln|y|=(\\ln x)^2+C\\)",
+    "solution": "Chia phương trình cho \\(xy\\): \\(\\dfrac{dy}{y}=2\\dfrac{\\ln x}{x}\\,dx\\). Lấy tích phân: \\(\\ln|y|=(\\ln x)^2+C\\). Tương đương \\(y=K e^{(\\ln x)^2}\\); nghiệm \\(y\\equiv0\\) cũng được bao gồm khi viết theo dạng tường minh với \\(K=0\\).",
+    "quick": "Nhận ra \\(d[(\\ln x)^2]=2\\dfrac{\\ln x}{x}dx\\).",
+    "casio": "CASIO không giải phương trình vi phân ký hiệu trực tiếp; kiểm tra bằng cách lấy đạo hàm \\(\\ln|y|\\) và thay vào phương trình.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 130,
+    "type": "exact_differential_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(x(y^2-1)\\,dx+y(x^2-1)\\,dy=0\\), trên miền \\(x^2\\ne1, y^2\\ne1\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\arctan(x^2-1)+\\arctan(y^2-1)=C\\)",
+      "\\(\\operatorname{arccot}(x^2-1)+\\operatorname{arccot}(y^2-1)=C\\)",
+      "\\(\\ln|x^2-1|+\\ln|y^2-1|=C\\)",
+      "\\(\\arctan x+\\arctan y=C\\)"
+    ],
+    "correct": "\\(\\ln|x^2-1|+\\ln|y^2-1|=C\\)",
+    "solution": "Chia hai vế cho \\((x^2-1)(y^2-1)\\): \\(\\dfrac{x}{x^2-1}dx+\\dfrac{y}{y^2-1}dy=0\\). Lấy tích phân: \\(\\dfrac12\\ln|x^2-1|+\\dfrac12\\ln|y^2-1|=C_1\\). Nhân 2 và gộp hằng số được đáp án. Ngoài các họ nghiệm này, \\(y\\equiv1\\) và \\(y\\equiv-1\\) là hai nghiệm hằng của phương trình gốc.",
+    "quick": "Hai vế lần lượt có nguyên hàm \\(\\frac12\\ln|x^2-1|\\) và \\(\\frac12\\ln|y^2-1|\\).",
+    "casio": "CASIO không cần thiết; có thể lấy vi phân biểu thức đáp án để kiểm tra.",
+    "difficulty": 3,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 131,
+    "type": "exact_differential_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(x\\sqrt{1+y^2}\\,dx+y\\sqrt{1+x^2}\\,dy=0\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{\\sqrt{1+x^2}}{\\sqrt{1+y^2}}=C\\)",
+      "\\(\\ln(x+\\sqrt{1+x^2})-\\ln(y+\\sqrt{1+y^2})=C\\)",
+      "\\(\\ln(x+\\sqrt{1+x^2})+\\ln(y+\\sqrt{1+y^2})=C\\)",
+      "\\(\\sqrt{1+x^2}+\\sqrt{1+y^2}=C\\)"
+    ],
+    "correct": "\\(\\sqrt{1+x^2}+\\sqrt{1+y^2}=C\\)",
+    "solution": "Chia hai vế cho \\(\\sqrt{1+x^2}\\sqrt{1+y^2}\\): \\(\\dfrac{x}{\\sqrt{1+x^2}}dx+\\dfrac{y}{\\sqrt{1+y^2}}dy=0\\). Lấy tích phân từng vế: \\(\\sqrt{1+x^2}+\\sqrt{1+y^2}=C\\).",
+    "quick": "Nhận ra \\(d\\sqrt{1+x^2}=\\dfrac{x}{\\sqrt{1+x^2}}dx\\) và tương tự với \\(y\\).",
+    "casio": "CASIO không cần thiết; kiểm tra bằng cách vi phân tổng \\(\\sqrt{1+x^2}+\\sqrt{1+y^2}\\).",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân cấp 1"
+  },
+  {
+    "id": 132,
+    "type": "exact_differential_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân \\(y\\,dx+x\\,dy=0\\).",
+    "matrix": null,
+    "options": [
+      "\\(xy=C\\)",
+      "\\(y=Cx\\)",
+      "\\(x+y=C\\)",
+      "\\(x-y=C\\)"
+    ],
+    "correct": "\\(xy=C\\)",
+    "solution": "Ta có \\(d(xy)=x\\,dy+y\\,dx\\). Vì vậy phương trình trở thành \\(d(xy)=0\\). Lấy tích phân được \\(xy=C\\).",
+    "quick": "Nhận ngay vi phân toàn phần \\(d(xy)=xdy+ydx\\).",
+    "casio": "Không cần CASIO; lấy vi phân \\(xy\\) để kiểm tra.",
+    "difficulty": 1,
+    "topic": "Phương trình vi phân toàn phần"
+  },
+  {
+    "id": 133,
+    "type": "exact_differential_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân toàn phần \\((y+e^x)\\,dx+x\\,dy=0\\).",
+    "matrix": null,
+    "options": [
+      "\\(xy-e^x=C\\)",
+      "\\(xy+e^x=C\\)",
+      "\\(x+y+e^x=C\\)",
+      "\\(x-y+e^x=C\\)"
+    ],
+    "correct": "\\(xy+e^x=C\\)",
+    "solution": "Ta có \\(d(xy)=y\\,dx+x\\,dy\\) và \\(d(e^x)=e^x dx\\). Cộng lại: \\(d(xy+e^x)=(y+e^x)dx+xdy=0\\). Do đó \\(xy+e^x=C\\).",
+    "quick": "Nhận dạng tổng hai vi phân: \\(d(xy)+d(e^x)=0\\).",
+    "casio": "Không cần CASIO; vi phân biểu thức \\(xy+e^x\\) để kiểm tra.",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân toàn phần"
+  },
+  {
+    "id": 134,
+    "type": "exact_differential_official",
+    "question": "Tìm nghiệm tổng quát của phương trình vi phân toàn phần \\((e^y+1)\\,dx+(xe^y+1)\\,dy=0\\).",
+    "matrix": null,
+    "options": [
+      "\\(xy-xe^y=C\\)",
+      "\\(xy+xe^y=C\\)",
+      "\\(x+y+xe^y=C\\)",
+      "\\(x-y+xe^y=C\\)"
+    ],
+    "correct": "\\(x+y+xe^y=C\\)",
+    "solution": "Đặt \\(M=e^y+1\\), \\(N=xe^y+1\\). Ta có \\(M_y=e^y=N_x\\), nên phương trình là toàn phần. Tìm hàm thế: \\(F_x=e^y+1\\Rightarrow F=x e^y+x+g(y)\\). Khi đó \\(F_y=xe^y+g'(y)=xe^y+1\\), suy ra \\(g'(y)=1\\), nên \\(g(y)=y\\). Vậy \\(x+y+xe^y=C\\).",
+    "quick": "Tích phân hệ số của \\(dx\\) theo \\(x\\), rồi đối chiếu đạo hàm theo \\(y\\).",
+    "casio": "CASIO không cần thiết; kiểm tra bằng \\(F_x=e^y+1\\) và \\(F_y=xe^y+1\\).",
+    "difficulty": 2,
+    "topic": "Phương trình vi phân toàn phần"
   }
 ]

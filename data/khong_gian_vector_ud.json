@@ -2068,5 +2068,95 @@
     "casio": "Không cần CASIO.",
     "difficulty": 1,
     "topic": "Độc lập tuyến tính"
+  },
+  {
+    "id": 116,
+    "type": "basis_parameter",
+    "question": "Cho \\(\\{x,y,z\\}\\) là cơ sở của \\(V\\). Tìm tất cả \\(m\\in\\mathbb R\\) để \\(\\{x+y,2x+3y+z,x+mz\\}\\) cũng là cơ sở.",
+    "matrix": null,
+    "options": [
+      "\\(m=-1\\)",
+      "\\(m\\ne-1\\)",
+      "Mọi số thực.",
+      "Không tồn tại."
+    ],
+    "correct": "\\(m\\ne-1\\)",
+    "solution": "Viết tọa độ các vectơ mới theo cơ sở đã cho thành các cột của \\(\\begin{pmatrix}1&2&1\\\\1&3&0\\\\0&1&m\\end{pmatrix}\\). Định thức bằng \\(3m-2m+1=m+1\\). Ba vectơ lập thành cơ sở khi và chỉ khi \\(m\\ne-1\\).",
+    "quick": "Đặt các tọa độ làm cột theo đúng thứ tự của cơ sở.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Không gian vectơ"
+  },
+  {
+    "id": 117,
+    "type": "linear_dependence",
+    "question": "Cho \\(\\{x,y,z\\}\\) là tập sinh của không gian vectơ thực \\(V\\). Khẳng định nào luôn đúng?",
+    "matrix": null,
+    "options": [
+      "\\(\\dim V=3\\).",
+      "\\(z\\) là tổ hợp tuyến tính của \\(x,y\\).",
+      "Hệ \\(x,y,z\\) phụ thuộc tuyến tính.",
+      "Hệ \\(2x-y,3y,x+y\\) phụ thuộc tuyến tính."
+    ],
+    "correct": "Hệ \\(2x-y,3y,x+y\\) phụ thuộc tuyến tính.",
+    "solution": "Đặt \\(u=2x-y,\\ v=3y,\\ w=x+y\\). Ta có \\(u+v-2w=0\\) với các hệ số không đồng thời bằng 0, nên ba vectơ phụ thuộc tuyến tính.",
+    "quick": "Tìm một quan hệ tuyến tính đúng với mọi x, y.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Không gian vectơ"
+  },
+  {
+    "id": 118,
+    "type": "basis_assertions",
+    "question": "Cho \\(\\{x,y,z\\}\\) là cơ sở của không gian vectơ thực \\(V\\). Khẳng định nào sai?",
+    "matrix": null,
+    "options": [
+      "Hệ \\(x+y,x-y\\) có hạng 2.",
+      "\\(x\\) không là tổ hợp tuyến tính của \\(3x,4y,5z\\).",
+      "Hệ \\(x+y,x-y-z,2y+z\\) phụ thuộc tuyến tính.",
+      "\\(z\\) không là tổ hợp tuyến tính của \\(x+y,x-y\\)."
+    ],
+    "correct": "\\(x\\) không là tổ hợp tuyến tính của \\(3x,4y,5z\\).",
+    "solution": "Vì \\(x=\\frac13(3x)\\), phát biểu thứ hai sai. Hai vectơ \\(x+y,x-y\\) độc lập và sinh cùng không gian với \\(x,y\\), nên không sinh ra \\(z\\). Ba vectơ ở phát biểu thứ ba phụ thuộc vì \\((x-y-z)+(2y+z)=x+y\\).",
+    "quick": "Biểu diễn trực tiếp x bằng một trong ba vectơ.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Không gian vectơ"
+  },
+  {
+    "id": 119,
+    "type": "basis_parameter",
+    "question": "Tìm tất cả \\(m\\in\\mathbb R\\) để \\(\\{(1,2,1),(2,1,1),(-1,4,m)\\}\\) là cơ sở của \\(\\mathbb R^3\\).",
+    "matrix": null,
+    "options": [
+      "\\(m=1\\)",
+      "\\(m\\ne1\\)",
+      "Không tồn tại.",
+      "Mọi số thực."
+    ],
+    "correct": "\\(m\\ne1\\)",
+    "solution": "Lập ma trận có ba vectơ làm hàng. Khai triển định thức được \\((m-4)-2(2m+1)+9=3(1-m)\\). Ba vectơ là cơ sở khi định thức khác 0, tức \\(m\\ne1\\).",
+    "quick": "Ba vectơ trong không gian ba chiều lập cơ sở khi độc lập tuyến tính.",
+    "casio": "Có thể tính tay theo lời giải.",
+    "difficulty": 2,
+    "topic": "Không gian vectơ"
+  },
+  {
+    "id": 120,
+    "type": "rank_vector_system",
+    "question": "Tìm hạng \\(r\\) của hệ vectơ \\(\\{u_1=(2;-3;4),\\ u_2=(4;2;1),\\ u_3=(7;3;6),\\ u_4=(-1;2;1)\\}\\).",
+    "matrix": null,
+    "options": [
+      "\\(r=4\\)",
+      "\\(r=1\\)",
+      "\\(r=3\\)",
+      "\\(r=2\\)"
+    ],
+    "correct": "\\(r=3\\)",
+    "solution": "Các vectơ thuộc \\(\\mathbb R^3\\) nên \\(r\\le3\\). Lập ma trận có ba hàng là \\(u_1,u_2,u_3\\). Ta được \\(\\begin{vmatrix}2&-3&4\\\\4&2&1\\\\7&3&6\\end{vmatrix}=61\\ne0\\).\nBa vectơ đầu độc lập tuyến tính nên \\(r\\ge3\\). Vậy \\(r=3\\).",
+    "quick": "Chỉ cần tìm được ba vectơ độc lập trong \\(\\mathbb R^3\\) là có thể kết luận.",
+    "casio": "Nhập ba vectơ đầu làm ba hàng của ma trận cấp ba. Tính \\(\\det(\\mathrm{MatA})=61\\).",
+    "difficulty": 2,
+    "topic": "Không gian vectơ"
   }
 ]

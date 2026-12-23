@@ -2590,5 +2590,725 @@
     "casio": "Không cần CASIO.",
     "difficulty": 2,
     "topic": "Chuỗi số – Tính tổng"
+  },
+  {
+    "id": 145,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+1}{n^{2}\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{1}{\\sqrt[3]{n+3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n^{2}+3}}{n^{2}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{5/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{1/3}\\). Độ lớn tương đương \\(\\frac{1}{n^{1/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/3\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nVậy có 1 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 146,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{3}{\\sqrt[3]{n^{2}+1}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+1}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+2}{n^{4}\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{2/3}\\). Độ lớn tương đương \\(\\frac{3}{n^{2/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(2/3\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Mẫu bằng \\(n^{9/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 3 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 147,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+2}{n^{2}\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+3}{n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{2}{\\sqrt[3]{n^{4}+1}}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{5/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Cả hai phần của độ lớn đều giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{2}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 2 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 148,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+4}{n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n^{2}+3}}{n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+4}{n}\\)?",
+    "matrix": null,
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi thứ hai. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nVậy có 3 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 149,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+1}{n^{2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n^{3}+4}}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+2}{n}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi thứ hai. Tách \\(n^{3/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nVậy có 0 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 150,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+1}{n^{2}\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}+3}{n^{4}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+4}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{5/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 0 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 151,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+2}{n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+1}{n\\sqrt n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+3}{n}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi thứ hai. Mẫu bằng \\(n^{3/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nVậy có 0 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 152,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{3}+1}}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}+4}{n^{4}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{1}{\\sqrt[3]{n^{4}+3}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Tách \\(n^{3/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{1}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 3 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 153,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+2}{n\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+2}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+1}{n}\\)?",
+    "matrix": null,
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{3/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Chia từng hạng ở tử cho mẫu được hai lũy thừa nghịch đảo cùng giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Cả hai phần của độ lớn đều giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 3 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 154,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{1}{\\sqrt[3]{n^{4}+1}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+4}{n^{4}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+4}{n\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{1}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Mẫu bằng \\(n^{3/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Chia từng hạng ở tử cho mẫu được hai lũy thừa nghịch đảo cùng giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 2 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 155,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+1}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}+1}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}}{n^{2}+2}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nVậy có 1 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 156,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{2}+3}}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+3}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+3}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 0 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 157,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n^{2}+4}}{n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+2}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}}{n^{2}+3}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi thứ hai. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nVậy có 2 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 158,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n+1}}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{3}{\\sqrt[3]{n^{3}+2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+1}{n}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{3}{n}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nVậy có 1 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 159,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+3}{n^{2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+4}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{3}{\\sqrt[3]{n^{3}+2}}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi cuối. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{3}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nVậy có 1 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 160,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{2}{\\sqrt[3]{n^{3}+3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+1}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{3}+2}}{n^{2}}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{2}{n}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Tách \\(n^{3/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Độ lớn bằng \\(\\frac{1}{n^{1/2}}\\sqrt{1+\\frac{2}{n^{3}}}\\), là tích hai thừa số dương giảm về 0 và 1 tương ứng. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 3 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 161,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}+3}{n^{2}\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n^{2}+2}}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+1}{n^{4}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{5/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 0 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 162,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+4}{n^{2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{4}{\\sqrt[3]{n^{2}+1}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}+2}{n^{4}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{2/3}\\). Độ lớn tương đương \\(\\frac{4}{n^{2/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(2/3\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 1 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 163,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{2}+1}}{n^{2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{2}{\\sqrt[3]{n+2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+4}{n^{2}}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn bằng \\(\\frac{1}{n}\\sqrt{1+\\frac{1}{n^{2}}}\\), là tích hai thừa số dương giảm về 0 và 1 tương ứng. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{1/3}\\). Độ lớn tương đương \\(\\frac{2}{n^{1/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/3\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 3 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 164,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}+4}{n^{4}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{3}+3}}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}}{n^{2}+1}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Tách \\(n^{3/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Độ lớn bằng \\(\\frac{1}{n^{1/2}}\\sqrt{1+\\frac{3}{n^{3}}}\\), là tích hai thừa số dương giảm về 0 và 1 tương ứng. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nVậy có 0 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 165,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+4}{n^{3}\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{3}{\\sqrt[3]{n^{4}+1}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+4}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "1",
+      "0",
+      "3",
+      "2"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{7/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{3}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 3 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 166,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+4}{n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+1}{n^{2}\\sqrt n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}}{n^{3}+3}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Cả hai phần của độ lớn đều giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Mẫu bằng \\(n^{5/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Chia từng hạng ở tử cho mẫu được hai lũy thừa nghịch đảo cùng giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nVậy có 2 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 167,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+1}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n^{3}+1}}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{1}{\\sqrt[3]{n^{2}+2}}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Tách \\(n^{3/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Khi n tăng, mẫu tương đương \\(n^{2/3}\\). Độ lớn tương đương \\(\\frac{1}{n^{2/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(2/3\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 2 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 168,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n+4}}{n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{3}{\\sqrt[3]{n^{3}+3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+1}{n\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Độ lớn bằng \\(\\frac{1}{n^{1/2}}\\sqrt{1+\\frac{4}{n}}\\), là tích hai thừa số dương giảm về 0 và 1 tương ứng. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{3}{n}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Mẫu bằng \\(n^{3/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Chia từng hạng ở tử cho mẫu được hai lũy thừa nghịch đảo cùng giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 3 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 169,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}+1}{n^{4}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}}{n^{4}+2}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{4}{\\sqrt[3]{n^{3}+1}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{4}{n}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 2 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 170,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{3}+3}}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+2}{n^{2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+4}{n^{3}\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Tách \\(n^{3/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Mẫu bằng \\(n^{7/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Chia từng hạng ở tử cho mẫu được hai lũy thừa nghịch đảo cùng giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 0 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 171,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+4}{n^{2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+2}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}}{n^{3}+4}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi cuối. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nVậy có 0 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 172,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2}{\\sqrt[3]{n^{4}+2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{2}+1}}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}+3}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{2}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nVậy có 2 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 173,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+2}{n^{2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}+1}{n^{3}\\sqrt n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n+2}}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Mẫu bằng \\(n^{7/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 3 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 174,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}}{n^{4}+3}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{3}{\\sqrt[3]{n+2}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+4}{n^{2}\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{1/3}\\). Độ lớn tương đương \\(\\frac{3}{n^{1/3}}\\). Vì \\(1/3\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Mẫu bằng \\(n^{5/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 1 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 175,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{3}{\\sqrt[3]{n+1}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n+4}}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt n+1}{n^{2}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{1/3}\\). Độ lớn tương đương \\(\\frac{3}{n^{1/3}}\\). Vì \\(1/3\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{5/2}}\\). Vì \\(5/2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 1 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 176,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+4}{n^{4}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{1}{\\sqrt[3]{n^{2}+3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}}{n^{4}+2}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{2/3}\\). Độ lớn tương đương \\(\\frac{1}{n^{2/3}}\\). Vì \\(2/3\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 1 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 177,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{4}{\\sqrt[3]{n^{3}+1}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+3}{n^{4}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n+3}}{n^{2}}\\)?",
+    "matrix": null,
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{4}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 1 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 178,
+    "type": "series_count_absolute",
+    "question": "Có bao nhiêu chuỗi hội tụ tuyệt đối trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{3}{\\sqrt[3]{n^{4}+2}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n+3}{n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+4}{n^{3}\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{3}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi cuối. Mẫu bằng \\(n^{7/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{3/2}}\\). Vì \\(3/2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 2 chuỗi hội tụ tuyệt đối.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 179,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{2}}{n^{4}+1}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{4}{\\sqrt[3]{n^{4}+3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n+4}}{n}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Giữ lũy thừa bậc cao nhất ở mẫu. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{4}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nVậy có 0 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 180,
+    "type": "series_count_convergent",
+    "question": "Có bao nhiêu chuỗi hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n+3}{n\\sqrt n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{3}{\\sqrt[3]{n^{4}+3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{2}+4}}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Mẫu bằng \\(n^{3/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n^{4/3}\\). Độ lớn tương đương \\(\\frac{3}{n^{4/3}}\\). Vì \\(4/3>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nVậy có 2 chuỗi hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 181,
+    "type": "series_count_conditional",
+    "question": "Có bao nhiêu chuỗi bán hội tụ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{2}+1}}{n}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{4}{\\sqrt[3]{n^{3}+3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+2}{n^{3}\\sqrt n}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": "2",
+    "solution": "Chuỗi đầu. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi thứ hai. Khi n tăng, mẫu tương đương \\(n\\). Độ lớn tương đương \\(\\frac{4}{n}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Mẫu bằng \\(n^{7/2}\\). So sánh với hạng bậc cao nhất ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Chia từng hạng ở tử cho mẫu được hai lũy thừa nghịch đảo cùng giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 2 chuỗi bán hội tụ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 182,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{3}+3}{n^{3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{\\sqrt{n+1}}{n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{2}{\\sqrt[3]{n^{2}+1}}\\)?",
+    "matrix": null,
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "correct": "3",
+    "solution": "Chuỗi đầu. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(1\\). Số hạng không tiến về 0 nên chuỗi phân kỳ.\nChuỗi thứ hai. Tách \\(n^{1/2}\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Vì \\(1/2\\le1\\), chuỗi dương phân kỳ.\nChuỗi cuối. Khi n tăng, mẫu tương đương \\(n^{2/3}\\). Độ lớn tương đương \\(\\frac{2}{n^{2/3}}\\). Vì \\(2/3\\le1\\), chuỗi dương phân kỳ.\nVậy có 3 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 183,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{2}{\\sqrt[3]{n+1}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt n+2}{n}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n^{3}+2}{n^{4}}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": "1",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{1/3}\\). Độ lớn tương đương \\(\\frac{2}{n^{1/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/3\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Viết \\(\\sqrt n=n^{1/2}\\) rồi chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n^{1/2}}\\). Cả hai phần của độ lớn đều giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/2\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Vì \\(1\\le1\\), chuỗi dương phân kỳ.\nVậy có 1 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
+  },
+  {
+    "id": 184,
+    "type": "series_count_divergent",
+    "question": "Có bao nhiêu chuỗi phân kỳ trong ba chuỗi \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{4}{\\sqrt[3]{n+3}}\\), \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{\\sqrt{n^{2}+2}}{n^{3}}\\) và \\(\\displaystyle\\sum_{n=1}^{\\infty}(-1)^n\\frac{n^{2}+4}{n^{3}}\\)?",
+    "matrix": null,
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct": "0",
+    "solution": "Chuỗi đầu. Khi n tăng, mẫu tương đương \\(n^{1/3}\\). Độ lớn tương đương \\(\\frac{4}{n^{1/3}}\\). Mẫu tăng nên độ lớn giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1/3\\le1\\). Do đó chuỗi bán hội tụ.\nChuỗi thứ hai. Tách \\(n\\) khỏi căn ở tử. Độ lớn tương đương \\(\\frac{1}{n^{2}}\\). Vì \\(2>1\\), chuỗi trị tuyệt đối hội tụ.\nChuỗi cuối. Chia từng hạng ở tử cho mẫu. Độ lớn tương đương \\(\\frac{1}{n}\\). Độ lớn là tổng hai lũy thừa nghịch đảo giảm về 0. Chuỗi luân phiên hội tụ theo Leibniz, còn chuỗi trị tuyệt đối phân kỳ vì \\(1\\le1\\). Do đó chuỗi bán hội tụ.\nVậy có 0 chuỗi phân kỳ.",
+    "quick": "So sánh độ lớn với \\(1/n^p\\). Với chuỗi luân phiên, xét thêm tiêu chuẩn Leibniz khi cần.",
+    "casio": "Không cần máy tính.",
+    "difficulty": 2,
+    "topic": "Chuỗi số – Phân loại hội tụ"
   }
 ]

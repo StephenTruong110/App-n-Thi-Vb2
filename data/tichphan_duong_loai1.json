@@ -1006,5 +1006,185 @@
     "casio": "Không cần CASIO.",
     "difficulty": 2,
     "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 57,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L x\\,ds\\), trong đó \\(L\\) là cung parabol \\(y=x^2\\) nối \\(A(-1,1)\\) với \\(B(2,4)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{5\\sqrt{5}+17\\sqrt{17}}{12}\\)",
+      "\\(\\dfrac{-5\\sqrt{5}+17\\sqrt{17}}{6}\\)",
+      "\\(\\dfrac{-5\\sqrt{5}+17\\sqrt{17}}{12}\\)",
+      "\\(\\dfrac{-1+17\\sqrt{17}}{12}\\)"
+    ],
+    "correct": "\\(\\dfrac{-5\\sqrt{5}+17\\sqrt{17}}{12}\\)",
+    "solution": "Trên cung đã cho, \\(y'=2x\\) nên \\(ds=\\sqrt{1+4x^2}\\,dx\\) khi lấy \\(x\\) tăng từ \\(-1\\) đến \\(2\\).\nTa có \\(I=\\int_{-1}^2 x\\sqrt{1+4x^2}\\,dx=\\left[\\frac{(1+4x^2)^{3/2}}{12}\\right]_{-1}^2=\\frac{17\\sqrt{17}-5\\sqrt5}{12}\\).",
+    "quick": "Hàm dưới dấu tích phân theo \\(x\\) là hàm lẻ. Phần trên \\([-1,1]\\) triệt tiêu nên chỉ cần tính trên \\([1,2]\\).",
+    "casio": "Tính \\(\\int_1^2 X\\sqrt{1+4X^2}\\,dX\\) rồi đối chiếu giá trị gần đúng.",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 58,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L 2y\\,ds\\), với \\(L\\) là cung parabol \\(x=\\dfrac{y^2}{2}\\) từ \\(O(0,0)\\) đến \\(A(2,2)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{2\\left(-1+5\\sqrt{5}\\right)}{3}\\)",
+      "\\(\\dfrac{-1+5\\sqrt{5}}{3}\\)",
+      "\\(\\dfrac{10\\sqrt{5}}{3}\\)",
+      "\\(4\\sqrt{5}\\)"
+    ],
+    "correct": "\\(\\dfrac{2\\left(-1+5\\sqrt{5}\\right)}{3}\\)",
+    "solution": "Chọn \\(y\\) làm biến tích phân. Vì \\(dx/dy=y\\) nên \\(ds=\\sqrt{1+y^2}\\,dy\\).\nĐặt \\(u=1+y^2\\), \\(du=2y\\,dy\\). Ta được \\(I=\\int_1^5\\sqrt u\\,du=\\frac{2}{3}(5\\sqrt5-1)\\).",
+    "quick": "Viết \\(x\\) theo \\(y\\) giúp xuất hiện ngay thừa số \\(2y\\,dy\\) cần cho phép đổi biến.",
+    "casio": "Tính \\(\\int_0^2 2X\\sqrt{1+X^2}\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 59,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L\\sqrt{1+4y}\\,ds\\), trong đó \\(L\\) là phần đồ thị \\(y=x^2\\) giữa \\(A(-1,1)\\) và \\(B(2,4)\\).",
+    "matrix": null,
+    "options": [
+      "\\(9\\)",
+      "\\(12\\)",
+      "\\(13\\)",
+      "\\(15\\)"
+    ],
+    "correct": "\\(15\\)",
+    "solution": "Vì \\(y=x^2\\) nên \\(\\sqrt{1+4y}=\\sqrt{1+4x^2}\\) và \\(ds=\\sqrt{1+4x^2}\\,dx\\).\nDo đó \\(I=\\int_{-1}^2(1+4x^2)\\,dx=\\left[x+\\frac{4x^3}{3}\\right]_{-1}^2=15\\).",
+    "quick": "Hai căn giống nhau nhân lại thành \\(1+4x^2\\).",
+    "casio": "Tính \\(\\int_{-1}^2(1+4X^2)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 60,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L\\dfrac{x^2+y}{\\sqrt{1+4x^2}}\\,ds\\), với \\(L\\) là cung \\(y=x^2+1\\) nối \\(A(-1,2)\\) với \\(B(2,5)\\).",
+    "matrix": null,
+    "options": [
+      "\\(6\\)",
+      "\\(9\\)",
+      "\\(12\\)",
+      "\\(7\\)"
+    ],
+    "correct": "\\(9\\)",
+    "solution": "Chọn \\(x\\) tăng từ \\(-1\\) đến \\(2\\). Ta có \\(ds=\\sqrt{1+4x^2}\\,dx\\), nên căn ở mẫu được khử.\nThay \\(y=x^2+1\\), suy ra \\(I=\\int_{-1}^2(2x^2+1)\\,dx=\\left[\\frac{2x^3}{3}+x\\right]_{-1}^2=9\\).",
+    "quick": "Rút gọn với \\(ds\\) trước khi tích phân. Nhớ giữ số hạng \\(1\\) khi thay \\(y\\).",
+    "casio": "Tính \\(\\int_{-1}^2(2X^2+1)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 61,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L\\lvert x\\rvert\\,ds\\), với \\(L\\) là cung parabol \\(y=1-x^2\\) nối \\(A(-1,0)\\) và \\(B(1,0)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{-1+5\\sqrt{5}}{6}\\)",
+      "\\(0\\)",
+      "\\(\\dfrac{-1+5\\sqrt{5}}{12}\\)",
+      "\\(\\dfrac{1+5\\sqrt{5}}{6}\\)"
+    ],
+    "correct": "\\(\\dfrac{-1+5\\sqrt{5}}{6}\\)",
+    "solution": "Ta có \\(ds=\\sqrt{1+4x^2}\\,dx\\). Hàm \\(\\lvert x\\rvert\\sqrt{1+4x^2}\\) chẵn nên hai nửa cung đóng góp bằng nhau.\nSuy ra \\(I=2\\int_0^1 x\\sqrt{1+4x^2}\\,dx=\\left[\\frac{(1+4x^2)^{3/2}}{6}\\right]_0^1=\\frac{5\\sqrt5-1}{6}\\).",
+    "quick": "Dấu giá trị tuyệt đối làm cho hai phần tích phân cùng dấu.",
+    "casio": "Tính \\(2\\int_0^1 X\\sqrt{1+4X^2}\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 62,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L xy\\,ds\\), với \\(L\\) là cung tròn \\(x^2+y^2=4\\) nằm trong góc phần tư thứ nhất.",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(8\\)",
+      "\\(4\\)",
+      "\\(\\pi\\)"
+    ],
+    "correct": "\\(4\\)",
+    "solution": "Đặt \\(x=2\\cos t\\), \\(y=2\\sin t\\), \\(0\\le t\\le\\pi/2\\). Khi đó \\(ds=2\\,dt\\).\nVậy \\(I=8\\int_0^{\\pi/2}\\sin t\\cos t\\,dt=\\left[4\\sin^2 t\\right]_0^{\\pi/2}=4\\).",
+    "quick": "Bán kính \\(2\\) xuất hiện trong cả \\(x\\), \\(y\\) và \\(ds\\).",
+    "casio": "Chọn RAD và tính \\(\\int_0^{\\pi/2}8\\sin X\\cos X\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 63,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L(x^2+y)\\,ds\\), với \\(L\\) là nửa đường tròn \\(x^2+y^2=4\\), \\(y\\ge0\\).",
+    "matrix": null,
+    "options": [
+      "\\(4\\pi\\)",
+      "\\(4\\left(2+\\pi\\right)\\)",
+      "\\(2\\left(2+\\pi\\right)\\)",
+      "\\(4\\left(-2+\\pi\\right)\\)"
+    ],
+    "correct": "\\(4\\left(2+\\pi\\right)\\)",
+    "solution": "Đặt \\(x=2\\cos t\\), \\(y=2\\sin t\\), \\(0\\le t\\le\\pi\\). Khi đó \\(ds=2\\,dt\\).\nTa được \\(I=\\int_0^\\pi(8\\cos^2t+4\\sin t)\\,dt=8\\cdot\\frac{\\pi}{2}+4\\cdot2=4\\pi+8\\).",
+    "quick": "Trên nửa đường tròn phía trên, \\(y\\) không âm nên phần tích phân của \\(y\\) không triệt tiêu.",
+    "casio": "Chọn RAD và tính \\(\\int_0^\\pi(8\\cos^2 X+4\\sin X)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 64,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L(x+y)\\,ds\\), trong đó \\(L\\) là toàn bộ biên tam giác \\(OAB\\) với \\(O(0,0)\\), \\(A(1,0)\\), \\(B(0,1)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\sqrt{2}\\)",
+      "\\(2\\)",
+      "\\(\\sqrt{2}+2\\)",
+      "\\(1+\\sqrt{2}\\)"
+    ],
+    "correct": "\\(1+\\sqrt{2}\\)",
+    "solution": "Trên \\(OA\\) và \\(OB\\), hai tích phân lần lượt là \\(\\int_0^1 x\\,dx=\\frac12\\) và \\(\\int_0^1 y\\,dy=\\frac12\\).\nTrên \\(AB\\), ta có \\(x+y=1\\) và độ dài cạnh là \\(\\sqrt2\\). Vậy \\(I=\\frac12+\\frac12+\\sqrt2=1+\\sqrt2\\).",
+    "quick": "Tích phân loại 1 không phụ thuộc chiều đi. Trên đoạn có hàm không đổi, lấy giá trị hàm nhân độ dài đoạn.",
+    "casio": "Tính \\(1/2+1/2+\\sqrt2\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 65,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L xy\\,ds\\), với \\(L\\) là biên tam giác có các đỉnh \\(O(0,0)\\), \\(A(3,0)\\), \\(B(0,4)\\).",
+    "matrix": null,
+    "options": [
+      "\\(2\\)",
+      "\\(6\\)",
+      "\\(10\\)",
+      "\\(12\\)"
+    ],
+    "correct": "\\(10\\)",
+    "solution": "Trên hai cạnh trùng với các trục tọa độ, \\(xy=0\\). Trên \\(AB\\), đặt \\(x=3(1-t)\\), \\(y=4t\\), \\(0\\le t\\le1\\). Khi đó \\(ds=5\\,dt\\).\nVậy \\(I=60\\int_0^1(t-t^2)\\,dt=60\\left(\\frac12-\\frac13\\right)=10\\).",
+    "quick": "Chỉ cạnh huyền đóng góp vào tích phân. Độ dài cạnh này bằng \\(5\\).",
+    "casio": "Tính \\(60\\int_0^1(X-X^2)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
+  },
+  {
+    "id": 66,
+    "type": "line_integral_type1",
+    "question": "Tính \\(I=\\int_L x^2\\,ds\\), với \\(L\\) là biên tam giác \\(OAB\\) có \\(O(0,0)\\), \\(A(2,0)\\) và \\(B(2,2)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{8\\left(\\sqrt{2}+4\\right)}{3}\\)",
+      "\\(\\dfrac{8\\left(1+\\sqrt{2}\\right)}{3}\\)",
+      "\\(\\dfrac{8\\left(4-\\sqrt{2}\\right)}{3}\\)",
+      "\\(\\dfrac{32}{3}\\)"
+    ],
+    "correct": "\\(\\dfrac{8\\left(\\sqrt{2}+4\\right)}{3}\\)",
+    "solution": "Trên \\(OA\\), tích phân bằng \\(\\int_0^2x^2\\,dx=8/3\\). Trên \\(AB\\), \\(x=2\\) nên tích phân bằng \\(4\\cdot2=8\\).\nTrên \\(OB\\), \\(y=x\\) nên tích phân bằng \\(\\sqrt2\\int_0^2 x^2\\,dx=8\\sqrt2/3\\). Cộng lại được \\(I=\\frac{32+8\\sqrt2}{3}\\).",
+    "quick": "Cạnh đứng có \\(dx=0\\) nhưng \\(ds\\) vẫn khác không. Trên cạnh đó \\(x^2\\) luôn bằng \\(4\\).",
+    "casio": "Tính \\(8/3+8+8\\sqrt2/3\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 1"
   }
 ]

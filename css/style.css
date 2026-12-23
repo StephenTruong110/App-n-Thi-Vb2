@@ -927,3 +927,17 @@ html.dark   { --ref-axis:#6b7086; }
 .essay-de-tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
 .de-tag-nhom { background:var(--acc-lt); color:var(--accent); }
 .de-tag-dang { background:var(--amber-lt); color:var(--amber); }
+/* Ghim thanh Trước / Tiếp theo ở đáy màn hình luyện tập */
+#screen-practice .nav-row {
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 720px;
+  z-index: 20;
+  box-shadow: 0 4px 16px rgba(0,0,0,.12);
+}
+#screen-practice .wrap {
+  padding-bottom: 100px; /* để nội dung cuối không bị thanh che */
+}

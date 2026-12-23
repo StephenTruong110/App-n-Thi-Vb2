@@ -1762,5 +1762,887 @@
     "casio": "Không cần CASIO.",
     "difficulty": 1,
     "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 99,
+    "type": "line_work",
+    "question": "Một chất điểm đi đúng một vòng trên đường tròn bán kính \\(R=\\sqrt{2}\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(10\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(30^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(5\\sqrt{6}\\pi\\,\\mathrm{J}\\)",
+      "\\(20\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\sqrt{6}\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\sqrt{2}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(10\\sqrt{6}\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=2\\sqrt{2}\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=10\\cos 30^\\circ=10\\cdot \\dfrac{\\sqrt{3}}{2}=5\\sqrt{3}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=5\\sqrt{3}\\cdot 2\\sqrt{2}\\pi=10\\sqrt{6}\\pi\\,\\mathrm{J}\\).",
+    "quick": "Dùng \\(\\cos30^\\circ=\\frac{\\sqrt3}{2}\\) và \\(\\sqrt2\\cdot\\sqrt3=\\sqrt6\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(10\\times\\cos(30)\\times 2\\sqrt{2}\\pi\\), được \\(10\\sqrt{6}\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 100,
+    "type": "line_work",
+    "question": "Chất điểm \\(M\\) đi đúng một vòng trên đường tròn bán kính \\(R=3\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(4\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(60^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(12\\pi\\,\\mathrm{J}\\)",
+      "\\(24\\pi\\,\\mathrm{J}\\)",
+      "\\(6\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\sqrt{3}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(12\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=6\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=4\\cos 60^\\circ=4\\cdot \\dfrac{1}{2}=2\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=2\\cdot 6\\pi=12\\pi\\,\\mathrm{J}\\).",
+    "quick": "Chỉ một nửa độ lớn của lực góp vào công vì \\(\\cos60^\\circ=\\frac12\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(4\\times\\cos(60)\\times 6\\pi\\), được \\(12\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 101,
+    "type": "line_work",
+    "question": "Một vật nhỏ chuyển động đúng một vòng trên đường tròn bán kính \\(R=2\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(5\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(45^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(20\\pi\\,\\mathrm{J}\\)",
+      "\\(5\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\sqrt{2}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(10\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=4\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=5\\cos 45^\\circ=5\\cdot \\dfrac{\\sqrt{2}}{2}=\\dfrac{5\\sqrt{2}}{2}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\dfrac{5\\sqrt{2}}{2}\\cdot 4\\pi=10\\sqrt{2}\\pi\\,\\mathrm{J}\\).",
+    "quick": "Nhân chu vi với thành phần tiếp tuyến \\(5\\cos45^\\circ=\\frac{5\\sqrt2}{2}\\) N.",
+    "casio": "Chọn chế độ DEG. Tính \\(5\\times\\cos(45)\\times 4\\pi\\), được \\(10\\sqrt{2}\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 102,
+    "type": "line_work",
+    "question": "Một chất điểm đi đúng một vòng trên đường tròn bán kính \\(R=\\sqrt{3}\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(8\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(30^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(8\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+      "\\(24\\pi\\,\\mathrm{J}\\)",
+      "\\(16\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(24\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=2\\sqrt{3}\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=8\\cos 30^\\circ=8\\cdot \\dfrac{\\sqrt{3}}{2}=4\\sqrt{3}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=4\\sqrt{3}\\cdot 2\\sqrt{3}\\pi=24\\pi\\,\\mathrm{J}\\).",
+    "quick": "Hai thừa số \\(\\sqrt3\\) từ bán kính và từ \\(\\cos30^\\circ\\) cho tích bằng \\(3\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(8\\times\\cos(30)\\times 2\\sqrt{3}\\pi\\), được \\(24\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 103,
+    "type": "line_work",
+    "question": "Chất điểm \\(M\\) đi đúng một vòng trên đường tròn đường kính \\(D=8\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(3\\,\\mathrm{N}\\) và luôn cùng chiều chuyển động. Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(48\\pi\\,\\mathrm{J}\\)",
+      "\\(24\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(24\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=\\pi D=8\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=3\\cos 0^\\circ=3\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=3\\cdot 8\\pi=24\\pi\\,\\mathrm{J}\\).",
+    "quick": "Lực cùng chiều chuyển động nên chỉ cần nhân độ lớn của lực với \\(\\pi D\\).",
+    "casio": "Có thể tính nhẩm với \\(\\cos 0^\\circ=1\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 104,
+    "type": "line_work",
+    "question": "Một vật nhỏ chuyển động đúng một vòng trên đường tròn bán kính \\(R=5\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(7\\,\\mathrm{N}\\) và luôn vuông góc với tiếp tuyến của quỹ đạo. Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(70\\pi\\,\\mathrm{J}\\)",
+      "\\(35\\pi\\,\\mathrm{J}\\)",
+      "\\(-70\\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(0\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=10\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=7\\cos 90^\\circ=0\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=0\\cdot 10\\pi=0\\,\\mathrm{J}\\).",
+    "quick": "Lực vuông góc với vận tốc tại mọi điểm nên công trên từng đoạn nhỏ đều bằng không.",
+    "casio": "Có thể tính nhẩm với \\(\\cos 90^\\circ=0\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 105,
+    "type": "line_work",
+    "question": "Một chất điểm đi đúng một vòng trên đường tròn bán kính \\(R=2\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(6\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(120^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(-12\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\pi\\,\\mathrm{J}\\)",
+      "\\(-24\\pi\\,\\mathrm{J}\\)",
+      "\\(-6\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-12\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=4\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=6\\cos 120^\\circ=6\\cdot \\left(-\\dfrac{1}{2}\\right)=-3\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\left(-3\\right)\\cdot 4\\pi=-12\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc tù cho công âm. Dùng \\(\\cos120^\\circ=-\\frac12\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(6\\times\\cos(120)\\times 4\\pi\\), được \\(-12\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 106,
+    "type": "line_work",
+    "question": "Chất điểm \\(M\\) đi đúng một vòng trên đường tròn bán kính \\(R=\\sqrt{2}\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(4\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(135^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(8\\pi\\,\\mathrm{J}\\)",
+      "\\(-4\\pi\\,\\mathrm{J}\\)",
+      "\\(-8\\pi\\,\\mathrm{J}\\)",
+      "\\(-8\\sqrt{2}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-8\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=2\\sqrt{2}\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=4\\cos 135^\\circ=4\\cdot \\left(-\\dfrac{\\sqrt{2}}{2}\\right)=-2\\sqrt{2}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\left(-2\\sqrt{2}\\right)\\cdot 2\\sqrt{2}\\pi=-8\\pi\\,\\mathrm{J}\\).",
+    "quick": "Dùng \\(\\cos135^\\circ=-\\frac{\\sqrt2}{2}\\). Hai thừa số \\(\\sqrt2\\) triệt tiêu mẫu \\(2\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(4\\times\\cos(135)\\times 2\\sqrt{2}\\pi\\), được \\(-8\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 107,
+    "type": "line_work",
+    "question": "Một vật nhỏ chuyển động đúng một vòng trên đường tròn đường kính \\(D=6\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(2\\,\\mathrm{N}\\) và luôn ngược chiều chuyển động. Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(12\\pi\\,\\mathrm{J}\\)",
+      "\\(-6\\pi\\,\\mathrm{J}\\)",
+      "\\(-24\\pi\\,\\mathrm{J}\\)",
+      "\\(-12\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-12\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=\\pi D=6\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=2\\cos 180^\\circ=-2\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\left(-2\\right)\\cdot 6\\pi=-12\\pi\\,\\mathrm{J}\\).",
+    "quick": "Lực ngược chiều chuyển động nên \\(W=-F\\pi D\\).",
+    "casio": "Có thể tính nhẩm với \\(\\cos 180^\\circ=-1\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 108,
+    "type": "line_work",
+    "question": "Một chất điểm đi đúng một vòng trên đường tròn bán kính \\(R=1\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(10\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(150^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(-10\\pi\\,\\mathrm{J}\\)",
+      "\\(-10\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+      "\\(-20\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-10\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\pi R=2\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=10\\cos 150^\\circ=10\\cdot \\left(-\\dfrac{\\sqrt{3}}{2}\\right)=-5\\sqrt{3}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\left(-5\\sqrt{3}\\right)\\cdot 2\\pi=-10\\sqrt{3}\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc \\(150^\\circ\\) bù với \\(30^\\circ\\) nên hai giá trị cosin đối nhau.",
+    "casio": "Chọn chế độ DEG. Tính \\(10\\times\\cos(150)\\times 2\\pi\\), được \\(-10\\sqrt{3}\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 109,
+    "type": "line_work",
+    "question": "Chất điểm \\(M\\) đi nửa vòng trên đường tròn bán kính \\(R=4\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(5\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(60^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(20\\pi\\,\\mathrm{J}\\)",
+      "\\(5\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\pi\\,\\mathrm{J}\\)",
+      "\\(10\\sqrt{3}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(10\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=\\pi R=4\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=5\\cos 60^\\circ=5\\cdot \\dfrac{1}{2}=\\dfrac{5}{2}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\dfrac{5}{2}\\cdot 4\\pi=10\\pi\\,\\mathrm{J}\\).",
+    "quick": "Nửa vòng có độ dài \\(\\pi R\\). Thành phần lực theo hướng chuyển động bằng \\(F/2\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(5\\times\\cos(60)\\times 4\\pi\\), được \\(10\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 110,
+    "type": "line_work",
+    "question": "Một vật nhỏ chuyển động nửa vòng trên đường tròn đường kính \\(D=6\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(4\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(30^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(6\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+      "\\(6\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(6\\sqrt{3}\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=\\dfrac{\\pi D}{2}=3\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=4\\cos 30^\\circ=4\\cdot \\dfrac{\\sqrt{3}}{2}=2\\sqrt{3}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=2\\sqrt{3}\\cdot 3\\pi=6\\sqrt{3}\\pi\\,\\mathrm{J}\\).",
+    "quick": "Dùng độ dài nửa đường tròn \\(\\pi D/2\\) rồi nhân với \\(F\\cos30^\\circ\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(4\\times\\cos(30)\\times 3\\pi\\), được \\(6\\sqrt{3}\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 111,
+    "type": "line_work",
+    "question": "Một chất điểm đi một phần tư vòng trên đường tròn bán kính \\(R=6\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(8\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(45^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(24\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+      "\\(24\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+      "\\(6\\sqrt{2}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(12\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=\\dfrac{\\pi R}{2}=3\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=8\\cos 45^\\circ=8\\cdot \\dfrac{\\sqrt{2}}{2}=4\\sqrt{2}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=4\\sqrt{2}\\cdot 3\\pi=12\\sqrt{2}\\pi\\,\\mathrm{J}\\).",
+    "quick": "Một phần tư đường tròn dài \\(\\pi R/2\\). Nhân độ dài này với \\(8\\cos45^\\circ\\).",
+    "casio": "Chọn chế độ DEG. Tính \\(8\\times\\cos(45)\\times 3\\pi\\), được \\(12\\sqrt{2}\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 112,
+    "type": "line_work",
+    "question": "Chất điểm \\(M\\) đi dọc theo một cung tròn bán kính \\(R=3\\,\\mathrm{m}\\) có góc ở tâm \\(120^\\circ\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(9\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(60^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(18\\pi\\,\\mathrm{J}\\)",
+      "\\(27\\pi\\,\\mathrm{J}\\)",
+      "\\(9\\pi\\,\\mathrm{J}\\)",
+      "\\(9\\sqrt{3}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(9\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=\\dfrac{120^\\circ}{360^\\circ}\\cdot 2\\pi R=2\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=9\\cos 60^\\circ=9\\cdot \\dfrac{1}{2}=\\dfrac{9}{2}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\dfrac{9}{2}\\cdot 2\\pi=9\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc ở tâm \\(120^\\circ\\) dùng để tính độ dài cung. Góc \\(60^\\circ\\) dùng để chiếu lực lên tiếp tuyến.",
+    "casio": "Chọn chế độ DEG. Tính \\(9\\times\\cos(60)\\times 2\\pi\\), được \\(9\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 113,
+    "type": "line_work",
+    "question": "Một vật nhỏ chuyển động hai vòng liên tiếp cùng chiều trên đường tròn bán kính \\(R=2\\,\\mathrm{m}\\). Lực \\(\\vec F\\) có độ lớn không đổi \\(5\\,\\mathrm{N}\\) và luôn tạo với vectơ tiếp tuyến theo chiều chuyển động một góc \\(120^\\circ\\). Tính công của lực \\(\\vec F\\) trên quãng đường đó.",
+    "matrix": null,
+    "options": [
+      "\\(-20\\pi\\,\\mathrm{J}\\)",
+      "\\(-10\\pi\\,\\mathrm{J}\\)",
+      "\\(20\\pi\\,\\mathrm{J}\\)",
+      "\\(-40\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-20\\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường đi được là \\(s=2\\cdot 2\\pi R=8\\pi\\,\\mathrm{m}\\).\nThành phần của lực theo chiều chuyển động là \\(F_t=F\\cos\\alpha=5\\cos 120^\\circ=5\\cdot \\left(-\\dfrac{1}{2}\\right)=-\\dfrac{5}{2}\\,\\mathrm{N}\\).\nVì \\(F_t\\) không đổi nên \\(W=\\int_C\\vec F\\cdot d\\vec r=\\int_C F_t\\,ds=F_t s=\\left(-\\dfrac{5}{2}\\right)\\cdot 8\\pi=-20\\pi\\,\\mathrm{J}\\).",
+    "quick": "Mỗi vòng lực sinh công âm. Đi hai vòng cùng chiều thì công gấp đôi công của một vòng.",
+    "casio": "Chọn chế độ DEG. Tính \\(5\\times\\cos(120)\\times 8\\pi\\), được \\(-20\\pi\\,\\mathrm{J}\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 114,
+    "type": "line_work",
+    "question": "Một chất điểm đi nửa vòng tròn bán kính \\(2\\,\\mathrm{m}\\). Lực kéo có độ lớn \\(10\\,\\mathrm{N}\\), luôn hợp với bán kính hướng ra ngoài một góc \\(30^\\circ\\) và có thành phần tiếp tuyến cùng chiều chuyển động. Tính công của lực kéo.",
+    "matrix": null,
+    "options": [
+      "\\(10 \\sqrt{3} \\pi\\,\\mathrm{J}\\)",
+      "\\(10 \\pi\\,\\mathrm{J}\\)",
+      "\\(20 \\pi\\,\\mathrm{J}\\)",
+      "\\(5 \\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(10 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Bán kính vuông góc với tiếp tuyến nên góc giữa lực và hướng chuyển động là \\(\\alpha=90^\\circ-30^\\circ=60^\\circ\\).\nNửa vòng dài \\(s=\\pi R=2\\pi\\,\\mathrm{m}\\). Do đó \\(W=Fs\\cos\\alpha=10\\cdot 2\\pi\\cdot\\frac12=10\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc cho theo bán kính nên lấy \\(F_t=F\\sin30^\\circ\\). Dấu dương do lực kéo xuôi chiều.",
+    "casio": "Chọn DEG và tính \\(10\\times 2\\pi\\times\\sin(30^\\circ)\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 115,
+    "type": "line_work",
+    "question": "Một xe chạy hết một phần tư đường tròn bán kính \\(4\\,\\mathrm{m}\\). Một lực tác dụng trong mặt phẳng quỹ đạo có độ lớn \\(13\\,\\mathrm{N}\\). Thành phần hướng tâm có độ lớn \\(5\\,\\mathrm{N}\\), thành phần tiếp tuyến luôn cùng chiều xe chạy. Tính công của lực này.",
+    "matrix": null,
+    "options": [
+      "\\(26 \\pi\\,\\mathrm{J}\\)",
+      "\\(10 \\pi\\,\\mathrm{J}\\)",
+      "\\(48 \\pi\\,\\mathrm{J}\\)",
+      "\\(24 \\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(24 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Hai thành phần vuông góc nên \\(F_t=\\sqrt{13^2-5^2}=12\\,\\mathrm{N}\\). Thành phần hướng tâm không sinh công.\nCung đường dài \\(s=\\frac14\\cdot 2\\pi\\cdot4=2\\pi\\,\\mathrm{m}\\). Vậy \\(W=F_t s=12\\cdot2\\pi=24\\pi\\,\\mathrm{J}\\).",
+    "quick": "Chỉ thành phần dọc tiếp tuyến góp vào công. Dùng định lý Pythagore để tìm thành phần đó.",
+    "casio": "Tính \\(\\sqrt{13^2-5^2}\\times 2\\pi\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 116,
+    "type": "line_work",
+    "question": "Một vật đi đúng một vòng trên đường tròn bán kính \\(3\\,\\mathrm{m}\\). Trong suốt hành trình, một lực có độ lớn \\(4\\,\\mathrm{N}\\) luôn hướng về phía Đông. Công của riêng lực này bằng bao nhiêu?",
+    "matrix": null,
+    "options": [
+      "\\(0\\,\\mathrm{J}\\)",
+      "\\(12 \\pi\\,\\mathrm{J}\\)",
+      "\\(24 \\pi\\,\\mathrm{J}\\)",
+      "\\(24\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(0\\,\\mathrm{J}\\)",
+    "solution": "Chọn trục \\(Ox\\) hướng về phía Đông. Khi đó \\(\\vec F=(4,0)\\) và \\(W=\\int_C 4\\,dx=4(x_B-x_A)\\).\nVật trở về điểm đầu nên \\(x_B=x_A\\). Công bằng \\(0\\,\\mathrm{J}\\).",
+    "quick": "Lực giữ nguyên hướng trong không gian. Góc giữa lực và tiếp tuyến thay đổi khi vật đi quanh đường tròn.",
+    "casio": "Không cần máy tính. Độ dời sau một vòng bằng không.",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 117,
+    "type": "line_work",
+    "question": "Một vật đi đúng một vòng trên đường tròn bán kính \\(3\\,\\mathrm{m}\\). Lực kéo có độ lớn \\(4\\,\\mathrm{N}\\) và đổi hướng sao cho luôn hợp với chiều chuyển động một góc \\(60^\\circ\\). Công của lực kéo bằng bao nhiêu?",
+    "matrix": null,
+    "options": [
+      "\\(0\\,\\mathrm{J}\\)",
+      "\\(24 \\pi\\,\\mathrm{J}\\)",
+      "\\(12 \\pi\\,\\mathrm{J}\\)",
+      "\\(12 \\sqrt{3} \\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(12 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Tại mỗi điểm, \\(F_t=4\\cos60^\\circ=2\\,\\mathrm{N}\\). Độ dài đường đi là \\(s=2\\pi R=6\\pi\\,\\mathrm{m}\\).\nSuy ra \\(W=\\int_C F_t\\,ds=2\\cdot6\\pi=12\\pi\\,\\mathrm{J}\\).",
+    "quick": "Vật về chỗ cũ nhưng lực kéo đổi hướng theo vật. Thành phần tiếp tuyến luôn dương nên công cả vòng dương.",
+    "casio": "Chọn DEG và tính \\(4\\times\\cos(60^\\circ)\\times6\\pi\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 118,
+    "type": "line_work",
+    "question": "Trên một vòng đường tròn bán kính \\(4\\,\\mathrm{m}\\), một lực kéo sinh công \\(20\\pi\\,\\mathrm{J}\\). Lực có độ lớn không đổi và luôn hợp với hướng chuyển động một góc \\(60^\\circ\\). Tìm độ lớn của lực.",
+    "matrix": null,
+    "options": [
+      "\\(5\\,\\mathrm{N}\\)",
+      "\\(10\\,\\mathrm{N}\\)",
+      "\\(4\\,\\mathrm{N}\\)",
+      "\\(8\\,\\mathrm{N}\\)"
+    ],
+    "correct": "\\(5\\,\\mathrm{N}\\)",
+    "solution": "Quãng đường là \\(s=8\\pi\\,\\mathrm{m}\\). Từ \\(W=Fs\\cos60^\\circ\\) suy ra \\(20\\pi=F\\cdot8\\pi\\cdot\\frac12\\).\nVậy \\(F=\\frac{20\\pi}{4\\pi}=5\\,\\mathrm{N}\\).",
+    "quick": "Chia công cho quãng đường để tìm thành phần tiếp tuyến, sau đó chia tiếp cho \\(\\cos\\alpha\\).",
+    "casio": "Chọn DEG và tính \\(20\\pi\\div(8\\pi\\times\\cos(60^\\circ))\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 119,
+    "type": "line_work",
+    "question": "Một chất điểm đi một vòng tròn bán kính \\(\\sqrt3\\,\\mathrm{m}\\). Lực có độ lớn \\(4\\,\\mathrm{N}\\) và luôn hợp với hướng chuyển động một góc \\(\\alpha\\in[0^\\circ,180^\\circ]\\). Biết công của lực là \\(-12\\pi\\,\\mathrm{J}\\). Tìm \\(\\alpha\\).",
+    "matrix": null,
+    "options": [
+      "\\(30^\\circ\\)",
+      "\\(120^\\circ\\)",
+      "\\(150^\\circ\\)",
+      "\\(60^\\circ\\)"
+    ],
+    "correct": "\\(150^\\circ\\)",
+    "solution": "Ta có \\(\\cos\\alpha=\\frac{W}{F\\cdot2\\pi R}=\\frac{-12\\pi}{8\\pi\\sqrt3}=-\\frac{\\sqrt3}{2}\\).\nTrong khoảng góc đã cho, \\(\\alpha=150^\\circ\\).",
+    "quick": "Công âm nên góc phải lớn hơn \\(90^\\circ\\). Chú ý dấu khi lấy cosin ngược.",
+    "casio": "Chọn DEG và tính \\(\\arccos(-\\sqrt3/2)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 120,
+    "type": "line_work",
+    "question": "Một con trượt đi hết ba phần tư vòng tròn bán kính \\(2\\,\\mathrm{m}\\). Lực ma sát có độ lớn không đổi \\(3\\,\\mathrm{N}\\) và luôn ngược chiều trượt. Tính công của lực ma sát.",
+    "matrix": null,
+    "options": [
+      "\\(9 \\pi\\,\\mathrm{J}\\)",
+      "\\(- 12 \\pi\\,\\mathrm{J}\\)",
+      "\\(- 6 \\pi\\,\\mathrm{J}\\)",
+      "\\(- 9 \\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(- 9 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Quãng đường là \\(s=\\frac34\\cdot2\\pi\\cdot2=3\\pi\\,\\mathrm{m}\\). Ma sát ngược chiều chuyển động nên \\(F_t=-3\\,\\mathrm{N}\\).\nCông ma sát bằng \\(W=-3\\cdot3\\pi=-9\\pi\\,\\mathrm{J}\\).",
+    "quick": "Công ma sát âm. Độ lớn của công bằng lực ma sát nhân với chiều dài cung đã đi.",
+    "casio": "Tính \\(-3\\times(3/4)\\times2\\pi\\times2\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 121,
+    "type": "line_work",
+    "question": "Xe đồ chơi đi một vòng đường tròn bán kính \\(2\\,\\mathrm{m}\\). Lực kéo \\(8\\,\\mathrm{N}\\) luôn hợp với hướng chuyển động góc \\(60^\\circ\\). Lực cản \\(1\\,\\mathrm{N}\\) luôn ngược chiều chuyển động. Tính tổng công của hai lực.",
+    "matrix": null,
+    "options": [
+      "\\(16 \\pi\\,\\mathrm{J}\\)",
+      "\\(12 \\pi\\,\\mathrm{J}\\)",
+      "\\(20 \\pi\\,\\mathrm{J}\\)",
+      "\\(28 \\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(12 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Thành phần tiếp tuyến của lực kéo là \\(8\\cos60^\\circ=4\\,\\mathrm{N}\\). Lực cản có thành phần tiếp tuyến \\(-1\\,\\mathrm{N}\\).\nTổng công là \\(W=(4-1)\\cdot 2\\pi\\cdot2=12\\pi\\,\\mathrm{J}\\).",
+    "quick": "Chiếu từng lực lên tiếp tuyến rồi cộng có dấu trước khi nhân với quãng đường.",
+    "casio": "Chọn DEG và tính \\((8\\cos60^\\circ-1)\\times4\\pi\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 122,
+    "type": "line_work",
+    "question": "Vật đi đúng một vòng đường tròn bán kính \\(3\\,\\mathrm{m}\\). Lực có độ lớn \\(6\\,\\mathrm{N}\\). Trong nửa vòng đầu lực cùng chiều chuyển động, trong nửa vòng sau lực hợp với hướng chuyển động góc \\(120^\\circ\\). Tính công của lực trên cả vòng.",
+    "matrix": null,
+    "options": [
+      "\\(27 \\pi\\,\\mathrm{J}\\)",
+      "\\(18 \\pi\\,\\mathrm{J}\\)",
+      "\\(9 \\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(9 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Mỗi nửa vòng dài \\(3\\pi\\,\\mathrm{m}\\). Nửa đầu cho \\(W_1=6\\cdot3\\pi=18\\pi\\,\\mathrm{J}\\).\nNửa sau cho \\(W_2=6\\cdot3\\pi\\cos120^\\circ=-9\\pi\\,\\mathrm{J}\\). Vậy \\(W=W_1+W_2=9\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc thay đổi giữa hai chặng nên tính công riêng từng chặng rồi cộng lại.",
+    "casio": "Chọn DEG và tính \\(18\\pi(1+\\cos120^\\circ)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 123,
+    "type": "line_work",
+    "question": "Một con trượt đi từ \\(A\\) đến \\(B\\) theo một phần tư đường tròn bán kính \\(2\\,\\mathrm{m}\\) rồi quay về \\(A\\) theo đúng cung đó. Lực ma sát có độ lớn \\(2\\,\\mathrm{N}\\), luôn ngược chiều chuyển động. Tính công ma sát cả đi lẫn về.",
+    "matrix": null,
+    "options": [
+      "\\(- 4 \\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)",
+      "\\(- 2 \\pi\\,\\mathrm{J}\\)",
+      "\\(4 \\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(- 4 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Mỗi lượt dài \\(\\pi\\,\\mathrm{m}\\). Khi con trượt đổi chiều, lực ma sát cũng đổi chiều nên cả hai lượt đều có \\(F_t=-2\\,\\mathrm{N}\\).\nVậy \\(W=-2(\\pi+\\pi)=-4\\pi\\,\\mathrm{J}\\).",
+    "quick": "Hai lượt đều bị cản. Không triệt tiêu hai công chỉ vì vật quay về vị trí cũ.",
+    "casio": "Tính \\(-2\\times2\\times(2\\pi\\times2/4)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 124,
+    "type": "line_work",
+    "question": "Một vật đi theo nửa trên của đường tròn \\(x^2+y^2=4\\) từ \\(A(2,0)\\) đến \\(B(-2,0)\\). Tọa độ tính bằng mét. Lực không đổi \\(\\vec F=(3,-2)\\,\\mathrm{N}\\). Tính công của lực.",
+    "matrix": null,
+    "options": [
+      "\\(12\\,\\mathrm{J}\\)",
+      "\\(6 \\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)",
+      "\\(-12\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-12\\,\\mathrm{J}\\)",
+    "solution": "Vì vectơ lực không đổi nên \\(W=\\int_C(3\\,dx-2\\,dy)=3\\Delta x-2\\Delta y\\).\nTa có \\(\\Delta x=-2-2=-4\\) và \\(\\Delta y=0\\). Suy ra \\(W=3(-4)-2\\cdot0=-12\\,\\mathrm{J}\\).",
+    "quick": "Với vectơ lực cố định, dùng độ dời \\(\\overrightarrow{AB}\\), kể cả khi quỹ đạo cong.",
+    "casio": "Tính \\(3(-2-2)-2(0-0)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 125,
+    "type": "line_work",
+    "question": "Một kiện hàng khối lượng \\(2\\,\\mathrm{kg}\\) được đưa lên theo một máng cong dài \\(5\\,\\mathrm{m}\\), từ độ cao \\(2\\,\\mathrm{m}\\) đến \\(5\\,\\mathrm{m}\\). Lấy \\(g=10\\,\\mathrm{m/s^2}\\). Tính công của trọng lực.",
+    "matrix": null,
+    "options": [
+      "\\(60\\,\\mathrm{J}\\)",
+      "\\(-60\\,\\mathrm{J}\\)",
+      "\\(-100\\,\\mathrm{J}\\)",
+      "\\(100\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-60\\,\\mathrm{J}\\)",
+    "solution": "Chọn trục \\(Oy\\) hướng lên. Trọng lực \\(\\vec P=(0,-mg)\\) nên \\(W=-mg\\int_Cdy=-mg(y_B-y_A)\\).\nThay số được \\(W=-2\\cdot10(5-2)=-60\\,\\mathrm{J}\\).",
+    "quick": "Trọng lực hướng xuống. Khi hàng lên cao, công âm và chỉ phụ thuộc độ chênh cao.",
+    "casio": "Tính \\(-2\\times10\\times(5-2)\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 126,
+    "type": "line_work",
+    "question": "Một xe đi trên đoạn ray cong dài \\(4\\,\\mathrm{m}\\). Sau khi đi được \\(s\\) mét, lực kéo có độ lớn \\(F(s)=2+s\\) niutơn và luôn hợp với hướng chuyển động góc \\(60^\\circ\\). Tính công của lực kéo.",
+    "matrix": null,
+    "options": [
+      "\\(16\\,\\mathrm{J}\\)",
+      "\\(8\\,\\mathrm{J}\\)",
+      "\\(12\\,\\mathrm{J}\\)",
+      "\\(4\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(8\\,\\mathrm{J}\\)",
+    "solution": "Độ lớn lực thay đổi nên xét công trên từng đoạn nhỏ \\(dW=(2+s)\\cos60^\\circ\\,ds\\).\nSuy ra \\(W=\\frac12\\int_0^4(2+s)\\,ds=\\frac12[2s+s^2/2]_0^4=8\\,\\mathrm{J}\\).",
+    "quick": "Vì lực tăng tuyến tính theo quãng đường, có thể dùng lực trung bình \\((2+6)/2=4\\,\\mathrm{N}\\) rồi chiếu lên tiếp tuyến.",
+    "casio": "Tính \\(\\int_0^4(2+X)/2\\,dX\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 127,
+    "type": "line_work",
+    "question": "Một lò xo có độ cứng \\(100\\,\\mathrm{N/m}\\). Khi độ giãn là \\(x\\) mét, lực đàn hồi theo trục lò xo là \\(F_x=-100x\\) niutơn. Tính công của lực đàn hồi khi độ giãn tăng từ \\(10\\,\\mathrm{cm}\\) đến \\(30\\,\\mathrm{cm}\\).",
+    "matrix": null,
+    "options": [
+      "\\(4\\,\\mathrm{J}\\)",
+      "\\(-2\\,\\mathrm{J}\\)",
+      "\\(2\\,\\mathrm{J}\\)",
+      "\\(-4\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-4\\,\\mathrm{J}\\)",
+    "solution": "Đổi hai độ giãn sang mét được \\(x_1=0{,}1\\) và \\(x_2=0{,}3\\). Lực đàn hồi ngược chiều kéo giãn.\nTa có \\(W=\\int_{0{,}1}^{0{,}3}(-100x)\\,dx=-50(0{,}3^2-0{,}1^2)=-4\\,\\mathrm{J}\\).",
+    "quick": "Đề hỏi công của lò xo. Giữ dấu âm và lấy hiệu hai bình phương độ giãn.",
+    "casio": "Tính \\(-50(0{,}3^2-0{,}1^2)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 128,
+    "type": "line_work",
+    "question": "Một hạt đi thẳng từ \\(O(0,0)\\) đến \\(A(2,4)\\) trong trường lực \\(\\vec F(x,y)=(y,x)\\). Tọa độ tính bằng mét, lực tính bằng niutơn. Tính công của trường lực.",
+    "matrix": null,
+    "options": [
+      "\\(8\\,\\mathrm{J}\\)",
+      "\\(4\\,\\mathrm{J}\\)",
+      "\\(12\\,\\mathrm{J}\\)",
+      "\\(16\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(8\\,\\mathrm{J}\\)",
+    "solution": "Trên đoạn thẳng \\(OA\\) ta có \\(y=2x\\), \\(dy=2\\,dx\\) và \\(0\\le x\\le2\\).\nCông bằng \\(W=\\int_C(y\\,dx+x\\,dy)=\\int_0^2(2x+2x)\\,dx=[2x^2]_0^2=8\\,\\mathrm{J}\\).",
+    "quick": "Nhận ra \\(y\\,dx+x\\,dy=d(xy)\\). Có thể lấy tích \\(xy\\) tại điểm cuối trừ đi tại điểm đầu.",
+    "casio": "Tính \\(\\int_0^2 4X\\,dX\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 129,
+    "type": "line_work",
+    "question": "Một hạt chuyển động dọc theo dây dẫn hình parabol \\(y=x^2\\) từ \\(O(0,0)\\) đến \\(A(1,1)\\). Trường lực tác dụng là \\(\\vec F=(2y,x)\\). Tọa độ tính bằng mét, lực tính bằng niutơn. Công của lực bằng bao nhiêu?",
+    "matrix": null,
+    "options": [
+      "\\(1\\,\\mathrm{J}\\)",
+      "\\(\\dfrac{2}{3}\\,\\mathrm{J}\\)",
+      "\\(\\dfrac{4}{3}\\,\\mathrm{J}\\)",
+      "\\(2\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(\\dfrac{4}{3}\\,\\mathrm{J}\\)",
+    "solution": "Dọc dây dẫn, \\(dy=2x\\,dx\\). Trong công thức \\(W=\\int_C(2y\\,dx+x\\,dy)\\), thay cả \\(y\\) và \\(dy\\).\nKhi đó \\(W=\\int_0^1(2x^2+2x^2)\\,dx=\\dfrac{4}{3}\\,\\mathrm{J}\\).",
+    "quick": "Thành phần thứ hai của lực nhân với \\(dy\\). Hệ số \\(2x\\) xuất hiện khi lấy vi phân của \\(y=x^2\\).",
+    "casio": "Tính \\(\\int_0^1 4X^2\\,dX\\) rồi chuyển kết quả về phân số.",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 130,
+    "type": "line_work",
+    "question": "Một xe nhỏ chịu lực \\(\\vec F(x,y)=(-y,x)\\) và đi theo hai đoạn thẳng từ \\(O(0,0)\\) đến \\(A(2,0)\\) rồi đến \\(B(2,3)\\). Tọa độ tính bằng mét, lực tính bằng niutơn. Tính công của lực trên cả hành trình.",
+    "matrix": null,
+    "options": [
+      "\\(-6\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)",
+      "\\(12\\,\\mathrm{J}\\)",
+      "\\(6\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(6\\,\\mathrm{J}\\)",
+    "solution": "Trên \\(OA\\), ta có \\(y=0\\) và \\(dy=0\\) nên \\(W_{OA}=\\int_{OA}(-y\\,dx+x\\,dy)=0\\).\nTrên \\(AB\\), ta có \\(x=2\\) và \\(dx=0\\) nên \\(W_{AB}=\\int_0^3 2\\,dy=6\\,\\mathrm{J}\\). Tổng công là \\(6\\,\\mathrm{J}\\).",
+    "quick": "Trên đoạn ngang giữ lại thành phần lực theo \\(Ox\\). Trên đoạn đứng giữ lại thành phần theo \\(Oy\\).",
+    "casio": "Tính \\(0+2(3-0)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 131,
+    "type": "line_work",
+    "question": "Một hạt chuyển động một vòng theo chiều kim đồng hồ trên đường tròn \\(x^2+y^2=4\\) trong trường lực \\(\\vec F=(-y,x)\\). Tọa độ tính bằng mét, lực tính bằng niutơn. Tính công của trường lực.",
+    "matrix": null,
+    "options": [
+      "\\(- 8 \\pi\\,\\mathrm{J}\\)",
+      "\\(8 \\pi\\,\\mathrm{J}\\)",
+      "\\(- 4 \\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(- 8 \\pi\\,\\mathrm{J}\\)",
+    "solution": "Vectơ \\((-y,x)\\) vuông góc với bán kính \\((x,y)\\) và hướng theo chiều ngược kim đồng hồ. Độ lớn lực là \\(\\sqrt{x^2+y^2}=2\\,\\mathrm{N}\\).\nHạt đi ngược hướng lực nên \\(F_t=-2\\,\\mathrm{N}\\). Do đó \\(W=-2\\cdot 2\\pi\\cdot2=-8\\pi\\,\\mathrm{J}\\).",
+    "quick": "Xét điểm \\((2,0)\\). Lực hướng lên trong khi hạt đi xuống. Dấu của công là âm.",
+    "casio": "Tính \\(-2\\times4\\pi\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 132,
+    "type": "line_work",
+    "question": "Chất điểm \\(A\\) đi đúng một vòng trên đường tròn bán kính \\(R=\\sqrt{2}\\,\\mathrm{m}\\). Một lực có độ lớn \\(6\\,\\mathrm{N}\\) luôn hợp với vectơ tiếp tuyến theo chiều chuyển động một góc \\(30^\\circ\\). Tính công của lực trong một vòng.",
+    "matrix": null,
+    "options": [
+      "\\(12\\sqrt{2}\\pi\\,\\mathrm{J}\\)",
+      "\\(3\\sqrt{6}\\pi\\,\\mathrm{J}\\)",
+      "\\(6\\sqrt{6}\\pi\\,\\mathrm{J}\\)",
+      "\\(6\\sqrt{2}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(6\\sqrt{6}\\pi\\,\\mathrm{J}\\)",
+    "solution": "Thành phần lực theo chiều chuyển động là \\(F_t=6\\cos30^\\circ=3\\sqrt{3}\\,\\mathrm{N}\\). Độ dài một vòng là \\(s=2\\pi\\sqrt{2}\\,\\mathrm{m}\\).\nDo \\(F_t\\) không đổi nên \\(W=\\int_C F_t\\,ds=3\\sqrt{3}\\cdot2\\pi\\sqrt{2}=6\\sqrt{6}\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc được đo từ tiếp tuyến theo chiều chuyển động nên lấy cosin. Lực đổi hướng theo vật và luôn sinh công dương.",
+    "casio": "Chọn DEG và tính \\(6\\cos30^\\circ\\times2\\pi\\sqrt{2}\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 133,
+    "type": "line_work",
+    "question": "Một chốt trên vành bánh xe quay quanh trục cố định, cách trục \\(50\\,\\mathrm{cm}\\). Một lực \\(8\\,\\mathrm{N}\\) tác dụng lên chốt, luôn hợp với hướng chuyển động góc \\(60^\\circ\\). Tính công của lực khi bánh xe quay được ba vòng.",
+    "matrix": null,
+    "options": [
+      "\\(4\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\pi\\,\\mathrm{J}\\)",
+      "\\(24\\pi\\,\\mathrm{J}\\)",
+      "\\(12\\sqrt{3}\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(12\\pi\\,\\mathrm{J}\\)",
+    "solution": "Bán kính quỹ đạo là \\(R=0{,}5\\,\\mathrm{m}\\). Chốt đi được \\(s=3\\cdot 2\\pi R=3\\pi\\,\\mathrm{m}\\).\nCông của lực là \\(W=8\\cos60^\\circ\\cdot3\\pi=12\\pi\\,\\mathrm{J}\\).",
+    "quick": "Đổi xentimét sang mét trước khi tính chu vi. Ba vòng cho quãng đường gấp ba lần chu vi.",
+    "casio": "Chọn DEG và tính \\(8\\cos60^\\circ\\times3\\times2\\pi\\times(50/100)\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 134,
+    "type": "line_work",
+    "question": "Trên đường tròn tâm \\(O\\), bán kính \\(4\\,\\mathrm{m}\\), hai điểm \\(A,B\\) thỏa mãn \\(\\angle AOB=90^\\circ\\). Vật đi từ \\(A\\) đến \\(B\\) theo cung lớn. Lực \\(6\\,\\mathrm{N}\\) luôn hợp với hướng chuyển động góc \\(120^\\circ\\). Tính công của lực.",
+    "matrix": null,
+    "options": [
+      "\\(-18\\pi\\,\\mathrm{J}\\)",
+      "\\(-6\\pi\\,\\mathrm{J}\\)",
+      "\\(18\\pi\\,\\mathrm{J}\\)",
+      "\\(-36\\pi\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(-18\\pi\\,\\mathrm{J}\\)",
+    "solution": "Cung lớn có số đo \\(360^\\circ-90^\\circ=270^\\circ\\) nên \\(s=\\frac34\\cdot 2\\pi\\cdot4=6\\pi\\,\\mathrm{m}\\).\nThành phần tiếp tuyến là \\(6\\cos120^\\circ=-3\\,\\mathrm{N}\\). Công bằng \\(W=(-3)\\cdot6\\pi=-18\\pi\\,\\mathrm{J}\\).",
+    "quick": "Góc ở tâm giúp xác định độ dài cung. Góc giữa lực và hướng chuyển động quyết định dấu của công.",
+    "casio": "Chọn DEG và tính \\(6\\cos120^\\circ\\times(270/360)\\times8\\pi\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 135,
+    "type": "line_work",
+    "question": "Một xe đi một vòng đường đua gồm hai đoạn thẳng, mỗi đoạn dài \\(10\\,\\mathrm{m}\\), nối với nhau bằng hai nửa đường tròn bán kính \\(2\\,\\mathrm{m}\\). Lực kéo \\(4\\,\\mathrm{N}\\) luôn tạo với hướng chuyển động góc \\(60^\\circ\\). Tính công của lực kéo.",
+    "matrix": null,
+    "options": [
+      "\\((20+4\\pi)\\,\\mathrm{J}\\)",
+      "\\((40+4\\pi)\\,\\mathrm{J}\\)",
+      "\\((40+8\\pi)\\,\\mathrm{J}\\)",
+      "\\((80+16\\pi)\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\((40+8\\pi)\\,\\mathrm{J}\\)",
+    "solution": "Hai nửa đường tròn ghép thành một vòng tròn. Tổng chiều dài đường đua là \\(s=2\\cdot10+2\\pi\\cdot2=20+4\\pi\\) (m).\nThành phần tiếp tuyến luôn bằng \\(4\\cos60^\\circ=2\\,\\mathrm{N}\\). Do đó \\(W=2(20+4\\pi)=(40+8\\pi)\\,\\mathrm{J}\\).",
+    "quick": "Khi thành phần tiếp tuyến không đổi trên toàn hành trình, có thể cộng độ dài đoạn thẳng và cung tròn trước khi tính công.",
+    "casio": "Tính \\(2(20+4\\pi)\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 136,
+    "type": "line_work",
+    "question": "Một vật buộc vào đầu sợi dây căng, không giãn, dài \\(2\\,\\mathrm{m}\\). Đầu kia của dây được giữ cố định tại \\(O\\). Vật đi theo nửa đường tròn tâm \\(O\\). Lực căng dây thay đổi từ \\(3\\,\\mathrm{N}\\) đến \\(5\\,\\mathrm{N}\\). Công của lực căng dây bằng bao nhiêu?",
+    "matrix": null,
+    "options": [
+      "\\(8\\pi\\,\\mathrm{J}\\)",
+      "\\(-8\\pi\\,\\mathrm{J}\\)",
+      "\\(6\\pi\\,\\mathrm{J}\\)",
+      "\\(0\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\(0\\,\\mathrm{J}\\)",
+    "solution": "Lực căng dây luôn hướng về \\(O\\), còn chuyển dời tức thời dọc theo tiếp tuyến. Vì vậy \\(dW=T\\cos90^\\circ\\,ds=0\\) tại mọi điểm.\nCộng trên cả cung được \\(W=\\int_C dW=0\\,\\mathrm{J}\\).",
+    "quick": "Dây có chiều dài cố định nên lực căng vuông góc với vận tốc. Không cần tìm lực căng trung bình.",
+    "casio": "Không cần máy tính vì \\(\\cos90^\\circ=0\\).",
+    "difficulty": 1,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 137,
+    "type": "line_work",
+    "question": "Một con trượt khối lượng \\(0{,}5\\,\\mathrm{kg}\\) đi từ điểm thấp nhất đến điểm cao nhất theo nửa đường tròn bán kính \\(2\\,\\mathrm{m}\\) trong mặt phẳng thẳng đứng. Lực kéo \\(10\\,\\mathrm{N}\\) luôn hợp với hướng chuyển động góc \\(60^\\circ\\). Lấy \\(g=10\\,\\mathrm{m/s^2}\\). Tính tổng công của lực kéo và trọng lực.",
+    "matrix": null,
+    "options": [
+      "\\((10\\pi+20)\\,\\mathrm{J}\\)",
+      "\\((10\\pi-20)\\,\\mathrm{J}\\)",
+      "\\(10\\pi\\,\\mathrm{J}\\)",
+      "\\((20\\pi-20)\\,\\mathrm{J}\\)"
+    ],
+    "correct": "\\((10\\pi-20)\\,\\mathrm{J}\\)",
+    "solution": "Cung đường dài \\(s=\\pi R=2\\pi\\,\\mathrm{m}\\) nên công của lực kéo là \\(W_1=10\\cos60^\\circ\\cdot2\\pi=10\\pi\\,\\mathrm{J}\\).\nĐộ cao tăng \\(2R=4\\,\\mathrm{m}\\) nên công của trọng lực là \\(W_2=-mg\\cdot2R=-20\\,\\mathrm{J}\\). Tổng công bằng \\(W=(10\\pi-20)\\,\\mathrm{J}\\).",
+    "quick": "Lực kéo có thành phần tiếp tuyến không đổi nên dùng độ dài cung. Với trọng lực, dùng độ chênh cao giữa hai đầu cung.",
+    "casio": "Chọn DEG và tính \\(10\\cos60^\\circ\\times2\\pi-0{,}5\\times10\\times4\\).",
+    "difficulty": 2,
+    "topic": "Tích phân đường loại 2 – Ứng dụng"
+  },
+  {
+    "id": 138,
+    "type": "line_integral_type2_parabola",
+    "question": "Tính \\(I=\\int_L (x^2+y)\\,dx+y^3\\,dy\\), trong đó \\(L\\) là cung parabol \\(y=x^2\\) đi từ \\(A(-1,1)\\) đến \\(B(2,4)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{275}{4}\\)",
+      "\\(\\dfrac{277}{4}\\)",
+      "\\(\\dfrac{279}{4}\\)",
+      "\\(\\dfrac{281}{4}\\)"
+    ],
+    "correct": "\\(\\dfrac{279}{4}\\)",
+    "solution": "Trên \\(L\\), ta có \\(y=x^2\\), \\(dy=2x\\,dx\\) và \\(x\\) đi từ \\(-1\\) đến \\(2\\).\nVậy \\(I=\\int_{-1}^2(2x^2+2x^7)\\,dx=\\left[\\frac{2x^3}{3}+\\frac{x^8}{4}\\right]_{-1}^2=6+\\frac{255}{4}=\\frac{279}{4}\\).",
+    "quick": "Có thể tính riêng \\(\\int_L y^3\\,dy\\) bằng hiệu \\(y^4/4\\) tại hai đầu cung, kể cả khi \\(y\\) không tăng liên tục.",
+    "casio": "Tính \\(\\int_{-1}^2(2X^2+2X^7)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 139,
+    "type": "line_integral_type2_parabola",
+    "question": "Tính \\(I=\\int_L(2x+y)\\,dx+(x+y^2)\\,dy\\), với \\(L\\) là cung parabol \\(y=x^2\\) đi từ \\(O(0,0)\\) đến \\(B(2,4)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{100}{3}\\)",
+      "\\(\\dfrac{88}{3}\\)",
+      "\\(\\dfrac{76}{3}\\)",
+      "\\(\\dfrac{104}{3}\\)"
+    ],
+    "correct": "\\(\\dfrac{100}{3}\\)",
+    "solution": "Thay \\(y=x^2\\) và \\(dy=2x\\,dx\\). Khi đó \\(I=\\int_0^2[2x+x^2+2x(x+x^4)]\\,dx\\).\nSuy ra \\(I=\\int_0^2(2x+3x^2+2x^5)\\,dx=\\left[x^2+x^3+\\frac{x^6}{3}\\right]_0^2=\\frac{100}{3}\\).",
+    "quick": "Nhân toàn bộ hệ số của \\(dy\\) với \\(2x\\). Hai số hạng \\(x^2\\) và \\(2x^2\\) cộng thành \\(3x^2\\).",
+    "casio": "Tính \\(\\int_0^2(2X+3X^2+2X^5)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 140,
+    "type": "line_integral_type2_parabola",
+    "question": "Tính \\(I=\\int_L(x+y^2)\\,dx+(y+x^2)\\,dy\\), với \\(L\\) là cung parabol \\(x=y^2\\) đi từ \\(O(0,0)\\) đến \\(A(4,2)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{112}{5}\\)",
+      "\\(\\dfrac{102}{5}\\)",
+      "\\(\\dfrac{132}{5}\\)",
+      "\\(\\dfrac{122}{5}\\)"
+    ],
+    "correct": "\\(\\dfrac{122}{5}\\)",
+    "solution": "Dùng \\(y\\) làm biến. Ta có \\(x=y^2\\), \\(dx=2y\\,dy\\) và \\(y\\) tăng từ \\(0\\) đến \\(2\\).\nDo đó \\(I=\\int_0^2(4y^3+y+y^4)\\,dy=\\left[y^4+\\frac{y^2}{2}+\\frac{y^5}{5}\\right]_0^2=16+2+\\frac{32}{5}=\\frac{122}{5}\\).",
+    "quick": "Cận trên theo \\(y\\) là \\(2\\). Số \\(4\\) là hoành độ điểm cuối.",
+    "casio": "Tính \\(\\int_0^2(4X^3+X+X^4)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 141,
+    "type": "line_integral_type2_parabola",
+    "question": "Tính \\(I=\\int_L(y-x^2)\\,dx+(x+y)\\,dy\\), với \\(L\\) là cung \\(y=x^2+1\\) đi từ \\(A(1,2)\\) đến \\(B(0,1)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{19}{6}\\)",
+      "\\(-\\dfrac{19}{6}\\)",
+      "\\(-\\dfrac{13}{6}\\)",
+      "\\(\\dfrac{13}{6}\\)"
+    ],
+    "correct": "\\(-\\dfrac{19}{6}\\)",
+    "solution": "Trên cung này, \\(y-x^2=1\\) và \\(dy=2x\\,dx\\). Đi từ \\(A\\) đến \\(B\\) nên \\(x\\) giảm từ \\(1\\) về \\(0\\).\nTa có \\(I=\\int_1^0(1+2x^2+2x^3+2x)\\,dx=-\\left(1+\\frac23+\\frac12+1\\right)=-\\frac{19}{6}\\).",
+    "quick": "Đổi chiều đi làm tích phân loại 2 đổi dấu. Có thể tính từ \\(0\\) đến \\(1\\) rồi lấy đối.",
+    "casio": "Tính \\(-\\int_0^1(1+2X^2+2X^3+2X)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 142,
+    "type": "line_integral_type2_parabola",
+    "question": "Tính \\(I=\\int_L(x^2+2y)\\,dx+(x^2+y^3)\\,dy\\), với \\(L\\) là cung parabol \\(y=2x-x^2\\) đi từ \\(O(0,0)\\) đến \\(A(2,0)\\).",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{16}{3}\\)",
+      "\\(\\dfrac{32}{3}\\)",
+      "\\(-8\\)",
+      "\\(\\dfrac{8}{3}\\)"
+    ],
+    "correct": "\\(\\dfrac{8}{3}\\)",
+    "solution": "Hai đầu cung có cùng tung độ nên \\(\\int_L y^3\\,dy=\\frac{y_A^4-y_O^4}{4}=0\\). Còn lại \\(dy=(2-2x)\\,dx\\) và \\(x^2+2y=4x-x^2\\).\nVậy \\(I=\\int_0^2[4x-x^2+x^2(2-2x)]\\,dx=\\left[2x^2+\\frac{x^3}{3}-\\frac{x^4}{2}\\right]_0^2=\\frac{8}{3}\\).",
+    "quick": "Tách hạng tử chỉ phụ thuộc \\(y\\) trước khi thay phương trình parabol để tránh khai triển lũy thừa bậc cao.",
+    "casio": "Tính \\(\\int_0^2(4X+X^2-2X^3)\\,dX\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 143,
+    "type": "green_theorem_triangle_variable",
+    "question": "Tính \\(I=\\oint_{\\partial D}(2e^{x^{2024}}+y^2)\\,dx+(3x^2-5y)\\,dy\\), với \\(D=\\{(x,y)\\mid 0\\le x\\le1,\\ 0\\le y\\le 1-x\\}\\). Đi dọc theo biên \\(\\partial D\\) ngược chiều kim đồng hồ.",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{1}{3}\\)",
+      "\\(\\dfrac{2}{3}\\)",
+      "\\(-\\dfrac{1}{3}\\)",
+      "\\(-\\dfrac{2}{3}\\)"
+    ],
+    "correct": "\\(\\dfrac{2}{3}\\)",
+    "solution": "Gọi \\(P,Q\\) là hai hệ số của \\(dx,dy\\). Ta có \\(P_y=2y\\), \\(Q_x=6x\\) nên \\(Q_x-P_y=6x-2y\\).\nBiên định hướng dương nên theo định lý Green, \\(I=\\int_0^{1}\\!\\int_0^{1-x}(2\\left(3x-y\\right))\\,dy\\,dx=\\int_0^{1}(6x(1-x)-(1-x)^2)\\,dx=\\dfrac{2}{3}\\).",
+    "quick": "Hạng tử \\(2e^{x^{2024}}\\) chỉ phụ thuộc \\(x\\) nên đạo hàm theo \\(y\\) bằng \\(0\\). Không cần tìm nguyên hàm của hàm mũ.",
+    "casio": "Tính \\(\\int_0^{1}(6X(1-X)-(1-X)^2)\\,dX\\) sau khi đã tích phân theo \\(y\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 144,
+    "type": "green_theorem_triangle_variable",
+    "question": "Tính \\(I=\\oint_{\\partial D}(\\cos x+2y^2)\\,dx+(x^2+y^5)\\,dy\\), với \\(D=\\{(x,y)\\mid 0\\le x\\le2,\\ 0\\le y\\le2-x\\}\\). Đi dọc theo biên \\(\\partial D\\) ngược chiều kim đồng hồ.",
+    "matrix": null,
+    "options": [
+      "\\(-\\dfrac{8}{3}\\)",
+      "\\(\\dfrac{8}{3}\\)",
+      "\\(-\\dfrac{4}{3}\\)",
+      "\\(\\dfrac{4}{3}\\)"
+    ],
+    "correct": "\\(-\\dfrac{8}{3}\\)",
+    "solution": "Với \\(P=\\cos x+2y^2\\) và \\(Q=x^2+y^5\\), ta có \\(Q_x-P_y=2x-4y\\).\nBiên định hướng dương nên theo định lý Green, \\(I=\\int_0^{2}\\!\\int_0^{2-x}(2\\left(x-2y\\right))\\,dy\\,dx=\\int_0^{2}(2x(2-x)-2(2-x)^2)\\,dx=-\\dfrac{8}{3}\\).",
+    "quick": "Miền đối xứng qua \\(y=x\\) nên tích phân kép của \\(x\\) và \\(y\\) bằng nhau. Do hệ số của \\(y\\) là \\(-4\\), kết quả phải âm.",
+    "casio": "Tính \\(\\int_0^{2}(2X(2-X)-2(2-X)^2)\\,dX\\) sau khi đã tích phân theo \\(y\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 145,
+    "type": "green_theorem_triangle_variable",
+    "question": "Tính \\(I=\\oint_{\\partial D}(xy+e^x)\\,dx+(2x^2+\\sin y)\\,dy\\), với \\(D=\\{(x,y)\\mid 0\\le x\\le1,\\ 0\\le y\\le2x\\}\\). Đi dọc theo biên \\(\\partial D\\) ngược chiều kim đồng hồ.",
+    "matrix": null,
+    "options": [
+      "\\(1\\)",
+      "\\(3\\)",
+      "\\(-2\\)",
+      "\\(2\\)"
+    ],
+    "correct": "\\(2\\)",
+    "solution": "Đạo hàm của hệ số \\(dy\\) theo \\(x\\) là \\(4x\\). Đạo hàm của hệ số \\(dx\\) theo \\(y\\) là \\(x\\). Suy ra \\(Q_x-P_y=3x\\).\nBiên định hướng dương nên theo định lý Green, \\(I=\\int_0^{1}\\!\\int_0^{2x}(3x)\\,dy\\,dx=\\int_0^{1}(6x^2)\\,dx=2\\).",
+    "quick": "Vì \\(3x\\) không phụ thuộc \\(y\\), tích phân theo \\(y\\) bằng \\(3x\\) nhân với độ dài đoạn \\(2x\\).",
+    "casio": "Tính \\(\\int_0^{1}(6X^2)\\,dX\\) sau khi đã tích phân theo \\(y\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 146,
+    "type": "green_theorem_triangle_variable",
+    "question": "Tính \\(I=\\oint_{\\partial D}(x^5-y^2)\\,dx+(2xy+e^y)\\,dy\\), với \\(D=\\{(x,y)\\mid 0\\le x\\le1,\\ 0\\le y\\le1-x\\}\\). Đi dọc theo biên \\(\\partial D\\) theo chiều kim đồng hồ.",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{2}{3}\\)",
+      "\\(-\\dfrac{1}{3}\\)",
+      "\\(-\\dfrac{2}{3}\\)",
+      "\\(\\dfrac{1}{3}\\)"
+    ],
+    "correct": "\\(-\\dfrac{2}{3}\\)",
+    "solution": "Với \\(P=x^5-y^2\\) và \\(Q=2xy+e^y\\), ta có \\(Q_x-P_y=2y-(-2y)=4y\\).\nBiên đi theo chiều kim đồng hồ nên phải đổi dấu khi dùng định lý Green. Ta có \\(I=-\\int_0^{1}\\!\\int_0^{1-x}(4y)\\,dy\\,dx=-\\int_0^{1}(2(1-x)^2)\\,dx=-\\dfrac{2}{3}\\).",
+    "quick": "Trên tam giác này \\(4y\\ge0\\). Khi đi theo chiều kim đồng hồ, kết quả phải âm.",
+    "casio": "Tính \\(-\\int_0^{1}(2(1-X)^2)\\,dX\\) sau khi đã tích phân theo \\(y\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
+  },
+  {
+    "id": 147,
+    "type": "green_theorem_triangle_variable",
+    "question": "Tính \\(I=\\oint_{\\partial D}[3xy+\\ln(1+x^2)]\\,dx+(x^2+3xy+y^4)\\,dy\\), với \\(D=\\{(x,y)\\mid 0\\le x\\le2,\\ 0\\le y\\le1-\\frac{x}{2}\\}\\). Đi dọc theo biên \\(\\partial D\\) ngược chiều kim đồng hồ.",
+    "matrix": null,
+    "options": [
+      "\\(\\dfrac{2}{3}\\)",
+      "\\(\\dfrac{1}{3}\\)",
+      "\\(-\\dfrac{1}{3}\\)",
+      "\\(-\\dfrac{2}{3}\\)"
+    ],
+    "correct": "\\(\\dfrac{1}{3}\\)",
+    "solution": "Gọi \\(P,Q\\) là hai hệ số của \\(dx,dy\\). Ta có \\(P_y=3x\\) và \\(Q_x=2x+3y\\) nên \\(Q_x-P_y=3y-x\\).\nBiên định hướng dương nên theo định lý Green, \\(I=\\int_0^{2}\\!\\int_0^{\\dfrac{2-x}{2}}(-x+3y)\\,dy\\,dx=\\int_0^{2}(\\frac32(1-x/2)^2-x(1-x/2))\\,dx=\\dfrac{1}{3}\\).",
+    "quick": "Kiểm tra nhanh bằng trọng tâm. Tích phân của hàm tuyến tính trên tam giác bằng diện tích nhân với giá trị tại trọng tâm \\((2/3,1/3)\\).",
+    "casio": "Tính \\(\\int_0^{2}(\\frac32(1-X/2)^2-X(1-X/2))\\,dX\\) sau khi đã tích phân theo \\(y\\).",
+    "difficulty": 3,
+    "topic": "Tích phân đường loại 2"
   }
 ]
